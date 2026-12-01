@@ -1174,7 +1174,7 @@
   {
     "id": "arxiv:2611.38564",
     "title": "Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation",
-    "titleZh": null,
+    "titleZh": "OctMem-Agent：基于八叉树记忆增强的空中目标导航框架",
     "url": "https://arxiv.org/abs/2611.38564v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆与自进化",
@@ -1182,8 +1182,8 @@
     "sourceTier": "preprint",
     "published": "2026-11-28T06:16:35.000Z",
     "summary": "Aerial object-goal navigation (Aerial ObjectNav) requires an Unmanned Aerial Vehicle (UAV) to navigate to target objects in large-scale outdoor environments using only visual observations and high-level object descriptions, without detailed step-by-step instructions. Existing approaches rely on local observations or short-term history, lacking comprehensive scene understanding and effective spatial exploration strategies, which constrains their navigation capability in complex aerial scenarios. To address these challenges, we propose \\textbf{OctMem-Agent}, an octree memory-augmented framework for Aerial ObjectNav. Specifically, we introduce an Adaptive Octree Memory Representation that incr…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该论文提出了 OctMem-Agent 框架，旨在解决无人机在复杂户外场景下的空中目标导航问题。通过引入自适应八叉树记忆表示，该方法增强了场景理解与空间探索策略。",
+    "why": "提供了一套针对空中导航场景的记忆增强框架，展示了八叉树结构在空间记忆表示中的应用价值。",
     "topics": [
       "embodied"
     ],
@@ -1195,12 +1195,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-01T14:50:33.848Z",
-    "provenance": "arxiv-memory"
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2611.38548",
     "title": "Contact-Consistent Learning of Persistent Route Memory for Blind Legged Navigation",
-    "titleZh": null,
+    "titleZh": "CTLN：面向盲腿式导航的接触一致性持久路线记忆学习",
     "url": "https://arxiv.org/abs/2611.38548v1",
     "kind": "paper",
     "source": "arXiv · 具身与多模态记忆",
@@ -1208,8 +1209,8 @@
     "sourceTier": "preprint",
     "published": "2026-11-28T05:48:30.000Z",
     "summary": "Legged robots can recover from collisions using proprioceptive feedback, but recovery does not imply route memory: that a later decision remembers what the contact revealed. We find that widening the privileged teacher that supervises such memory from contacted wall segments to the full map makes it a stronger controller and the distilled student worse, so the supervision boundary rather than teacher strength governs what transfers. Acting on this, we present Contact-to-Latent Navigation (CTLN), whose teacher sees only wall segments revealed by physical contact. CTLN distills a 32-dimensional contact latent from proprioceptive history and exposes it as an explicit, intervenable input to the…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "研究提出了 Contact-to-Latent Navigation (CTLN) 方法，其教师模型仅观察物理接触揭示的墙体片段。该方法从本体感受历史中蒸馏出 32 维接触潜变量，作为可干预的显式输入。",
+    "why": "揭示了监督边界对知识蒸馏的影响，提出了通过接触潜变量实现显式路线记忆的机制，为具身记忆研究提供了新视角。",
     "topics": [
       "embodied"
     ],
@@ -1221,12 +1222,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-01T14:50:33.848Z",
-    "provenance": "arxiv-embodied"
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2611.38435",
     "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
-    "titleZh": null,
+    "titleZh": "ReflexMem：面向视觉-语言-动作策略的快速验证记忆",
     "url": "https://arxiv.org/abs/2611.38435v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆与自进化",
@@ -1234,8 +1236,8 @@
     "sourceTier": "preprint",
     "published": "2026-11-28T02:10:42.000Z",
     "summary": "Vision-language-action (VLA) policies act on the current observation, yet many manipulation tasks hinge on facts that are no longer visible: how many times a lamp blinked, which bin holds an object, whether the last placement succeeded. Existing memory-augmented VLAs either compress visual history into tokens that the policy must learn to decode, or let a vision-language model (VLM) write the memory once per decision, which can miss brief events between calls and may record what was commanded rather than what happened. Our key insight is that writing a memory and reading it have different requirements: writing must be fast and verified, while reading needs reasoning only when the memory cha…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该论文提出 ReflexMem 机制，旨在解决视觉-语言-动作（VLA）策略中历史事实不可见的问题。其核心在于区分记忆写入（需快速且经过验证）与读取（仅在记忆变化时需推理）的不同需求。",
+    "why": "指出了现有 VLA 记忆方法在记录“实际发生事件”而非“指令内容”上的不足，提出了快写慢读的记忆架构优化思路。",
     "topics": [
       "embodied"
     ],
@@ -1247,12 +1249,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-01T14:50:33.848Z",
-    "provenance": "arxiv-memory"
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2611.38397",
     "title": "WM-Bench: A Diagnostic Benchmark for Working Memory in Egocentric Visual Assistants",
-    "titleZh": null,
+    "titleZh": "WM-Bench：第一人称视觉助手工作记忆的基准测试",
     "url": "https://arxiv.org/abs/2611.38397v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆泛检索",
@@ -1260,8 +1263,8 @@
     "sourceTier": "preprint",
     "published": "2026-11-28T00:45:59.000Z",
     "summary": "Egocentric visual assistants must keep information about previously observed objects accessible while new observations arrive under limited working-memory capacity. An object's relevance may become clear only during a later action. A vision-language model (VLM) reports object names; working memory retains some, long-term memory retrieves older names, and a reader uses the current frame and available names to predict the next object. End-to-end accuracy cannot identify where needed information was lost. We introduce WM-Bench, a benchmark that separates these stages using fixed VLM name streams. It evaluates 54 memory policies on 101 held-out egocentric recordings (11.55 hours), reserving fut…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「评测与基准」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该论文引入了 WM-Bench 基准，用于评估第一人称视觉助手在有限工作记忆容量下的信息保持能力。该基准通过固定的 VLM 名称流分离了不同记忆阶段，并评估了 54 种记忆策略。",
+    "why": "提供了诊断工作记忆丢失阶段的细粒度评估工具，弥补了端到端准确率无法定位信息损失环节的问题。",
     "topics": [
       "evaluation"
     ],
@@ -1278,7 +1281,8 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-01T14:50:33.848Z",
-    "provenance": "arxiv-broad"
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2611.37686",
