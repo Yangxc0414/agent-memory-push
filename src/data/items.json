@@ -1,5 +1,32 @@
 [
   {
+    "id": "arxiv:2612.06319",
+    "title": "Learning to Learn Experiential Knowledge",
+    "titleZh": "NoteTaker：从后续任务结果学习记忆更新策略",
+    "url": "https://arxiv.org/abs/2612.06319v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T18:59:55.000Z",
+    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains…",
+    "summaryZh": "该方法提出通过从后续任务结果中学习来更新记忆，以解决当前模型难以将早期任务轨迹转化为可复用知识的问题，从而改进后续任务表现。",
+    "why": "提出了一种不依赖复杂工作流，而是通过强化学习记忆更新策略本身来提升跨任务知识迁移的新路径。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T07:42:22.298Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.06133",
     "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
     "titleZh": "S²Mem：面向视觉-语言-动作模型的多尺度事件记忆框架",
@@ -56,6 +83,38 @@
     "curated": false,
     "collectedAt": "2026-12-05T06:31:49.263Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05701",
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "titleZh": "LoEI：具身智能的六级框架与路线图",
+    "url": "https://arxiv.org/abs/2612.05701v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T13:44:12.000Z",
+    "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reportin…",
+    "summaryZh": "该文提出具身智能六级框架（LoEI），描述了系统获取与保持能力的层次，并强调保留的技能可改进后续行为即使模型权重不变。",
+    "why": "为具身智能系统的自我进化与技能保持提供了一套结构化的评估框架，有助于规范对系统记忆和技能积累的度量。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T07:42:22.298Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -573,6 +632,38 @@
     "curated": false,
     "collectedAt": "2026-12-05T06:31:49.263Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04579",
+    "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
+    "titleZh": "架构限制使LLM更接近人类工作记忆表现",
+    "url": "https://arxiv.org/abs/2612.04579v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-02T20:01:06.000Z",
+    "summary": "Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity. To test this hypothesis, we apply interventions to components of the LLM architecture that target working memory: reducing the hidden dimension to limit storage, and pruning attention heads to limit processing. On classic working memory tasks, both interventions reduce performance significantly, compared to a control intervention. On sentence comprehension tasks, attention head pruning selectively impairs comprehension of sentences that strain working memory, relative to sentences that are difficult for reasons unrelated to w…",
+    "summaryZh": "研究通过限制LLM隐藏维度和剪枝注意力头来干预工作记忆容量，发现其工作记忆任务表现显著下降，与人类类似受限于工作记忆而非容量优势。",
+    "why": "挑战了LLM在工作记忆任务上优于人类是因为其更大容量的普遍假设，为理解LLM内部机制与认知局限提供了架构层面的实验证据。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T07:42:22.298Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {

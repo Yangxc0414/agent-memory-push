@@ -1,50 +1,33 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-05T06:31:49.263Z",
-  "lastSuccessAt": "2026-12-05T06:31:49.263Z",
-  "generatedAt": "2026-12-05T06:31:49.263Z",
+  "checkedAt": "2026-12-05T07:42:22.298Z",
+  "lastSuccessAt": "2026-12-05T07:42:22.298Z",
+  "generatedAt": "2026-12-05T07:42:22.298Z",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-05",
   "seed": false,
-  "added": 15,
-  "updated": 127,
-  "items": 992,
-  "sourcesOk": 19,
+  "added": 3,
+  "updated": 168,
+  "items": 995,
+  "sourcesOk": 22,
   "sourcesTotal": 22,
   "llm": {
     "used": true,
     "error": null
   },
   "addedIds": [
-    "arxiv:2612.06133",
-    "arxiv:2612.05939",
-    "arxiv:2612.05645",
-    "arxiv:2612.05625",
-    "arxiv:2612.05422",
-    "arxiv:2612.05317",
-    "arxiv:2612.05284",
-    "arxiv:2612.05205",
-    "arxiv:2612.05197",
-    "arxiv:2612.05151",
-    "arxiv:2612.05129",
-    "arxiv:2612.04978",
-    "arxiv:2612.04967",
-    "arxiv:2612.04847",
-    "arxiv:2612.04831"
+    "arxiv:2612.06319",
+    "arxiv:2612.05701",
+    "arxiv:2612.04579"
   ],
   "coverage": {
-    "coreComplete": false,
-    "recallOk": false,
+    "coreComplete": true,
+    "recallOk": true,
     "fallbackOk": false,
-    "usable": false,
-    "degraded": true,
-    "criticalFailed": [
-      "arxiv-multimodal",
-      "arxiv-survey"
-    ],
-    "supplementalFailed": [
-      "arxiv-recall"
-    ],
+    "usable": true,
+    "degraded": false,
+    "criticalFailed": [],
+    "supplementalFailed": [],
     "fallbackFailed": [],
     "optionalFailed": []
   }
