@@ -1,5 +1,333 @@
 [
   {
+    "id": "arxiv:2612.06133",
+    "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+    "titleZh": "S²Mem：面向视觉-语言-动作模型的多尺度事件记忆框架",
+    "url": "https://arxiv.org/abs/2612.06133v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T17:35:14.000Z",
+    "summary": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view alone, causing standard action fine-tuning to erode historical readout and action reliance. To tackle this dual-sparsity challenge, we propose S$^2$Mem, a memory framework that enables VLA policies to retain, interpret, and actively act upon past visual evidence. Specifically, S$^2$Mem addresses this challenge through three key designs: (1) Multi-Scale Event Memory, which combines a recent visual w…",
+    "summaryZh": "针对VLA模型在长时程操作中关键视觉线索短暂且标准微调削弱历史读取依赖的问题，论文提出S²Mem框架，通过多尺度事件记忆设计使策略能够保留、解释并主动利用过往视觉证据。",
+    "why": "提出了针对双稀疏性问题的记忆架构，旨在解决现有方法中历史证据丢失与动作依赖度降低的痛点。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05939",
+    "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+    "titleZh": "ESTA-Mem：编译多智能体轨迹以支持高分辨率视觉推理的可审计记忆",
+    "url": "https://arxiv.org/abs/2612.05939v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T15:42:09.000Z",
+    "summary": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Audit…",
+    "summaryZh": "受认知科学启发，ESTA-Mem将多智能体轨迹编译为基于事件源、类型化且可审计的记忆，旨在解决共享历史中视觉发现与推理结论缺乏清晰关联的问题，从而提升MLLM的高分辨率视觉推理能力。",
+    "why": "引入可审计性与事件源机制，解决了多智能体系统中视觉感知与推理结论脱节的难题，提升了记忆的可追溯性。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05645",
+    "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+    "titleZh": "E2Mem：通过语义边界内的推理高效进化智能体记忆",
+    "url": "https://arxiv.org/abs/2612.05645v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T13:07:41.000Z",
+    "summary": "Memory-augmented LLM agents leverage historical experiences and contextual knowledge to support robust long-horizon reasoning and interactions. However, existing RL-based memory agents face critical bottlenecks: memory construction often operates on pre-defined structures and isolated sentences or fixed-length chunks, ignoring cross-turn semantic dependencies and leading to severe redundancy and fragmentation. To address these issues, we propose \\textbf{E2Mem}, an efficient evolution paradigm for agentic memory via \\textit{Reasoning within Semantic Boundaries}. E2Mem redefines the basic memory unit from isolated chunks to segments partitioned by semantic boundaries, ensuring semantic contin…",
+    "summaryZh": "针对现有基于强化学习的智能体记忆存在结构僵化、碎片化和冗余的问题，E2Mem提出一种高效进化范式，将基本记忆单元从孤立片段重新定义为由语义边界划分的段落，以确保语义连续性。",
+    "why": "打破了固定长度或孤立句子的传统记忆单元定义，通过语义边界划分减少冗余并改善跨轮次语义依赖，提升记忆进化效率。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05625",
+    "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+    "titleZh": "Act with Sight, Verify by Touch：通过触觉记忆检索适配物体插入任务的VLA模型",
+    "url": "https://arxiv.org/abs/2612.05625v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T12:58:02.000Z",
+    "summary": "Vision-language-action (VLA) models remain brittle on contact-rich manipulation. Object insertion requires force and tactile feedback, which is absent from the image-action corpora that pretrain VLA models. We ask how to supply force and tactile modality to a pretrained VLA from tens of demonstrations. Fine-tuning the VLA alone is not sufficient: vision and language priors come from web-scale corpora, while each tactile sample requires a physical contact event on real hardware, so tens of demonstrations fall orders of magnitude short of what would shift the pretrained action distribution. The corrective motions within insertion settle in the tail of that distribution. To address this, we pr…",
+    "summaryZh": "针对视觉-语言-动作模型在富接触操作（如物体插入）中的脆弱性及预训练语料中缺乏力与触觉反馈的问题，该工作提出从少量演示中获取触觉模态的方法，通过触觉记忆检索来纠正动作分布尾部的微调不足。",
+    "why": "解决了仅靠视觉微调难以覆盖接触力反馈分布的问题，展示了如何利用少量物理演示和记忆检索机制增强VLA在精细操作中的鲁棒性。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05422",
+    "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+    "titleZh": "GAPMem：基于边界优先图约束的LLM偏好记忆框架",
+    "url": "https://arxiv.org/abs/2612.05422v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T10:25:09.000Z",
+    "summary": "Personalized large language model (LLM) agents must decide which user preferences to retain and when those preferences apply. GAPMem is a boundary-first, graph-constrained framework for preference memory formation and retrieval. It distinguishes explicit preferences extracted from dialogue from implicit preferences consolidated from existing memories, links preferences to source evidence and observed context, and encodes applicability, exclusions, conflicts, and updates through typed graph relations. Boundary constraints filter preferences before activation and ranking. We report an exploratory retrieval study on three CUPID cases, comparing a full-history LLM with raw-memory, raw-plus-scen…",
+    "summaryZh": "提出GAPMem框架，通过区分显式与隐式偏好并建立图约束关系（如适用性、冲突、更新），在偏好激活前进行边界过滤。作者在三个CUPID案例上进行了探索性检索研究，对比了全历史LLM与其他记忆策略。",
+    "why": "区别于简单的记忆存储，该研究引入了图结构和边界约束机制，关注偏好记忆的检索精准性与冲突处理。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05317",
+    "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+    "titleZh": "Pass-Critic：具备在线转离线记忆能力的具身策略语义批评者",
+    "url": "https://arxiv.org/abs/2612.05317v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T09:19:27.000Z",
+    "summary": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode. Test-time selection over sampled candidate chunks offers a promising way to address this issue. However, most existing selectors compress every judgment into a single scalar score, making it difficult to determine whether a candidate should be delayed, skipped, or resampled. Moreover, judgments are discarded after use, so the same mistake may recur at the same stage in subsequent episodes. To overcome these limitations, we propose a closed-loop control framework that integrates semantic verification with experience reuse for more reliable…",
+    "summaryZh": "针对视觉-语言-动作（VLA）策略中单次解码易导致长程任务失败的问题，提出Pass-Critic闭环控制框架。该框架集成语义验证与经验复用机制，解决单一标量评分无法判断动作应延迟或跳过的局限，防止同类错误在后续回合复发。",
+    "why": "将测试时选择器从静态评分升级为具备记忆复用的闭环控制，提升了具身策略在长程任务中的鲁棒性。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05284",
+    "title": "Robots Should Not Start Over",
+    "titleZh": "SnowBall：让机器人从过往执行记录中复用经验的框架",
+    "url": "https://arxiv.org/abs/2612.05284v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T09:03:11.000Z",
+    "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence. Using this context, the VLM determines how past experience applies to the current scene and tak…",
+    "summaryZh": "提出SnowBall框架，将机器人过往的执行记录转化为条件化案例和可复用知识，为冻结的视觉语言模型（VLM）提供适用性条件及支持证据。该机制使VLM能够结合当前场景判断过往经验的适用性，而非从零开始。",
+    "why": "强调“不重启”理念，通过记忆代理将历史成功与失败转化为结构化上下文，增强了冻结VLM在相似任务中的泛化与继承能力。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05205",
+    "title": "CamAct: From Personal Visual Memories to Actions",
+    "titleZh": "CamAct：从个人视觉记忆到行动的代理基准",
+    "url": "https://arxiv.org/abs/2612.05205v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T08:14:20.000Z",
+    "summary": "Prior work on personal agents has explored how to answer questions about personal photos and infer users' needs from conversation history. In everyday life, people also use their albums to get things done, from sharing photos with friends and writing event recaps to deciding what to pack for a trip. This raises a question: can an agent draw on a personal photo album to carry out a user's request in an application? To answer this question, we introduce CamAct, a benchmark for agents that work with personal photo albums. To build the benchmark, we identify events documented in personal albums, construct requests around them, and review the target photos and completion criteria. CamAct compris…",
+    "summaryZh": "介绍CamAct基准，用于评估代理利用个人相册执行用户请求的能力（如分享照片、撰写回顾、打包行李）。该基准通过识别相册事件、构建相关请求并审查目标照片与完成标准构建而成，填补了从视觉记忆到实际应用的测试空白。",
+    "why": "将个人记忆研究从问答与需求推断拓展到具体行动执行场景，提供了针对“相册即工具”这一新范式的评估标准。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05197",
+    "title": "CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory",
+    "titleZh": "CoPlan：基于结构化空间推理和自适应记忆的交互式户型协同设计",
+    "url": "https://arxiv.org/abs/2612.05197v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T08:08:13.000Z",
+    "summary": "Floorplan design involves repeated discussions between users and designers as they clarify requirements and revise layouts together. We refer to this process as interactive floorplan co-design. Each revision must satisfy the latest request, preserve compatible earlier requirements, and coordinate changes to room geometry and openings. Existing methods perform well on generation and reconstruction but struggle to follow evolving instructions. To address this gap, we introduce CoPlan, a training-free large language model (LLM) workflow. Its Geometry-Semantics-Feedback Representation (GSFR) links instances, relations, and intentions to geometric checks and localized feedback, supporting relati…",
+    "summaryZh": "该论文提出 CoPlan，一种无需训练的大语言模型工作流，利用几何-语义-反馈表示（GSFR）来支持交互式户型协同设计，旨在解决现有方法在遵循动态指令时的不足。",
+    "why": "该研究将结构化空间推理与自适应记忆结合，用于解决多轮交互式户型设计中保持历史需求一致性的难题，为多模态Agent记忆在空间规划领域的应用提供了新思路。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05151",
+    "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+    "titleZh": "What Should an Embodied Policy Model Remember? 学习非马尔可夫机器人控制中的策略充分记忆",
+    "url": "https://arxiv.org/abs/2612.05151v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T07:27:49.000Z",
+    "summary": "Robotic manipulation often requires acting on information no longer visible in the current observation, such as object-state changes, failed attempts, or completed subtasks. Existing policies approximate this dependence with short histories, fixed action chunks, or retrieved episodes, but do not directly learn a fixed-capacity online state optimized for action prediction. We propose Policy-Sufficient Memory (PSM), a jointly trainable module that treats memory as a compact policy-conditioning state rather than a full-history cache. PSM uses learnable event queries to extract event tokens from multimodal encoder features, matches them to fixed-size memory slots, and updates each slot with a l…",
+    "summaryZh": "该论文提出策略充分记忆（PSM）模块，将记忆视为紧凑的策略条件状态而非完整历史缓存，使用可学习的事件查询从多模态特征中提取事件令牌并匹配到固定大小的记忆槽中。",
+    "why": "该方法探索了如何让机器人策略模型学习固定容量的在线状态以应对非马尔可夫环境，为具身智能中记忆机制的优化提供了具体的工程实现方案。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.05129",
+    "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+    "titleZh": "Mem-∞：测试时演化的记忆嵌入模型",
+    "url": "https://arxiv.org/abs/2612.05129v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T07:13:04.000Z",
+    "summary": "Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We explore a scalable, end-to-end alternative with Mem-$\\infty$, a family of memory embedding models (Mem-$\\infty$-1B and Mem-$\\infty$-4B) that perform these functions through an evolving episodic state. Mem-$\\infty$ realizes impressionistic generative memory: a learned parameter updater continually accumulates incoming experience into an associative state that reshapes the memory generator's parameters through low-rank coupling. For each question, the evolving generator produces a haz…",
+    "summaryZh": "该论文介绍了 Mem-∞ 模型家族（1B 和 4B 版本），这些模型通过演化的情景状态实现记忆的生成、修订、保持和召回，利用学习到的参数更新器持续将新体验累积到联想状态中。",
+    "why": "该工作提出了一种可扩展的端到端替代方案，使模型在测试时通过参数演化而非外部脚手架来管理长期记忆，为智能体记忆的自进化机制提供了新的技术路径。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.02922",
     "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
     "titleZh": "知识图谱辅助的多智能体故事生成框架",
@@ -116,6 +444,135 @@
     "curated": false,
     "collectedAt": "2026-12-04T00:08:37.964Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04978",
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "titleZh": "已验证 Trainium 内核生成中的 Agent 记忆缩放定律",
+    "url": "https://arxiv.org/abs/2612.04978v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T04:48:21.000Z",
+    "summary": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output tokens, scales with the size of an in-context curriculum and depends on its composition. Our testbed i…",
+    "summaryZh": "该研究探讨了在形式验证背景下，编码 Agent 的搜索成本（以输出令牌衡量）如何随上下文课程的大小及其组成而变化，并将到解时间作为区分已验证设置中 Agent 质量的主要指标。",
+    "why": "该研究聚焦于形式验证场景下 Agent 记忆机制的缩放规律，为优化已验证代码生成中 Agent 的记忆利用效率提供了量化分析依据。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04967",
+    "title": "Diversity Is Measured, Not Assumed: Generating Memory Evaluations from Real Order Histories",
+    "titleZh": "PantryBenchGen：基于订单历史生成消费者记忆基准评估",
+    "url": "https://arxiv.org/abs/2612.04967v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T04:37:44.000Z",
+    "summary": "Personalization is crucial to the agentic commerce experience, and is in turn dependent on consumer memory. Most benchmarks for memory in this space evaluate an agent downstream of memory, confounding memory quality with agent behavior and harness. We present PantryBenchGen, a pipeline that generates consumer memory benchmarks at scale from order histories, and we run it on the public Delivery Hero Recommendation Dataset (DHRD). Each question is drafted by an LLM constrained by up to five semantic axes (memory type, lookup type, verb, noun, situation). LLM judges then evaluate the question-answer pair against evidence in the consumer's order history. Questions deemed unsupported then become…",
+    "summaryZh": "研究者提出PantryBenchGen管道，利用公开的Delivery Hero推荐数据集（DHRD）通过LLM生成消费者记忆基准。该流程利用LLM在五个语义轴上生成问答对，并依据订单历史证据进行LLM评估。",
+    "why": "针对现有记忆基准混淆记忆质量与代理行为的问题，提供了一种从实际订单历史中生成评估数据的自动化方法。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04847",
+    "title": "Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies",
+    "titleZh": "提示注入在LLM工具中的系统性漏洞分析",
+    "url": "https://arxiv.org/abs/2612.04847v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T02:31:05.000Z",
+    "summary": "Large language models (LLMs) deployed as autonomous agents with tool access, retrieval pipelines, and persistent memory expose an expanded attack surface. We formalize prompt injection as a control-boundary violation arising from the conflation of trusted instructions and untrusted data within LLM context windows. We introduce a threat model spanning user input, retrieval pipelines, tool outputs, and persistent memory, and develop a structured taxonomy of attack vectors. We conduct a controlled empirical evaluation across three system architectures (chatbot, retrieval-augmented system, autonomous agent) and three major LLM families (GPT-4, Claude 3.5 Sonnet, Gemini 1.5 Pro), totaling 2,100…",
+    "summaryZh": "该研究将提示注入形式化为控制边界违规，构建了涵盖用户输入、检索、工具输出及持久记忆的威胁模型。研究在GPT-4、Claude 3.5 Sonnet和Gemini 1.5 Pro三种模型族上进行了受控评估。",
+    "why": "提供了针对LLM自主代理中持久记忆等组件的提示注入攻击分类，并对多种主流模型进行了系统性实证分析。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04831",
+    "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+    "titleZh": "LongMemOS：零LLM写入的确定性企业长期记忆系统",
+    "url": "https://arxiv.org/abs/2612.04831v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-03T02:11:19.000Z",
+    "summary": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference costs, endpoint coupling, and provenance loss. We present LongMemOS, a single-executable Rust deterministic memory operating system with a zero-LLM, zero-learned-embedding write path. Incoming turns are persisted offline in an encrypted, append-only local store split at 32 KiB UTF-8 boundaries, with server-assigned monotonic sequence numbers, SHA-256 verification, and an embedded lightweight graph…",
+    "summaryZh": "LongMemOS是一个Rust实现的确定性记忆操作系统，采用零LLM和零学习嵌入的写入路径。数据以加密、追加方式存储，并通过单调序列号和SHA-256校验确保完整性。",
+    "why": "提出了一种无需调用LLM进行事实提取的确定性记忆写入方案，降低了推理成本和端点耦合，同时保留了数据溯源。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-05T06:31:49.263Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
