@@ -877,6 +877,38 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.08977",
+    "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+    "titleZh": "TRACE-J：面向视觉-语言导航的任务状态修订方法",
+    "url": "https://arxiv.org/abs/2612.08977v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-05T15:33:09.000Z",
+    "summary": "Vision-and-language navigation (VLN) requires agents to follow language instructions in unknown environments using partial visual observations. Recent VLM-based VLN approaches typically annotate candidate waypoints on the observed images and provide these annotated images along with the language instructions to VLMs for waypoint selection. However, this process faces three coupled challenges: (1) Unreliable and costly readout. Candidate ordering can influence action selection, unconstrained generation may produce invalid outputs, and token-by-token reasoning introduces latency. (2) Persistent state errors. Once accepted into task memory, incorrect judgments can propagate to dependent task s…",
+    "summaryZh": "该论文提出TRACE-J，通过基于动作条件的经验来修订任务状态，以解决视觉-语言导航中候选航点标注不可靠、状态错误累积及推理延迟等问题。",
+    "why": "提出针对VLN中状态记忆误差累积与读取代价的具体修订机制。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-08T10:55:01.562Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.08953",
     "title": "EntityStory: Entity-Memory-Guided Multi-Agent Story Visualization with Character and Object Consistency",
     "titleZh": "EntityStory：基于实体记忆引导的多智能体故事可视化",
