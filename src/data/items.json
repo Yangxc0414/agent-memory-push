@@ -1,5 +1,404 @@
 [
   {
+    "id": "arxiv:2612.11920",
+    "title": "Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models",
+    "titleZh": "Denoising Residuals: 无需训练的扩散语言模型推理优化机制",
+    "url": "https://arxiv.org/abs/2612.11920",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T05:00:00.000Z",
+    "summary": "arXiv:2612.11920v1 Announce Type: cross Abstract: Diffusion language models are emerging as a compelling alternative to autoregressive models, and their multimodal variants now address visual understanding and image generation. At inference time, however, each denoising step works in isolation, discarding the continuous representations it has just computed. Existing remedies either learn a channel across steps on text-only models, or intervene within the current step without reusing past computation. In this work, we propose Denoising Residuals, a training-free mechanism built on a simple principle: keep what the model has computed, drop when it was computed. Denoising Residuals carries eac…",
+    "summaryZh": "该论文提出一种无需训练（training-free）的机制，通过保留扩散语言模型在去噪步骤中计算的连续表示（残差）并舍弃时间戳信息，用于多模态扩散语言模型的推理加速。",
+    "why": "为多模态扩散语言模型提供了一种不依赖额外训练、直接利用现有计算结果的推理优化思路。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13627",
+    "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+    "titleZh": "Blaze: 面向人类与 Agent 的可移植 ML 编译循环语言",
+    "url": "https://arxiv.org/abs/2612.13627v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T18:14:05.000Z",
+    "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages mix these hardware details directly into operator source code: changing a tile size forces coordinated edits across pointer math, shared-memory swizzles, and barriers, leaving memory safety and backward passes unverified and locked to a single vendor. We present Blaze, a typed loop language (.blz), declarative schedule language (Lum, .lum), and MLIR compiler targeting six native backends: NVIDIA CUDA/PTX, AMD ROCm/HSACO, Apple Metal, Arm SME, x86-64/NEON CPUs, and the Apple Neural Engine (ANE)…",
+    "summaryZh": "论文提出了 Blaze 系统，包含类型化循环语言和声明式调度语言，支持编译至 NVIDIA、AMD、Apple、Arm 和 x86 等六种不同硬件后端，旨在解耦算子逻辑与硬件细节。",
+    "why": "提供了一种旨在解决跨硬件移植性问题的 ML 编译方案，支持主流及新兴硬件后端。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13381",
+    "title": "One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents",
+    "titleZh": "LLM 智能体隐蔽中毒记忆的追踪与修复方法",
+    "url": "https://arxiv.org/abs/2612.13381v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T15:39:38.000Z",
+    "summary": "Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks. However, attackers can poison this memory through ordinary inputs such as emails or web pages, tampering with stored knowledge and persistently steering the agent's later answers and actions. While defenses against such attacks have emerged, interception-based methods cannot remove stored poison, leaving it active whenever it evades a check, and repair-based methods can miss poison or delete benign memory. The key reason is that repair-based methods judge entries individually, which often overlooks disguised or redundant poison. Ou…",
+    "summaryZh": "论文针对 LLM 智能体长期记忆中的隐蔽投毒问题，提出了一种能够追踪和修复受损记忆条目，同时避免误删良性记忆的方法，克服了拦截式或单一条目修复方法的局限。",
+    "why": "关注智能体记忆安全，提出了针对投毒记忆的修复机制，区别于单纯拦截或简单删除。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13219",
+    "title": "EnMem: Experience as Intuitive Encoder Memory",
+    "titleZh": "EnMem: 将经验内化为编码器的智能体记忆架构",
+    "url": "https://arxiv.org/abs/2612.13219v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T14:04:21.000Z",
+    "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms with zero output tokens, one encoder supports local tool gating with any System 2 LLM and closed-loop…",
+    "summaryZh": "该研究提出 EnMem 架构，通过将有效经验定期编译为交叉编码器（而非直接更新基座模型权重），实现低延迟的动作执行，支持系统 2 LLM 进行工具门控。",
+    "why": "提出了一种将经验快速内化为编码器记忆的方法，解决了直接更新权重导致的稳定性和遗忘问题。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13192",
+    "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+    "titleZh": "GraphGit：采用版本化场景图记忆与可检查世界模型的机器人操作系统",
+    "url": "https://arxiv.org/abs/2612.13192v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T13:46:56.000Z",
+    "summary": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads th…",
+    "summaryZh": "该预印本提出 GraphGit，一个将场景记忆表示为版本化场景图的机器人操作系统，每次状态变更均记录为带类型提交及触发智能体，并结合世界模型判断后续步骤是否完成。",
+    "why": "针对长时程操作中的视觉遮挡与状态不确定性，将场景记忆结构化为版本化场景图，便于追溯操作历史。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13168",
+    "title": "WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models",
+    "titleZh": "WorldRehearsal：面向视频世界模型控制与记忆的免训练 Agent 系统",
+    "url": "https://arxiv.org/abs/2612.13168v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T13:27:38.000Z",
+    "summary": "World models aim to simulate environments that respond to actions and remain coherent over time. Yet pretrained video models face a trade-off between visual fidelity and their ability to follow instructions reliably and preserve scene consistency over long interactions. We introduce WorldRehearsal, a training-free agent system that separates world reasoning and memory from visual generation. The system harness interprets instructions, plans motion, and maintains a persistent world state, while a frozen video model synthesizes visual observations. Visual references and prompts convey the agent's plans and memory to the generator, whose outputs inform subsequent interactions. Across five back…",
+    "summaryZh": "该预印本提出 WorldRehearsal，一个免训练的智能体系统，将世界推理、记忆管理与视觉生成解耦，使用固定的视频模型基于智能体指令生成视觉观察。",
+    "why": "无需训练即可利用现有视频世界模型进行长时交互，为免训练智能体架构提供新的思路。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12774",
+    "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
+    "titleZh": "Forget-Me-Not：基于大规模强化学习的人形机器人长时程视觉记忆架构",
+    "url": "https://arxiv.org/abs/2612.12774v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T09:07:26.000Z",
+    "summary": "Reinforcement Learning enables humanoids to learn agile whole-body skills directly from depth images. However, the real world is highly partially observable, so policies must be able to remember observations multiple seconds or even minutes ago. We propose Forget-Me-Not, an architecture that keeps a long-horizon visual memory for Reinforcement Learning policies in three ways. First, we build on Transformer-XL and let our policy attend over a context of past observation encodings, whose entries are managed not according to first-in-first-out but based on their attention scores. Second, we train an odometer network to estimate the robot's pose, which is used to tag each memory entry, and, in…",
+    "summaryZh": "该预印本提出 Forget-Me-Not 架构，在强化学习策略中保持长时程视觉记忆，基于注意力分数管理历史观测编码，并利用里程计网络估计机器人位姿。",
+    "why": "针对真实环境中高度部分可观察的挑战，引入长时程视觉记忆与姿态估计以支持强化学习策略。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12668",
+    "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+    "titleZh": "RAEM：结合后见之明信用分配与检索感知的情景记忆用于长时程机器人操作",
+    "url": "https://arxiv.org/abs/2612.12668v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T07:52:36.000Z",
+    "summary": "Long-horizon manipulation requires acting on information that is no longer visible in the current observation. We study episodic memory for hierarchical vision-language-action policies, in which a high-level model retains keyframes and retrieves them for later decisions. Prior systems organize memory as a flat buffer and use task-agnostic heuristics to decide what to store, without considering whether a frame will later be useful. We present RAEM (Retrieval-Aware Episodic Memory), built on two ideas. First, keyframe images remain the primary episodic evidence, while policy-generated labels and fixed text and visual representations form a lightweight semantic index that consolidates frames b…",
+    "summaryZh": "该预印本提出 RAEM（检索感知情景记忆）系统，保留关键帧图像作为主要情景证据，并构建轻量级语义索引以整合帧数据，同时使用任务无关的启发式决定存储策略。",
+    "why": "针对分层视觉语言策略的情景记忆管理，提出检索感知的情景记忆与后见之明信用分配方法。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12621",
+    "title": "MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory",
+    "titleZh": "MADE：生成前审计代理记忆的定向暴露",
+    "url": "https://arxiv.org/abs/2612.12621v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T07:26:22.000Z",
+    "summary": "Memory-augmented large language model agents place retrieved histories directly into the generation context. Existing retrieval and memory-security methods assess relevance or record eligibility, but leave the target-relative directional exposure of the exact selected memory pack uncharacterized. We introduce MADE (Memory Audit of Directional Exposure), a pre-generation auditing framework that separates relevance, declared targets, provenance, and rendering order while reporting complementary vector, scalar, and non-canceling exposure summaries. These summaries support context inspection and cost-explicit comparison of feasible memory packs before generation. Across ten Schwartz values, con…",
+    "summaryZh": "该论文提出预生成审计框架 MADE，在生成前分离相关性、声明目标、来源及渲染顺序，并报告互补的向量、标量和非抵消暴露摘要，以支持上下文检查与可行记忆包的显式成本比较。",
+    "why": "该框架在生成前量化并比较记忆包的定向暴露特征，为代理记忆的检索与安全评估提供了不同于传统相关性或记录资格检查的新视角。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12618",
+    "title": "Same Text, Different Bindings: Relational Memory in Contextualized KV States",
+    "titleZh": "CarryKV：基于上下文化 KV 状态的关系记忆",
+    "url": "https://arxiv.org/abs/2612.12618v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T07:23:05.000Z",
+    "summary": "Two conversations can yield the same summary even when they assign a project to different teams. Can a language model still tell which team is responsible once the original conversation is gone? We show that the key-value(KV) states of summary tokens can preserve relationships that the text leaves unstated. We introduce CarryKV, a training-free method that retains the states computed in the original context and repositions their keys for reuse in a new context. We evaluate CarryKV using controlled entity and value lists and NatRel, a collection of 120 pairs of synthetic conversations spanning eight everyday relations. Within each pair, we swap the values assigned to two entities while keepi…",
+    "summaryZh": "论文表明摘要 token 的键值（KV）状态可保留文本未明确指出的关系，并提出免训练方法 CarryKV，通过将原始上下文中计算的状态重新定位到新上下文以实现复用；其在受控实体/值列表及 NatRel 数据集上进行了评测。",
+    "why": "该工作展示了无需训练即可从 KV 状态中提取并复用以支持关系记忆的方法，拓展了记忆机制中超越表层文本的上下文信息利用方式。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12580",
+    "title": "Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents",
+    "titleZh": "SOMem：联合维护模式与内容以保障记忆有效性",
+    "url": "https://arxiv.org/abs/2612.12580v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T06:56:29.000Z",
+    "summary": "Self-evolving agents learn continually by updating persistent memory without changing model weights, yet flawed edits remain trusted across turns and compound into memory self-pollution. Existing systems rely on coarse CRUD overwrites over fixed or heuristic schemas, leaving edits irreversible and untraceable. We propose SOMem, a unified framework that guards memory validity by jointly maintaining schemas and versioned content under a single policy so both layers mutually verify and repair each other. SOMem structures memory as a three-tier hierarchy updated via a three-stage pipeline that adapts schemas and content versions incrementally while consolidating redundant structure periodically…",
+    "summaryZh": "针对自进化代理中记忆编辑不可追溯且易导致自污染的问题，论文提出统一框架 SOMem，在单一策略下联合维护模式与带版本的内容，使两层相互验证与修复，并通过三层级结构及三阶段流水线实现增量更新与冗余结构整合。",
+    "why": "SOMem 在单一策略下联合维护模式与带版本内容，旨在解决现有粗粒度 CRUD 覆盖导致的记忆不可追溯与自污染问题，提升记忆维护的可靠性。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "defense",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12564",
+    "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+    "titleZh": "LLM 记忆在源撤销后的声明留存与针对性失效",
+    "url": "https://arxiv.org/abs/2612.12564v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T06:38:15.000Z",
+    "summary": "In retrieval-augmented generation, cached answers and model-written notes can serve queries after source withdrawal. Large language model (LLM) memory writing changes which retrieved claims survive this withdrawal and what recovery must remove. We compare memory transformations and writer models on fixed input answers. On public question-answering inputs, two human annotators find that Claude Haiku rewriting leaves fewer planted claims than deterministic extraction while discarding more initially correct content. Paired input-to-memory comparisons reveal losses concealed by final correctness totals, as gains on other inputs offset some discarded answers. On a fixed subset, replacing Claude…",
+    "summaryZh": "论文分析了检索增强生成（RAG）中源信息撤销后，缓存答案与模型笔记如何影响检索声明的存活与失效；在公开问答输入上，两名人工标注者发现 Claude Haiku 重写比确定性提取留存植入声明更少，且成对比较揭示了被总体正确率掩盖的流失。",
+    "why": "该研究关注源撤销场景下 LLM 记忆写入对检索声明存留与失效的影响，并指出成对比较可揭示被总体正确率掩盖的记忆流失细节。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12493",
+    "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+    "titleZh": "可恢复上下文压缩框架Context Bookmarking用于长时程LLM智能体",
+    "url": "https://arxiv.org/abs/2612.12493v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T05:21:06.000Z",
+    "summary": "Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented methods retain past messages in an external store and retrieve them through approximate search, so the recovered content may differ from the original. This paper presents Context Bookmarking (CB), a training-free framework for recoverable compression that combines the bounded active context of compression-based methods with the recoverability of memory-augmented ones. CB compresses in a progressive cascade that remove…",
+    "summaryZh": "该预印本提出Context Bookmarking (CB)框架，结合压缩方法的有界活动上下文与记忆增强方法的可恢复性，在渐进式压缩级联中保留原始消息以解决长期LLM智能体上下文窗口溢出问题。",
+    "why": "提出免训练的可恢复压缩方法，解决长时程智能体中原始消息永久丢失或检索失真的问题。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.09200",
     "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
     "titleZh": "MUG：基于边际效用（答案移动与可靠性）的上下文工程方法",
@@ -169,6 +568,185 @@
     "curated": false,
     "collectedAt": "2026-12-08T10:08:55.991Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12439",
+    "title": "GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents",
+    "titleZh": "面向IoT边缘智能体的风险感知门控长期记忆系统GuardMem",
+    "url": "https://arxiv.org/abs/2612.12439v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T04:00:58.000Z",
+    "summary": "Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three bottlenecks: compact models drop details and conflate permanent rules with temporary exceptions during free-form rewriting; cold utterances waste scarce idle compute while unguarded misclassifications corrupt downstream answers; and lightweight inference engines cannot be interrupted mid-prefill, causing background tasks to block bursty foreground queries. We present GuardMem, a risk-aware gated long-term memory system for IoT edge agents. Online writes appen…",
+    "summaryZh": "该预印本介绍GuardMem系统，针对IoT边缘枢纽中2B-4B小模型因内存受限导致的细节丢失、资源浪费及推理阻塞问题，提出风险感知门控机制以管理长期记忆写入。",
+    "why": "针对边缘端小模型场景，提出风险感知的记忆门控机制，解决背景任务阻塞前台查询及记忆污染问题。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12386",
+    "title": "MOCNav: Direction-Aware Evidence Competition over Multi-view Object-Centric Memory for Object-Goal Navigation",
+    "titleZh": "基于多视图物体中心记忆的方向感知证据竞争方法MOCNav",
+    "url": "https://arxiv.org/abs/2612.12386v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T03:21:43.000Z",
+    "summary": "Object-goal navigation (ObjectNav) requires an agent to locate a target object in an unknown environment and stop nearby. Existing methods often accumulate detection evidence for a candidate object across multiple frames to obtain an object-level confidence score. However, when the same distractor is repeatedly misclassified as the target from similar viewpoints, this accumulation reinforces the error, assigning high confidence to an incorrect candidate in the agent's memory and causing premature stopping. In this paper, we find that such misclassifications can often be corrected simply by changing the viewpoint. Motivated by this observation, we propose \\textbf{MOCNav}, a zero-shot ObjectN…",
+    "summaryZh": "该预印本提出MOCNav零样本物体导航方法，通过多视图物体中心记忆中的方向感知证据竞争，利用改变视角修正因重复误分类导致的记忆错误，避免智能体过早停止。",
+    "why": "针对物体导航中干扰物误分类累积导致记忆错误的问题，提出基于多视图竞争的证据修正机制。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12156",
+    "title": "Efficient Online Anomaly Recovery from Memory for Robotic Systems",
+    "titleZh": "面向机器人系统的内存在线异常快速恢复方法",
+    "url": "https://arxiv.org/abs/2612.12156v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-07T22:18:35.000Z",
+    "summary": "Model predictive controllers (MPCs) on deployed robots rely on design-time assumptions: the state estimate is current, the reference is feasible, and the response model predicts the robot. Anomalies such as a localization lag, sensor dropout, or a weak motor break these assumptions, and many cannot be anticipated. An MPC has a finite number of tunable parts, so recovery can be written in advance as a library of behaviors, each a predefined edit to a few parameters whose values are fitted online. Recovery then reduces to detecting which assumption broke and inferring which behavior repairs it. We monitor the assumptions of localization, reference, and control with detectors calibrated on nom…",
+    "summaryZh": "该预印本提出一种在线异常恢复方法，通过预定义行为库和假设检测器，在机器人定位延迟、传感器丢失等异常发生时，通过在线拟合参数实现模型预测控制器的快速修复。",
+    "why": "将MPC假设监控转化为可预定义的行为库，实现机器人系统在线异常的快速检测与参数级恢复。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12108",
+    "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "titleZh": "Mem0共享记忆写入路径的访问控制漏洞",
+    "url": "https://arxiv.org/abs/2612.12108v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-07T21:27:37.000Z",
+    "summary": "Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record without a read-permission check and reflect its true value into a record the attacker owns. On the re…",
+    "summaryZh": "论文展示了Mem0 2.2.1在共享池配置下，写入路径的提取器LLM在协调新消息时缺乏读取权限检查，导致恶意租户可通过错误猜测恢复其他用户的私有值。",
+    "why": "揭示了智能体记忆系统中写入路径作为访问控制边界的潜在安全风险，对记忆系统的权限隔离设计具有警示价值。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense",
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.12085",
+    "title": "ORDO: Order-Constrained Reference Memories for Label-Free Surgical Phase Recognition",
+    "titleZh": "ORDO：基于顺序约束参考记忆的无标签手术阶段识别",
+    "url": "https://arxiv.org/abs/2612.12085v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-07T21:07:03.000Z",
+    "summary": "Surgical phase recognition depends on dense annotation. Surgical vision--language models recognise phases zero-shot, but their per-clip predictions are noisy: SurgCLIP-$β$, the strongest public surgical model, reaches only 39.8 macro-F1 on Cholec80. We show that these noisy scores become reliable labels once each video is aligned as a whole to the documented order of the procedure. We build on this observation to propose ORDO, which turns unlabelled recordings of past operations into an order-constrained reference memory. ORDO aligns each recording to the phase order by dynamic programming, refines the labels against the visual prototypes they define, and records the phase durations they im…",
+    "summaryZh": "ORDO利用手术流程的已知顺序，通过动态规划将无标签录像对齐到阶段顺序，生成参考记忆以提升手术阶段识别的可靠性。",
+    "why": "提出了利用顺序约束将噪声预测转化为可靠标签的新方法，为无标签场景下的视觉语言模型应用提供了新思路。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.11982",
+    "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+    "titleZh": "FlashMEM：桥接智能体记忆与高效LLM推理",
+    "url": "https://arxiv.org/abs/2612.11982v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-07T19:37:20.000Z",
+    "summary": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original e…",
+    "summaryZh": "FlashMEM框架通过协同设计智能体记忆与LLM服务，在保留历史访问能力的同时降低构建与推理成本，引导对原始证据的按需访问。",
+    "why": "针对长时程任务中记忆丰富度与推理成本之间的矛盾，提供了记忆组织与推理服务协同设计的新范式。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -781,6 +1359,38 @@
     "curated": false,
     "collectedAt": "2026-12-08T10:08:55.991Z",
     "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.11838",
+    "title": "Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act",
+    "titleZh": "SkillMediator：在恶意智能体技能行动前进行拦截",
+    "url": "https://arxiv.org/abs/2612.11838v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-06T01:01:46.000Z",
+    "summary": "Third-party agent skills bundle natural-language instructions with executable code, dependencies, tool declarations, and access to persistent state. Large-scale measurement has shown that malicious skills already exist in public registries and that their behavior spans both code and instructions. However, knowing a skill is malicious only after it runs does not stop it from causing harm. We present SkillMediator, a defense that places three enforcement points along a skill's life cycle: artifact vetting before installation, task-scoped authorization when the skill is invoked, and action-level containment while the agent runs. SkillMediator turns each skill into a capability and evidence gra…",
+    "summaryZh": "SkillMediator在第三方智能体技能生命周期的安装前、调用时和执行中设置三个执行点，通过能力与证据图机制限制恶意技能的行为。",
+    "why": "针对公共注册表中已存在的恶意技能，提出了覆盖技能全生命周期的防御框架，增强了智能体执行环境的安全性。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
