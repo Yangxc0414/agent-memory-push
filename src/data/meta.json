@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-09T17:58:48.321Z",
-  "lastSuccessAt": "2026-12-09T17:58:48.321Z",
-  "generatedAt": "2026-12-09T17:58:48.321Z",
+  "checkedAt": "2026-12-10T13:29:07.099Z",
+  "lastSuccessAt": "2026-12-10T13:29:07.099Z",
+  "generatedAt": "2026-12-10T13:29:07.099Z",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-10",
   "seed": false,
-  "added": 1,
-  "updated": 197,
-  "items": 1072,
+  "added": 17,
+  "updated": 178,
+  "items": 1089,
   "sourcesOk": 22,
   "sourcesTotal": 22,
   "llm": {
@@ -16,7 +16,23 @@
     "error": null
   },
   "addedIds": [
-    "web:https://www.ithome.com/1/039/549.htm"
+    "arxiv:2612.13755",
+    "arxiv:2612.13756",
+    "arxiv:2612.15489",
+    "arxiv:2612.15347",
+    "arxiv:2612.15265",
+    "arxiv:2612.14996",
+    "arxiv:2612.14993",
+    "arxiv:2612.14626",
+    "arxiv:2612.14510",
+    "arxiv:2612.14495",
+    "arxiv:2612.14437",
+    "arxiv:2612.14388",
+    "arxiv:2612.14254",
+    "arxiv:2612.14093",
+    "arxiv:2612.14088",
+    "arxiv:2612.14078",
+    "arxiv:2612.14007"
   ],
   "coverage": {
     "coreComplete": true,

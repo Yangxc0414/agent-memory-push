@@ -1,5 +1,150 @@
 [
   {
+    "id": "arxiv:2612.13755",
+    "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+    "titleZh": "Dial2Lang: 蒸馏语言记忆的涌现语言与零样本迁移框架",
+    "url": "https://arxiv.org/abs/2612.13755",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T05:00:00.000Z",
+    "summary": "arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language specifications or rely on raw dialogue that lacks the abstraction needed for stable and transferable linguistic conventions. We present Dial2Lang, a novel memory-driven framework in which agents iteratively distill interaction histories into role-specific linguistic insights, without any parameter updates or prior language knowledge. Experiments on the referential game and SwarmBench demonstrate that Dial2Lang achi…",
+    "summaryZh": "该研究提出一种记忆驱动框架，让智能体无需参数更新或先验语言知识，通过迭代蒸馏交互历史形成特定角色的语言洞见。论文在指代游戏和SwarmBench上验证了该方法在涌现语言及零样本迁移任务中的表现。",
+    "why": "区别于依赖预定义符号或原始对话的方法，展示了通过记忆蒸馏实现跨任务语言迁移的新路径。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13756",
+    "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+    "titleZh": "SeaMem: 面向长期智能体记忆的结构化证据访问",
+    "url": "https://arxiv.org/abs/2612.13756",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T05:00:00.000Z",
+    "summary": "arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system. Long-context reading errs on a quarter of single-hop fact consolidation questions whose answer is in context. What determines the answer is which original records reach the model. We therefore define memory's task as evidence access: delivering the few original records a question requires. Reading by cue leaves two gaps: a visible gap, where a record already read…",
+    "summaryZh": "作者指出现有记忆系统在单跳事实整合上常不如LLM直接读取长上下文，因此将记忆任务定义为“证据访问”，即交付问题所需的少量原始记录。",
+    "why": "挑战了“记忆即长上下文”的常规认知，提出以精准检索原始记录而非简单堆叠历史为核心目标。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.15489",
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "titleZh": "pix2mem-agent: 学习编写个人化视觉上下文的智能体记忆",
+    "url": "https://arxiv.org/abs/2612.15489v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T18:59:28.000Z",
+    "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement learning with a dual reward that balances contextual informativeness and visual fidelity, without access to downstream questions. Experiments demonstrate a 12.3% improvement in downstream question-answer…",
+    "summaryZh": "该智能体利用强化学习将孤立图像描述转化为包含跨图像、跨时间个人关联的上下文记忆，在不访问下游问题的情况下进行训练。实验显示其提升了下游问答效果。",
+    "why": "将视觉记忆从静态描述升级为具备个人关联的动态上下文，探索了RL在无监督信号下的记忆构建能力。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.15347",
+    "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+    "titleZh": "EvoHint: 通过可学习提示生成器进化智能体工具链",
+    "url": "https://arxiv.org/abs/2612.15347v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T17:32:16.000Z",
+    "summary": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to adapt hints to the evolving agent using feedback from task outcomes. We introduce EvoHint, a framework that jointly trains an agent and a dedicated generator of reflective hints: guidance conditioned on the agent's own attempt and optimized using rewards from subsequent hint-conditioned attempts. The generator draws on a persistent memory of effective hints, adapting retrieved hints to the observed attempt. Fresh same-task agent rollouts provide outcome feedback for generator training and select…",
+    "summaryZh": "该框架联合训练智能体与反思式提示生成器，利用任务结果反馈优化提示，并依赖持久记忆检索有效提示以适应智能体策略的演化。",
+    "why": "展示了记忆机制如何支持“提示生成器”的动态调整，实现智能体与辅助工具的共同进化。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.15265",
+    "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+    "titleZh": "SPELL：基于彩色Petri网与属性图操作记忆的规划系统",
+    "url": "https://arxiv.org/abs/2612.15265v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T16:35:22.000Z",
+    "summary": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem. A Colored Petri Net plan-space graph declares capability requirements and possible outcomes; a schema-driven property graph records target knowledge. Typed capability tokens connect them. Deterministic routines check bindings, search category-level dependencies and process observations, while large language models (LLMs) support extraction, candidate selection and runtime decisions. We formalize witness preservation and a category-reachability bound…",
+    "summaryZh": "该系统针对授权网络评估场景，通过彩色Petri网声明能力需求与结果，结合记录目标知识的属性图，利用类型化能力令牌连接两者。确定性例程处理绑定检查和依赖搜索，而大语言模型则支持信息提取、候选选择和运行时决策。",
+    "why": "展示了将形式化的状态机规划（Petri网）与结构化记忆（属性图）结合，用于解决不完全信息下行动规划的具体工程路径。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "web:https://www.ithome.com/1/039/549.htm",
     "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
     "titleZh": "Unity 中国与吉利汽车签约成立联合研究中心",
@@ -24,6 +169,200 @@
     "curated": false,
     "collectedAt": "2026-12-09T17:58:48.321Z",
     "provenance": "news-ithome",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14996",
+    "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+    "titleZh": "CompassRAG：具备动态证据记忆的多轮图检索增强生成框架",
+    "url": "https://arxiv.org/abs/2612.14996v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T13:47:08.000Z",
+    "summary": "Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieval and reasoning, motivating the extension of GraphRAG to multi-turn settings. However, existing multi-turn GraphRAG methods face two limitations: evidence from earlier turns is often left implicit in the reasoning context, and graph retrieval adapts weakly to evolving evidence needs across turns. To address these limitations, we introduce CompassRAG, a multi-turn GraphRAG framework with dynamic evidence memory and retrieval. CompassRAG maintains a Dynamic Evidence Graph (DEG…",
+    "summaryZh": "针对现有方法在多轮对话中早期证据隐式存在及图检索适应性弱的问题，该框架引入动态证据图。它通过显式维护动态证据记忆和调整检索策略，以更好地适应随着对话推进而变化的证据需求。",
+    "why": "解决了多轮GraphRAG中上下文证据管理松散的问题，提出了通过动态记忆机制增强检索适应性的具体方法。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14993",
+    "title": "OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision",
+    "titleZh": "OPSDM：基于双视角监督的同策略自蒸馏个性化记忆方法",
+    "url": "https://arxiv.org/abs/2612.14993v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T13:45:50.000Z",
+    "summary": "Personalized agents are designed to support users over extended horizons by maintaining coherent memories of user preferences and behaviors that align with users' evolving goals. Existing learning-based approaches predominantly cast memory management as a long-horizon reinforcement learning (RL) problem driven by sparse terminal rewards. However, trajectory-level feedback suffers from severe temporal credit assignment across dozens of dialogue chunks, provides insufficient fine-grained operational guidance on whether to create or update entries, and incurs prohibitive query-time latency or off-policy state drift. We propose OPSDM, a framework that reformulates long-horizon personalized memo…",
+    "summaryZh": "该方法针对基于强化学习的长期记忆管理存在的时序信用分配困难及查询延迟高的问题，提出了一种重构长程个性化记忆管理的框架。它利用同策略自蒸馏技术，通过双视角监督提供细粒度的操作指导，以决定创建或更新记忆条目。",
+    "why": "提供了一种替代传统稀疏奖励强化学习的新路径，通过自蒸馏机制降低长期记忆管理的计算开销并提升细粒度控制能力。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14626",
+    "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+    "titleZh": "多粒度树状记忆：为长期对话代理保留时间局部性",
+    "url": "https://arxiv.org/abs/2612.14626v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T09:19:15.000Z",
+    "summary": "Long-term memory is essential for agents operating across extended interactions. Recent systems increasingly implement this capability through elaborate architectures, including graphs, hierarchies, operating-system abstractions, and multi-agent controllers. However, many still construct memory by extracting atomic records from individual turns or overlapping windows and reconnecting them afterward. This atomize-then-reconnect workflow creates two problems. First, reliable extraction often requires surrounding dialogue, so the same context is repeatedly supplied across generative writes, increasing construction cost. Second, separately writing facts extracted from the same local event withi…",
+    "summaryZh": "针对现有方法通过“原子化后重连”工作流构建记忆导致的重复上下文供给成本和同一事件事实分离写入问题，该架构采用多粒度树结构。旨在通过保留时间局部性，减少构建成本并更有效地组织来自同一局部事件的记忆。",
+    "why": "指出了当前原子化记忆提取方式的效率缺陷，并提出通过树状结构保留时间局部性来优化记忆构建成本和组织逻辑。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14510",
+    "title": "GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering",
+    "titleZh": "GazeMem：基于注视引导的长视频问答对象记忆机制",
+    "url": "https://arxiv.org/abs/2612.14510v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T07:50:11.000Z",
+    "summary": "A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video. Existing long-video question answering (QA) systems often rely on clip-level scene descriptions for retrieval, but these can omit individual objects and their details. Tracking and describing every detected object is costly, while the objects relevant to future questions are unknown. We introduce GazeMem, a gaze-guided object memory that augments existing QA systems with detailed object evidence. The wearer's gaze determines which objects receive detailed records. Because a brief look may not re…",
+    "summaryZh": "GazeMem通过引入基于用户注视引导的对象记忆模块来增强现有长视频问答系统，利用佩戴者注视的对象生成详细的证据记录，以解决基于片段级场景描述检索时容易遗漏特定对象细节的问题。",
+    "why": "在现有长视频问答系统普遍依赖片段级描述检索易漏对象细节的痛点上，提供了基于注视引导的针对性对象级记忆补充方案。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14495",
+    "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+    "titleZh": "HERM-VLA：混合情景-递归记忆的长时程具身操作增强模型",
+    "url": "https://arxiv.org/abs/2612.14495v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T07:34:36.000Z",
+    "summary": "Vision-Language-Action (VLA) models have emerged as a powerful paradigm for closed-loop robot control, yet their limited memory remains a critical bottleneck for long-horizon embodied manipulation. Existing memory-augmented VLAs typically rely on short temporal windows, recurrent memory, or keyframe-based visual memories. These approaches either emphasize recent context, compress away long-range information, or commit to keyframes before later decisions reveal what is needed, making it difficult to jointly maintain temporal continuity and preserve task-relevant evidence over long horizons. To address these limitations, we propose \\textbf{HERM-VLA}, a Hybrid Episodic-Recurrent Memory Vision-…",
+    "summaryZh": "HERM-VLA提出了一种混合情景-递归记忆（Hybrid Episodic-Recurrent Memory）增强的视觉-语言-动作模型，旨在解决现有VLA模型在长时程操作任务中难以兼顾时间连续性与保留任务相关证据的瓶颈。",
+    "why": "打破了现有记忆增强VLA通常只能依赖短时序窗口、纯递归记忆或预设关键帧的局限，探索了混合记忆在长时程具身操作中的联合保留能力。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14437",
+    "title": "Consistent Multi-Image Multi-Turn Editing with Memory-Conditioned Fusion",
+    "titleZh": "基于记忆条件融合的多图多轮图像编辑方法",
+    "url": "https://arxiv.org/abs/2612.14437v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T06:36:05.000Z",
+    "summary": "Recent diffusion-based image editing models have demonstrated strong capabilities in instruction-driven visual manipulation. However, existing methods still struggle in realistic workflows that involve multiple reference images and extended multi-turn edits: they often fail to disentangle visual information across references and suffer from identity drift and quality degradation as edits accumulate. To address these limitations, we first construct a dedicated multi-turn multi-image dataset consisting of chained editing trajectories, where each turn includes a source image, a reference image, and a textual instruction, and the output is fed into the next turn. Built upon this data foundation…",
+    "summaryZh": "该方法针对现有扩散模型在多参考图、多轮编辑场景下的身份漂移和质量退化问题，构建了包含链式编辑轨迹的多轮多图数据集，并提出了相应的记忆条件融合机制。",
+    "why": "解决了现有扩散模型在复杂、多参考、多轮真实工作流中难以解耦多参考图像视觉信息，以及编辑累积导致的身份漂移与画质衰减问题。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14388",
+    "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+    "titleZh": "RoboMemo：语义引导的长时程视觉-语言-动作策略在线记忆框架",
+    "url": "https://arxiv.org/abs/2612.14388v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T05:47:24.000Z",
+    "summary": "Long-horizon manipulation is inherently non-Markovian, as successful execution depends on task-relevant events that are no longer observable in the current input. While memory-augmented policies retain past experience, most actions merely move the robot, and only the few that cause a task-relevant change warrant a memory update. Effectively maintaining and utilizing semantic-guided online memory raises two coupled challenges: identifying when the observation stream provides sufficient evidence to record such a change, and how the retained history can be turned into actionable context for subsequent execution. We introduce RoboMemo, a semantic-guided online memory framework that couples memo…",
+    "summaryZh": "RoboMemo提出了一个语义引导的在线记忆框架，用于长时程操作策略，旨在解决非马尔可夫任务中识别何时记录相关事件变化以及如何将保留历史转化为可执行上下文的双重挑战。",
+    "why": "区别于机械记录大部分动作的做法，该方法重点解决如何精确识别任务相关的状态变化以更新在线记忆，并将其有效转化为后续动作的上下文证据。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-embodied",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -56,6 +395,157 @@
     "curated": false,
     "collectedAt": "2026-12-09T10:08:43.425Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14254",
+    "title": "Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models",
+    "titleZh": "RSU：基于风险敏感约束的大模型记忆遗忘方法",
+    "url": "https://arxiv.org/abs/2612.14254v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T03:41:16.000Z",
+    "summary": "Machine unlearning for language models typically optimizes average forgetting losses, yet individual items may remain highly extractable. Across synthetic corporate secrets and the TOFU benchmark, we show that models unlearned by NPO, GradDiff, and recent distributionally robust methods can exhibit mean forget negative log-likelihood above that of a retrained reference while still disclosing individual items under stochastic decoding. We propose Risk-Sensitive Unlearning (RSU), a reference-free framework that minimizes retain loss subject to an explicit budget on aggregated per-item disclosure-risk proxies using SmoothMax or Conditional Value-at-Risk (CVaR). RSU combines an unlikelihood pri…",
+    "summaryZh": "该论文指出大模型在平均遗忘损失优化下，个体敏感信息仍可能被提取，并提出无需参考模型的风险敏感遗忘（RSU）框架，通过限制逐条信息披露风险预算来增强遗忘的安全性。",
+    "why": "针对现有遗忘方法中个体信息泄露的盲点，提供了基于风险预算约束的新解决思路，有助于提升大模型隐私遗忘的精细度与可靠性。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14093",
+    "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+    "titleZh": "Post-Graph-RAG：PostgreSQL 中具备治理能力的智能体记忆",
+    "url": "https://arxiv.org/abs/2612.14093v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T23:36:31.000Z",
+    "summary": "Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layers inside one PostgreSQL database. Continuous-time Signals store unbounded latent direct and propagated accumulators with exact half-life decay, bounded tanh readout, bi-temporal and hub-safe ripples, and zero-residual retraction. A three-layer Concept overlay builds acyclic taxonomic DAGs and risk-…",
+    "summaryZh": "该预印本提出一种基于 PostgreSQL 的智能体记忆系统，通过引入连续时间衰减信号、概念叠加层和自审计本体，解决长生命周期智能体中记忆失效、数据源过期及模式漂移问题。",
+    "why": "展示了将数据治理与记忆生命周期管理结合的工程实践，为构建可审计、抗过时的长时记忆系统提供了基于数据库的参考架构。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14088",
+    "title": "PCMF: Turning Visual Context into Persistent Evidence with Surprise-Adaptive Memory",
+    "titleZh": "PCMF：利用惊奇自适应记忆提升视觉上下文利用",
+    "url": "https://arxiv.org/abs/2612.14088v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T23:23:38.000Z",
+    "summary": "Modern vision encoders produce increasingly long streams of visual tokens, but making more evidence available does not ensure that an autoregressive decoder will continue to use it. We introduce the Persistent Contextual Memory Framework (PCMF), a surprise-adaptive visual context memory that couples learned persistent priors with input-specific neural memory updated by associative gradient surprise. PCMF either replaces a controlled caption decoder or refines the visual prefix of a frozen vision-language model through a zero-start residual path. Across four controlled visual interfaces, PCMF raises CIDEr by 9.13-11.05 points. On frozen Qwen2.5-VL-3B, it improves all eight caption metrics at…",
+    "summaryZh": "PCMF 框架将学习到的持久先验与基于关联梯度惊奇更新的神经记忆相结合，作为视觉提示的残留路径以增强视觉语言模型表现，相关实验为作者自测数据。",
+    "why": "通过惊奇自适应机制解决视觉编码器长上下文在自回归解码中易被忽略的问题，为视觉模型的记忆利用提供了新的优化视角。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14078",
+    "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models",
+    "titleZh": "GPS-VLA：支持视觉语言动作模型的感知与符号记忆",
+    "url": "https://arxiv.org/abs/2612.14078v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T23:15:47.000Z",
+    "summary": "Vision-Language-Action (VLA) models have recently made significant progress in manipulation tasks; however, they still struggle with multi-stage, long-horizon, and non-Markovian tasks. These tasks require memory beyond current observations, often requiring the retention of both fine-grained visual information from past observations and task-specific knowledge accumulated across events. Existing approaches use keyframes, context-window scaling, textual memory, or explicit records, and some combine multiple representations. However, combining these representations does not guarantee that both effectively contribute to action generation: task-level descriptions may lack the spatial grounding n…",
+    "summaryZh": "该研究提出 GPS-VLA 方法，通过结合基于视觉的感知记忆和基于事件的符号记忆，改进视觉语言动作（VLA）模型在长时程、非马尔可夫任务中对细粒度视觉信息和任务知识的保留。",
+    "why": "弥补了现有 VLA 模型在长时程任务中缺乏记忆能力的短板，通过双通道记忆机制增强了模型处理复杂多阶段任务的空间落地与知识积累能力。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.14007",
+    "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+    "titleZh": "去混淆记忆机制：机器学习工程师智能体的研究",
+    "url": "https://arxiv.org/abs/2612.14007v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T21:40:21.000Z",
+    "summary": "The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-end process of machine learning (ML) research and development (R&D). However, existing ML engineer agents typically promote or demote hypotheses in memory based on the final outcome of the episode in which they are tested. Such outcome-based memory updates are highly confounded: a negative outcome may result from factors unrelated to the hypothesis itself, causing valid hypotheses to be incorrectly demoted and permanently excluded from subsequent research. We refer to genuinely valid hypotheses that receive a confounded negative outcome in an…",
+    "summaryZh": "论文指出现有基于LLM的机器学习工程师智能体通常根据单次任务最终结果更新记忆，这可能导致与假设无关的因素干扰有效假设的保留，因此作者提出了去混淆记忆机制来避免有效假设因混淆的负面结果被永久排除。该研究以预印本形式发布。",
+    "why": "该研究提出了针对智能体记忆更新中混淆因素的具体机制，有助于理解跨任务自改进系统在因果归因方面的潜在缺陷及其改进方法。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-10T13:29:07.099Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
