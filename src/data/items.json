@@ -92,6 +92,38 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.17124",
+    "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+    "titleZh": "RoMem：面向多智能体系统的角色拥有记忆框架",
+    "url": "https://arxiv.org/abs/2612.17124v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T17:09:35.000Z",
+    "summary": "LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience is generated: it emerges from agent-owned structured records connected by communication, handoffs, feedback, and dependencies. We propose RoMem, a role-owned memory framework that aligns memory organization with this collaborative generation process. RoMem stores agent-produced records in owner-sp…",
+    "summaryZh": "该论文提出RoMem框架，通过存储由智能体生成的记录来对齐多智能体协作经验的生成过程，解决了现有共享或去中心化记忆设计与协作经验结构不匹配的问题。",
+    "why": "提供了基于角色拥有的记忆组织方式，针对性解决多智能体系统中协作经验复用时的结构失配问题。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T15:01:50.905Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.17084",
     "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
     "titleZh": "Fixed Memory, Long Context: 面向未修改语言模型的语义重力场",
@@ -153,6 +185,38 @@
     "curated": false,
     "collectedAt": "2026-12-11T14:00:21.687Z",
     "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16703",
+    "title": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+    "titleZh": "Quantinuum H2 处理器验证长上下文量子记忆优势",
+    "url": "https://arxiv.org/abs/2612.16703v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T13:02:58.000Z",
+    "summary": "How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specifically by encoding relational information from history into quantum states, with the retrieval method determined by subsequent queries. In a controlled long-context relational task, we rigorously establish an upper bound on accuracy achievable by any classical memory given a fixed capacity and surpass this limit on the Quantinuum H2 trapped-ion processor. When storing relationships among 64 and 128 people, the single shot accuracy was 0.965 and 0.882, respectively, higher t…",
+    "summaryZh": "作者在Quantinuum H2 trapped-ion 处理器上测试了基于量子状态编码关系信息的记忆方法，在存储64人和128人关系的任务中，单次准确率分别达到0.965和0.882，超越了固定容量下经典记忆的理论上限。",
+    "why": "展示了量子计算在长上下文关系记忆检索中的具体实验结果，突破了经典记忆在固定容量下的精度上限。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T15:01:50.905Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -299,6 +363,39 @@
     "curated": false,
     "collectedAt": "2026-12-10T13:29:07.099Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.15812",
+    "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+    "titleZh": "通过对抗图像劫持多模态LLM遗忘攻击",
+    "url": "https://arxiv.org/abs/2612.15812v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-09T21:34:29.000Z",
+    "summary": "Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal compliance. Machine unlearning has been proposed to erase such content efficiently by directly fine-tuning the model on the images to be forgotten. In this paper, we show that multimodal unlearning opens a new attack surface. By adding a carefully crafted perturbation to the benign image in an unlearning request, an attacker can build an adversarial request that stays faithful to the benign one both visually and in the knowledge it evokes, yet hijacks unlearning to erase knowledge unrelated to the request. We demonstrate this atta…",
+    "summaryZh": "该研究指出多模态机器遗忘存在攻击面，攻击者可在良性图像中添加精心设计的扰动，构建在视觉和知识上看似忠实的对抗请求，从而劫持遗忘过程以擦除与请求无关的知识。",
+    "why": "揭示了多模态遗忘机制中的新安全漏洞，即通过对抗样本可以非预期地擦除无关知识。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T15:01:50.905Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -820,6 +917,38 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-09T10:08:43.425Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.13544",
+    "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+    "titleZh": "基于策略蒸馏的学生模型能力恢复、迁移与遗忘研究",
+    "url": "https://arxiv.org/abs/2612.13544v2",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-08T17:20:56.000Z",
+    "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests recovery of the teacher's expertise in the distilled domain, transfer of the teacher's expertise in domains the student never sees, and forgetting of skills…",
+    "summaryZh": "该论文在现实实验设置下严谨研究了基于策略蒸馏（OPD）中学生从教师继承专长的程度，具体分析了在蒸馏领域的专长恢复、在未见过领域的技能迁移以及技能遗忘情况。",
+    "why": "系统量化了蒸馏过程中学生模型在恢复、迁移和遗忘三个维度的具体表现，填补了OPD机制理解上的空白。",
+    "topics": [
+      "adjacent"
+    ],
+    "tags": [
+      "相关智能体研究"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T15:01:50.905Z",
     "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
