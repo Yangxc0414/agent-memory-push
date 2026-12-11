@@ -1,35 +1,28 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-11T15:01:50.905Z",
-  "lastSuccessAt": "2026-12-11T15:01:50.905Z",
-  "generatedAt": "2026-12-11T15:01:50.905Z",
+  "checkedAt": "2026-12-11T20:59:21.675Z",
+  "lastSuccessAt": "2026-12-11T20:59:21.675Z",
+  "generatedAt": "2026-12-11T20:59:21.675Z",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "seed": false,
-  "added": 4,
-  "updated": 179,
+  "added": 0,
+  "updated": 184,
   "items": 1101,
-  "sourcesOk": 21,
+  "sourcesOk": 22,
   "sourcesTotal": 22,
   "llm": {
     "used": true,
     "error": null
   },
-  "addedIds": [
-    "arxiv:2612.17124",
-    "arxiv:2612.16703",
-    "arxiv:2612.15812",
-    "arxiv:2612.13544"
-  ],
+  "addedIds": [],
   "coverage": {
-    "coreComplete": false,
+    "coreComplete": true,
     "recallOk": true,
     "fallbackOk": true,
     "usable": true,
-    "degraded": true,
-    "criticalFailed": [
-      "arxiv-embodied"
-    ],
+    "degraded": false,
+    "criticalFailed": [],
     "supplementalFailed": [],
     "fallbackFailed": [],
     "optionalFailed": []
