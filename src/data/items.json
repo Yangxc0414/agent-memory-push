@@ -1,5 +1,248 @@
 [
   {
+    "id": "arxiv:2612.15525",
+    "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+    "titleZh": "SwiftMem：基于纯文本文件和简单工具的轻量级LLM Agent记忆系统",
+    "url": "https://arxiv.org/abs/2612.15525",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T05:00:00.000Z",
+    "summary": "arXiv:2612.15525v1 Announce Type: new Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory system that uses plain text files and three simple memory tools. SwiftMem introduces memory probing to guide retrieval decisions, tag-based query enhancement to improve retrieval quality, and Adaptive Memory Subset Selection to balance retrieval utility and cost. Experiments on two benchmarks show that SwiftMem achieves superior memory performance while substantially reducing token consumption comp…",
+    "summaryZh": "该研究提出SwiftMem系统，旨在解决现有工具型记忆系统带来的额外Token开销。系统采用纯文本文件和三种简单记忆工具，并引入记忆探测、基于标签的查询增强及自适应记忆子集选择机制。实验显示其在两个基准测试中实现了优越的记忆性能，同时显著降低了Token消耗。",
+    "why": "提出了针对工具型记忆系统高Token开销的轻量化解决方案，通过简化工具链和自适应选择机制平衡检索效用与成本。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16239",
+    "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+    "titleZh": "基于状态分组的任务记忆降低LLM Agent批量验证中的重复读取",
+    "url": "https://arxiv.org/abs/2612.16239",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T05:00:00.000Z",
+    "summary": "arXiv:2612.16239v1 Announce Type: cross Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In 96 Claude Haiku 5.5 continuations on 12 synthetic invoice and ticket batches, we scripted shared scan prefixes and cleared history after two or four pages. Grouping reduced mean exact rereads of cleared pages over the next 20 tool calls from 10.21 to 4.73 per run (paired difference -5.48, descriptive 95% interval [-6.85,-4.06]). Almost all of the difference came after the first call. By call 160, 43/48 grouped and 30…",
+    "summaryZh": "该研究对比了顺序ID条目与基于状态标题的分组清单在LLM Agent批量验证场景下的表现。在96次Claude Haiku 5.5续写实验中，状态分组将平均精确重复读取次数从10.21次降低至4.73次，表明状态分组策略有助于减少已扫描页面的重复读取。",
+    "why": "通过简单的记忆分组方式（状态标题 vs 顺序ID）量化并降低了Agent在批量任务中的重复读取率，为任务记忆结构设计提供了具体优化思路。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2603.16197",
+    "title": "Benchmark Contamination, Surface-Pattern Reliance, and Behavioral Memorization Across Six Frontier Models",
+    "titleZh": "六款前沿大模型基准测试污染与表面模式依赖审计",
+    "url": "https://arxiv.org/abs/2603.16197",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T05:00:00.000Z",
+    "summary": "arXiv:2603.16197v2 Announce Type: replace-cross Abstract: Public leaderboards increasingly suggest that large language models (LLMs) surpass human experts on benchmarks spanning academic knowledge, law, and programming. Yet most benchmarks are fully public, their questions widely mirrored across the internet, creating systematic risk that models were trained on the very evaluation data. We present a rigorous multi-method contamination audit of six LLMs (GPT-4o, GPT-4o-mini, DeepSeek-R1, DeepSeek-V3, Llama-3.3-70B, and Qwen3-235B) conducted with public APIs. Experiment 1 applies a lexical contamination pipeline to 513 MMLU questions across all 57 subjects, finding that 13.8% of items appear…",
+    "summaryZh": "该研究对六款前沿LLM（GPT-4o、DeepSeek-R1、Llama-3.3-70B等）进行了基准测试污染审计。通过词汇污染流水线分析513道MMLU题目，发现13.8%的题目存在被模型训练数据覆盖的风险，揭示了公共基准测试中系统性的数据污染问题。",
+    "why": "通过多方法审计量化了主流模型在公共基准测试中的污染程度，为评估模型真实能力提供了重要的数据质量参考。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.17084",
+    "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+    "titleZh": "Fixed Memory, Long Context: 面向未修改语言模型的语义重力场",
+    "url": "https://arxiv.org/abs/2612.17084v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T16:52:27.000Z",
+    "summary": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On Gemma 4 E2B, a model of about 2B effective parameters trained to 128K tokens, SGF's resident state,…",
+    "summaryZh": "该研究提出语义重力场（SGF）方法，作为未修改模型KV缓存的免训练替代方案。SGF通过固定大小的语义场表示历史，并将精确细节写入磁盘的轨道记忆，在需要时重新引入上下文。实验在Gemma 4 E2B模型上评估了该方案的固定状态特性。",
+    "why": "提出了一种无需重训练即可扩展长上下文且保持固定内存占用的架构级创新，通过分离语义场与轨道记忆优化了长文本处理的内存效率。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16892",
+    "title": "MemCtrl: Do users have control over their agent's memory?",
+    "titleZh": "MemCtrl：探讨用户对Agent记忆的删除与控制权限",
+    "url": "https://arxiv.org/abs/2612.16892v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T15:07:23.000Z",
+    "summary": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely focuses on improving memory retention and personalization, implicitly assuming that everything should be memorized whenever capacity permits. We instead start from the premise that users may want some information forgotten while keeping other information in memory. We observe such behavior in the wild: in real-world user--ChatGPT conversations, users explicitly request that specific information be removed or disregar…",
+    "summaryZh": "该论文基于真实用户与ChatGPT的对话数据，指出用户存在明确要求Agent遗忘特定信息的实际需求。作者提出MemCtrl框架，从用户可能希望部分信息被遗忘而非全部保留的前提出发，探索用户对Agent记忆的控制权。",
+    "why": "打破以往仅关注记忆保留与个性化的假设，将视角转向用户主动遗忘与记忆控制，为Agent记忆管理提供了新的交互维度。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16433",
+    "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+    "titleZh": "GUI Agent记忆基准：像素记忆在公开测试中几乎未被考察",
+    "url": "https://arxiv.org/abs/2612.16433v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T09:37:13.000Z",
+    "summary": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench can be reopened; even within MemU-Bench, none of its five unrecoverable visual tasks keeps a pixel advantage over frontier task-blind captions. Still, a published screenshot memory (DualMem) beats captions on AndroTMem. We show this gain reflects trajectory context rather than item pixels, with…",
+    "summaryZh": "通过对14个基准中5152个任务的审计，研究发现公开GUI Agent基准几乎不测试像素记忆，因为绝大多数视觉项目在离线后均可重新打开。研究指出DualMem在AndroTMem上的优势主要源于轨迹上下文而非像素本身。",
+    "why": "揭示了现有GUI Agent评测在视觉记忆维度的盲区，指出像素记忆测试的有效条件，有助于区分截图记忆与文本记忆的适用场景。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16165",
+    "title": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
+    "titleZh": "空间锚定终身记忆：提升具身Agent任务规划的安全性",
+    "url": "https://arxiv.org/abs/2612.16165v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T05:50:50.000Z",
+    "summary": "Embodied agents operating in open-world environments require lifelong learning capabilities to accumulate knowledge and accomplish a stream of diverse tasks continuously. Recent advances in large Vision-Language Models (VLMs) have revolutionized high-level task planning for embodied agents through rich semantic priors and zero-shot reasoning, but ensuring physical safety remains a critical challenge. Existing methods primarily treat safety as an instantaneous judgment based on the current observation, leaving agents with no persistent awareness of potential hazards encountered previously. Especially in lifelong scenarios, an agent continuously faces new safety hazards that are never reset.…",
+    "summaryZh": "针对具身Agent在开放环境中缺乏对过往潜在危险持久感知的问题，该研究提出一种空间锚定的终身记忆机制。该机制帮助Agent在连续任务中保持对历史安全隐患的意识，以弥补现有方法仅基于当前观察进行瞬时安全判断的不足。",
+    "why": "将终身学习与安全规划结合，通过持久化记忆解决动态环境中重复遭遇新隐患时的安全性问题，弥补了瞬时判断方法的缺陷。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.16148",
+    "title": "Adaptive Memory-Augmented Large Multimodal Model for Unified Video Segmentation and Understanding",
+    "titleZh": "自适应记忆增强多模态模型：用于视频分割与理解",
+    "url": "https://arxiv.org/abs/2612.16148v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T05:25:51.000Z",
+    "summary": "Multimodal large language models exhibit powerful open-ended reasoning for images and short videos. Yet for video segmentation and understanding, existing approaches mostly depend on instant observations or implicit temporal propagation within the backbone, failing to explicitly and efficiently leverage task-related historical visual cues. The limitation is aggravated under difficult conditions such as appearance shifts, occlusion, rapid motion and distracting objects. To mitigate this issue, we present an adaptive memory-augmented multimodal large model for video segmentation and understanding. We store previous observations in an object-centric memory bank and adopt a task-conditioned spa…",
+    "summaryZh": "为解决视频分割中历史视觉线索利用不足的问题，该研究提出一种自适应记忆增强的多模态大模型。模型通过对象中心的记忆库存储先前观察，并采用任务条件化的空间注意力机制，在外观变化、遮挡等复杂条件下提升视频理解能力。",
+    "why": "通过显式的对象中心记忆库弥补了依赖隐式时间传播或即时观察的局限性，针对性提升了复杂动态视频场景下的分割与理解性能。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-11T14:00:21.687Z",
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.13755",
     "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
     "titleZh": "Dial2Lang: 蒸馏语言记忆的涌现语言与零样本迁移框架",
