@@ -1,5 +1,300 @@
 [
   {
+    "id": "arxiv:2607.29433",
+    "title": "In Sight, But Out of Mind: Do Memory Agents Act on What They Know About Users?",
+    "titleZh": "In Sight, But Out of Mind: 评估记忆代理是否应用已知用户偏好",
+    "url": "https://arxiv.org/abs/2607.29433",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-14T05:00:00.000Z",
+    "summary": "arXiv:2607.29433v2 Announce Type: replace Abstract: Personalization requires an LLM assistant to apply a user's preferences, not merely remember them. A key difficulty is that preferences must be applied to requests that do not explicitly mention them, e.g., a user who mentioned a peanut allergy earlier asks for a dish recommendation. Assistants increasingly carry preferences across sessions with memory systems, yet prior research tests either factual recall or response personalization, not whether a recalled preference is applied, or why not. We pair Know and Act tests on the same preference and define the \\textit{memory utilization rate} as the proportion of recalled preferences also appl…",
+    "summaryZh": "该研究提出将事实回忆与响应个性化测试结合，定义“记忆利用率”以衡量被召回的偏好是否在实际请求中得到应用，而非仅被记住。",
+    "why": "填补了仅测试事实回忆或响应个性化的研究空白，量化评估了代理利用已存记忆的实际行动能力。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.19018",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "titleZh": "HarnessKG: 通过进化超图记忆优化 LLM 上下文工程",
+    "url": "https://arxiv.org/abs/2612.19018v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T18:56:09.000Z",
+    "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a know…",
+    "summaryZh": "HarnessKG 是一种通过进化外部记忆结构来改进 LLM 性能的方法，将记忆组织为知识图谱以优化推理时的信息存储、检索和呈现。",
+    "why": "提供了一种基于外部记忆结构自动进化而非手动设计的上下文工程新范式。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18693",
+    "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "titleZh": "LiveSpace: 面向流式空间智能的在线空间记忆与实时推理",
+    "url": "https://arxiv.org/abs/2612.18693v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T15:32:14.000Z",
+    "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. Moreover, retrieving visual evidence alone may not provide the persistent spatial information needed to reason across time and changing viewpoints. We present LiveSpace, a training-free framework that combines online spatial memory construction with query-aware reasoning. As video arrives, LiveSpace uses monocular geometry and object detection to incrementally build a spatial memory of persistent…",
+    "summaryZh": "LiveSpace 是一个无需训练的框架，结合在线空间记忆构建与查询感知推理，通过单目几何和对象检测增量地构建持久空间记忆以回答持续视频流中的空间问题。",
+    "why": "针对可穿戴设备和具身机器人在连续视频流中回答空间问题的需求，提出了无需训练的在线空间记忆构建方案。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18491",
+    "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+    "titleZh": "Elements to Blocks: 扩展 RISC-V 向量内存操作以支持高效索引块访问",
+    "url": "https://arxiv.org/abs/2612.18491v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T13:27:00.000Z",
+    "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for this access pattern requires block-granular indexed addressing with contiguous transfers across configurable block lengths. However, memory operations in vector ISAs, including Arm SVE, Intel AVX2, and RVV, are not tailored to this access pattern: existing element-wise indexed operations fail to exploit intra-block contiguity, repeated contiguous accesses incur per-block address-generation overhead, and indexed-segm…",
+    "summaryZh": "该工作扩展了 RISC-V 向量内存操作，支持块粒度的索引寻址和跨可配置块长度的连续传输，旨在解决现有向量 ISA 在数据密集型负载中未能利用块内连续性的问题。",
+    "why": "针对图处理和 LLM 推理中常见的索引块访问模式，提出了改进向量 ISA 内存操作效率的硬件层面解决方案。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18227",
+    "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+    "titleZh": "PrismCache：分离权重派生与激活依赖组件的KV缓存压缩框架",
+    "url": "https://arxiv.org/abs/2612.18227v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T09:35:06.000Z",
+    "summary": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction…",
+    "summaryZh": "该预印本提出PrismCache框架，将相邻层KV缓存依赖分解为权重派生的静态映射和激活依赖的动态映射，以实现无需训练且无需校准数据的压缩。",
+    "why": "提供了无需训练和校准数据的预测式KV压缩方案，解决了低比特压缩下的质量下降问题。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18217",
+    "title": "ADMIT: Support-Gated Memory-Write Admission for Document QA Agents",
+    "titleZh": "ADMIT：面向文档问答代理的记忆写入准入机制",
+    "url": "https://arxiv.org/abs/2612.18217v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T09:27:28.000Z",
+    "summary": "Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer. We formalize evidence-based storage decisions as Evidence-Constrained Memory Admission (ECMA) and propose ADMIT to separate answer delivery from automatic reuse. ADMIT checks whether each proposed value appears in reader-visible text and permits at most one reread per proposed write. Values failing this check after rereading are withheld from reusable memory, while original answers remain available as tentative outputs. Across three representative agent designs, ADMIT reduces lexical contamination from 13.67% to zero and scores 5.56 pp above an answer-refusal polic…",
+    "summaryZh": "该预印本研究ADMIT机制，通过证据约束的记忆准入（ECMA）将答案交付与自动复用分离，要求拟写入值必须出现在读者可见文本中。作者在三种代理设计上的实验显示，该机制将词汇污染率从13.67%降至零。",
+    "why": "针对文档问答代理中未验证中间答案被复用的问题，提出了基于证据的检查机制以减少记忆污染。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18215",
+    "title": "RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design",
+    "titleZh": "RedRSI-RL：基于记忆驱动工作流的后训练基础设施递归自我改进",
+    "url": "https://arxiv.org/abs/2612.18215v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T09:27:16.000Z",
+    "summary": "Recursive self-improvement (RSI) via coding agents offers a promising paradigm for automating ML infrastructure iteration. In our production post-training and reinforcement learning (RL) stack, tightly coupling distributed training (Megatron-LM), rollout sampling (SGLang), asynchronous orchestration (Ray), and online weight synchronization, deploying coding-agent RSI exposed two practical bottlenecks: (1) static, stateless workflows stall as bottlenecks shift across tasks and stages, while serial agents leave GPUs idle and uncoordinated parallel agents collide on shared code; and (2) static launch bindings waste 34%-86% of trial time on cold restarts and prevent live adaptation as sequence…",
+    "summaryZh": "该预印本提出RedRSI-RL，通过记忆驱动的进化工作流和运行时协同设计，解决静态无状态工作流在任务瓶颈转移时停滞的问题。作者在生产环境中观察到静态启动绑定会导致34%-86%的试验时间浪费在冷启动上。",
+    "why": "展示了如何通过记忆驱动的工作流和运行时协同设计，优化大规模RL后训练基础设施中编码代理的递归自我改进效率。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18158",
+    "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
+    "titleZh": "ActiViM：长程代理的主动视觉记忆框架",
+    "url": "https://arxiv.org/abs/2612.18158v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T08:34:28.000Z",
+    "summary": "Long-horizon agents need to retain evidence from earlier interactions for later decisions while limiting the cost of repeatedly processing their growing history. Optical memory offers a compact visual representation of this history, but existing pipelines rely on prescribed compression schedules. We introduce ActiViM, an active visual-memory framework that aligns memory use with task progress. ActiViM retains summaries and an archive directory in working context while preserving source details in external visual archives. This separation lets the agent choose when to remove selected history from its input and when to read its details again. After dual-role SFT, online GRPO jointly trains th…",
+    "summaryZh": "该预印本提出ActiViM框架，将工作上下文中的摘要与外部视觉归档分离，允许代理主动决定何时移除历史或重新读取细节。该方案通过双角色SFT和在线GRPO联合训练来实现。",
+    "why": "提出了一种主动式视觉记忆机制，使代理能根据任务进度动态管理历史证据，而非依赖预设的压缩调度。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18131",
+    "title": "VENOM: A Persistent Embodied Agent with Continuous Presence, Multi-Horizon Tasks, and Evidence-Preserving Memory",
+    "titleZh": "VENOM：支持持续在场、多视界任务与证据保留记忆的持久具身智能体",
+    "url": "https://arxiv.org/abs/2612.18131v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T08:13:27.000Z",
+    "summary": "Embodied agents that run over extended periods face overlapping perception, live user interruptions, ongoing physical actions, and delayed commitments on one timeline. Keeping a process alive is not enough in this setting. Mid-route corrections should replace only the affected step without dropping the broader goal. Late hardware callbacks must not overwrite newer state, and past observations should guide decisions without being treated as current facts. We present VENOM, a persistent embodied agent built on a multi-brain runtime that coordinates continuous perception, full-duplex dialogue, multi-horizon task management, and incremental memory over shared state. Selective content and event…",
+    "summaryZh": "VENOM 是一种基于多脑运行时构建的持久具身智能体，协调连续感知、全双工对话、多视界任务管理以及基于共享状态的增量记忆，旨在处理时间线重叠、实时用户打断、物理操作延迟回调及过去观测不应作为当前事实等复杂场景。",
+    "why": "在长时程具身智能体中处理多任务时间线重叠与证据保留记忆具有较高难度，VENOM 的多脑运行时架构为相关方向提供了新的参考框架。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.18117",
+    "title": "Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents",
+    "titleZh": "Beyond Recall：面向图像、视频与文档的细粒度多模态智能体记忆基准",
+    "url": "https://arxiv.org/abs/2612.18117v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T07:56:48.000Z",
+    "summary": "Existing agent-memory benchmarks test factual recall from text, while multimodal benchmarks place visual evidence in a single turn or short context. They rarely distribute multimodal evidence across sessions occurring at different times, and their broad task categories make it difficult to evaluate specific memory abilities. We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. We organize the benchmark into 11 tasks across three dimensions: retrieval, reasoning, and management. Its questions require task-relevant multimodal evidence, reducing the chance of answering them from text alone.…",
+    "summaryZh": "该论文提出 Beyond Recall，一个包含1865张图片、85份多页PDF和314个视频的细粒度长期多模态记忆基准，其问题设计依赖任务相关的多模态证据，并按检索、推理与管理的三个维度组织出11个任务。",
+    "why": "弥补了现有基准主要测试文本事实召回、而将多模态证据局限于单轮或短上下文的不足，为评估多会话跨时间分布的多模态记忆能力提供了新工具。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.15525",
     "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
     "titleZh": "SwiftMem：基于纯文本文件和简单工具的轻量级LLM Agent记忆系统",
@@ -89,6 +384,92 @@
     "curated": false,
     "collectedAt": "2026-12-11T14:00:21.687Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.17816",
+    "title": "Answer likelihood and person-specific recall after a training context change",
+    "titleZh": "训练上下文变化后的答案似然与个体特异性召回",
+    "url": "https://arxiv.org/abs/2612.17816v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-11T00:53:06.000Z",
+    "summary": "We test whether longer training context helps a language model (LM) remember which facts belong to which people. Using fictional biographies taught to 12M-, 353M- and 1B-parameter decoders under a short 1,024-update (4.2M-token) early-training budget, we save a checkpoint at update 460 and continue two copies on identical targets in 64- or 256-token sequences for the remaining 564 updates. On a teacher-forced probe of facts shown 64 or 128 times, both arms lose most of their fork preference (75-81%). In our first eight pairs per size, longer context lowers correct-answer loss by 1.8 to 1.9 bits, but most of that advantage also applies to another person's answer; person-specific preference g…",
+    "summaryZh": "该预印本通过改变早期训练预算下的上下文长度，测试了12M至1B参数解码器在虚构传记记忆中对特定事实归属的召回能力，发现更长的上下文能在一定程度上降低正确答案的损失，但该优势同样部分适用于他人的答案，个体特异性偏好存在损耗。",
+    "why": "从控制变量角度揭示了上下文长度与LM对事实归属（个体特异性）召回之间的非线性关系，对理解语言模型的细粒度记忆机制具有参考价值。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.17694",
+    "title": "Active Scene Graphs in CORTEX: a probabilistic cognitive architecture designed around active inference",
+    "titleZh": "CORTEX中的主动场景图：围绕主动推断设计的概率认知架构",
+    "url": "https://arxiv.org/abs/2612.17694v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T21:33:27.000Z",
+    "summary": "Scene graphs are a common representation of the environment for mobile robots, but the graph is usually a record that perception writes and planning reads: it rarely states how uncertain its nodes are, and it does not act to make them less so. We present the Active Scene Graph, in which the shared working memory of our CORTEX cognitive architecture is rebuilt under active inference. Each node is the belief of a concept agent, which estimates the geometry of its instances by minimising free energy and publishes the view that would most reduce their uncertainty as an offer priced by its expected information, so that one controller ranks the offers of all concepts on one scale. Long-term memor…",
+    "summaryZh": "CORTEX认知架构中的共享工作记忆由主动场景图构成，节点作为概念智能体的信念，通过最小化自由能来估计实例的几何信息，并以预期信息量为价格发布最能降低不确定性的视角，由单一控制器在统一尺度上对所有概念的智能体进行排序。",
+    "why": "将场景图从被动的感知记录与规划读取转变为带有不确定性估计与主动信息获取策略的概率结构，为移动机器人的主动推理与长期记忆结合提供了新的认知架构设计。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.17673",
+    "title": "From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory",
+    "titleZh": "基于结构化记忆优化临床问答系统：从患者旅程到医学证据图谱",
+    "url": "https://arxiv.org/abs/2612.17673v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-10T21:08:14.000Z",
+    "summary": "Medical research often requires reconstructing a patient's journey from unstructured clinical notes. The evidence is scattered across many notes, and it must be connected across diagnoses, treatments, and outcomes. Previous work like TRU-PULSE (arXiv:2611.36310) answers such questions with an agentic system made of two agents. A Search agent finds candidate patients, and a Research agent reads their notes and writes an answer with citations. However, the system starts from scratch for every question. We add a structured memory to this system. The system first answers a set of related warm-up questions. During these, the Research agent runs in a new scribe mode and records what it found. It…",
+    "summaryZh": "该研究针对临床问答系统（如TRU-PULSE）每次查询需从零开始的问题，引入结构化记忆机制。通过让研究智能体在执行预热问题时以记录模式运行，系统将获取的候选患者及笔记发现记录到结构化记忆中，以便在后续问答中复用这些信息。",
+    "why": "在原有双智能体临床问答框架基础上，引入结构化记忆以解决系统重复构建证据链的效率问题，展示了记忆模块在垂直领域（医疗）中的应用潜力。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -2582,6 +2963,33 @@
     "curated": false,
     "collectedAt": "2026-12-08T10:08:55.991Z",
     "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.08392",
+    "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
+    "titleZh": "计数记忆机制研究：统计性记忆主要召回已见过的文本",
+    "url": "https://arxiv.org/abs/2612.08392v2",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-04T22:50:56.000Z",
+    "summary": "Small language models gain from memories filled by counting, which record during training which tokens followed short and long contexts; the network reads them as recent work reads offline n-gram counts. We built them because a counter, unlike gradient descent with small steps, learns a rare continuation from one occurrence; a concurrent public run read tables of each context's last successor. Here we show that memories filled by counting during training lower perplexity far more on seen text than on new text. In every model with both memories that we measured, they cut perplexity by 39-84% on text seen verbatim in training and by at most 4.4% on the rest. Controls that store shuffled or ra…",
+    "summaryZh": "研究表明，由计数机制填充的记忆（记录短/长上下文后续token）在小语言模型中，对训练集中完全可见文本的困惑度降低幅度（39%-84%）远大于对未见过文本的降低幅度（最高4.4%）。",
+    "why": "量化了基于计数的记忆模块（类似n-gram）在模型泛化能力上的局限性，明确了该类记忆主要服务于已知模式召回而非新知识获取的特性。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 76,
+    "curated": false,
+    "collectedAt": "2026-12-14T12:56:02.379Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
