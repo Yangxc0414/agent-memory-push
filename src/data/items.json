@@ -259,6 +259,33 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.24873",
+    "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+    "titleZh": "生物医学科研中实现持续改进的具备记忆能力的AI智能体",
+    "url": "https://arxiv.org/abs/2612.24873v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T16:54:03.000Z",
+    "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce a new class of self-im…",
+    "summaryZh": "该预印本提出了一类自改进智能体，旨在解决当前生物医学AI科研智能体在每次研究中从零开始、难以可靠积累自身经验能力的问题，特别是在反馈缺失、嘈杂或延迟以及分析决策可能仅在后续验证中被证明错误的背景下。",
+    "why": "针对生物医学领域反馈信号不明确的痛点，探索了智能体在未知结果情况下决定保留何种经验记忆的机制，为科研智能体的长期能力积累提供了新思路。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T15:27:10.546Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.24836",
     "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
     "titleZh": "Mind the Cache：面向世界行动模型的智能体KV缓存记忆控制",
@@ -283,6 +310,33 @@
     "curated": false,
     "collectedAt": "2026-12-16T11:15:26.826Z",
     "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24730",
+    "title": "T$^2$-Cache: Selective Procedural Memory Intervention for Search Agents",
+    "titleZh": "T$^2$-Cache：面向搜索智能体的选择性程序记忆干预",
+    "url": "https://arxiv.org/abs/2612.24730v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T15:53:18.000Z",
+    "summary": "Retrieving a relevant procedural memory does not guarantee that adding it will help a search agent. On the wrong question, a strategy that worked elsewhere can mislead the agent and hurt accuracy. We present T$^2$-Cache (Twin-Trajectory Cache), a selective memory framework that estimates both expected gain and downside risk before inserting a memory. For each query, it scores the top-five retrieved procedures and either inserts at most one safe procedure or skips memory altogether (abstains). Offline, T$^2$-Cache trains a small two-head selector for each frozen search agent using 90,000 matched with-card and without-card rollouts. At deployment, both the acting model and the memory bank sta…",
+    "summaryZh": "该预印本提出T$^2$-Cache（双轨迹缓存），这是一种选择性记忆框架，在将检索到的程序性记忆插入搜索智能体之前，会估算预期的收益和下行风险。它要么插入至多一个安全程序，要么完全放弃使用记忆，以避免错误策略误导智能体并损害准确性。",
+    "why": "提出“先评估风险再决定是否使用记忆”的选择性策略，强调了盲目检索记忆可能带来的负面影响，为搜索智能体的记忆使用提供了风险控制的视角。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T15:27:10.546Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -337,6 +391,33 @@
     "curated": false,
     "collectedAt": "2026-12-16T11:15:26.826Z",
     "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24579",
+    "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+    "titleZh": "PHASE：记忆依赖机器人操作中的历史感知",
+    "url": "https://arxiv.org/abs/2612.24579v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T14:41:05.000Z",
+    "summary": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the present observation cannot tell apart. Inspired by one-shot perceptual learning in humans, where a single glimpse of a clear image reshapes how visual cortex represents an ambiguous one, we present PHASE (Perception with History-Aware State Encoding), which treats memory as a context of perception rather than as extra content for a planner or action model. A frozen auxiliary encoder writes the past once into a compact cache, and the current frame reads this history to modulate the policy's own visual tokens, leaving…",
+    "summaryZh": "该预印本提出PHASE，将记忆视为感知的上下文而非规划器或动作模型的额外内容。它通过冻结的辅助编码器将过去写入紧凑缓存，当前帧通过读取此历史来调节策略自身的视觉标记，从而帮助视觉-语言-动作策略区分相同视野下不同任务阶段所需的动作。",
+    "why": "借鉴人类“一次性感知学习”的概念，将记忆融入视觉感知的底层调节而非高层规划，为具身智能中视觉策略处理同视图多阶段动作混淆问题提供了新的方法。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T15:27:10.546Z",
+    "provenance": "arxiv-embodied",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -402,6 +483,38 @@
     "curated": false,
     "collectedAt": "2026-12-15T18:45:48.210Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.23601",
+    "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+    "titleZh": "VeriMA：用于Verilog代码生成的记忆增强LLM智能体",
+    "url": "https://arxiv.org/abs/2612.23601v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T02:38:04.000Z",
+    "summary": "LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly grounded in signal behavior, and iterative debugging can revisit ineffective edits. We propose VeriMA, a memory-enhanced multi-agent framework for RTL generation built around route-aware context orchestration, structured evidence feedback, and scope-aware memory. VeriMA routes retrieved candidates, design knowledge, verification results, waveform traces, and previous attempts across the staged agentic workflow. It conver…",
+    "summaryZh": "该预印本提出VeriMA，一个用于RTL生成的记忆增强多智能体框架，围绕基于路由的上下文编排、结构化证据反馈和范围感知记忆构建。它将检索到的候选项、设计知识、验证结果、波形轨迹和过往尝试等路由到分阶段的智能体工作流中，以改进模拟反馈的利用和减少低效编辑。",
+    "why": "针对LLM智能体在复杂RTL设计中难以利用原始模拟反馈和避免重复低效编辑的问题，提出了结构化证据与范围感知记忆的结合，为硬件设计领域的智能体记忆应用提供了具体案例。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-16T15:27:10.546Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
