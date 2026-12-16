@@ -1,5 +1,291 @@
 [
   {
+    "id": "arxiv:2612.23471",
+    "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+    "titleZh": "HWM：基于假设写入记忆的对话式ASR实体存储机制",
+    "url": "https://arxiv.org/abs/2612.23471",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.23471v1 Announce Type: new Abstract: Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge mid-call. Existing text biasing assumes a pre-specified vocabulary or trusted history within a bounded window, while feeding back a recognizer's own transcripts propagates errors and degrades recognition. We introduce open-vocabulary hypothesis-written memory (HWM), a grounded entity store in the shared text-audio embedding space of a frozen speech-LLM recognizer. HWM writes entities from its own ASR hypotheses as soft tokens; a lightweight retrieval h…",
+    "summaryZh": "预印本提出开放词汇假设写入记忆（HWM）框架，利用冻结语音LLM识别器的ASR假设生成软标记实体，以解决对话式ASR中未知实体动态涌现的问题。",
+    "why": "揭示了ASR系统如何通过动态实体记忆机制适应开放词汇环境，区别于静态偏置方法。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.23920",
+    "title": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
+    "titleZh": "Hybrid语言模型中循环计算与注意力记忆的交互路径分析",
+    "url": "https://arxiv.org/abs/2612.23920",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.23920v1 Announce Type: new Abstract: Hybrid language models interleave recurrent and attention layers, writing a fixed-size recurrent state and a key-value (KV) cache in sequence. On exact retrieval across four hybrid models, swapping the final state flips none of the answers. However, replacing recurrent-block contributions during prefill flips all of them. A query-time swap measures only what the final state holds; it misses what earlier recurrence already wrote into the KV cache. These results support a compute-commit-retrieve pathway: Recurrent blocks compute, attention layers commit to the KV cache, and the query retrieves. We trace this pathway by replacing recurrent-block…",
+    "summaryZh": "预印本通过精确检索实验分析了Hybrid模型中循环状态与KV缓存的交互关系，指出替换预填充阶段的循环块贡献会影响检索结果，支持了循环块计算、注意力层提交KV缓存、查询时检索的机制路径。",
+    "why": "厘清了混合模型中循环计算与注意力记忆在信息存储与检索中的具体分工，对理解模型记忆机制有参考意义。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24622",
+    "title": "Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations",
+    "titleZh": "WikiPDF-VQA：基于反事实扰动区分文档忠实性与模型记忆",
+    "url": "https://arxiv.org/abs/2612.24622",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.24622v1 Announce Type: new Abstract: Vision-language models may answer document questions either by reading the page they are given or by recalling a familiar fact from training data, yet standard benchmarks score both behaviours identically. We introduce WikiPDF-VQA, a counterfactual benchmark that perturbs answer-bearing table cells in Wikipedia articles rendered as multi-page PDFs and scores models against the displayed document. Across 8 open-weight models on randomly sampled articles, corrupting an answer into a non-word reduces accuracy from 73.5% to 44.0%, whereas replacing it with a different real value leaves accuracy at 71.8%. To separate memory from a linguistic repair…",
+    "summaryZh": "预印本提出WikiPDF-VQA基准，通过扰动Wikipedia文档中承载答案的表格单元格来测试8个开源模型，实验显示将答案损坏为非词会降低模型准确率，而替换为其他真实值则影响较小。",
+    "why": "提供了区分视觉语言模型文档忠实性与参数化记忆的具体评估方法，帮助理解模型阅读与回忆行为差异。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25039",
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "titleZh": "Agent Memory中的无损上下文管理审计机制研究",
+    "url": "https://arxiv.org/abs/2612.25039",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.25039v1 Announce Type: new Abstract: A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its…",
+    "summaryZh": "预印本针对Agent记忆插件提出基于消息发生次数契约与存储审计的无损上下文管理（LCM）方案，以验证插件在宿主代理重放、合并或重启时不丢失信息且不保留静默副本。",
+    "why": "为评估Agent记忆系统的信息完整性提供了具体的审计框架，关注宿主与插件交互过程中的数据一致性。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.23219",
+    "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+    "titleZh": "CoCo-Alpha：面向Alpha挖掘的持续共同演化长程代理自蒸馏方法",
+    "url": "https://arxiv.org/abs/2612.23219",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.23219v1 Announce Type: cross Abstract: Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horiz…",
+    "summaryZh": "该预印本提出CoCo-Alpha方法，旨在通过持续共同演化的长程代理在线自蒸馏，解决金融市场Alpha挖掘中信号衰减和信用分配粗糙的问题。作者指出现有LLM方法要么依赖外部记忆而非模型权重，要么仅使用稀疏轨迹奖励，而该方法试图改进这一局限性。",
+    "why": "展示了将自蒸馏机制引入长程金融代理，探索让经验沉淀到模型权重而非仅存于外部记忆的可行性。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.23871",
+    "title": "Which Evicted Tokens Should a Constant-Memory Model Keep? Heavy-Hitter Guarantees for Streaming Attention",
+    "titleZh": "Tally：基于重击手保证的流式注意力驱逐Token保留策略",
+    "url": "https://arxiv.org/abs/2612.23871",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.23871v1 Announce Type: cross Abstract: A streaming language model with attention sinks and a recent window runs in constant memory but forgets every token that leaves the window. A small memory of evicted key--value states can keep some of them, but the usual policies average conflicting facts and say nothing about which facts survive. Our answer to the title's question is a classical one: keep the heavy hitters. Tally treats each evicted token as a weighted arrival of the fact its key identifies and maintains the memory as a weighted Misra--Gries summary under forward decay. Every fact whose decayed weight exceeds a $1/(M+1)$ share of the total is guaranteed to be held by $M$ sl…",
+    "summaryZh": "该预印本针对恒定内存流式语言模型中Token驱逐问题，提出Tally策略。该方法将驱逐Token视为加权到达，通过加权Misra-Gries摘要和前向衰减机制，保证高频事实（重击手）被保留在固定大小的内存中。",
+    "why": "为恒定内存模型提供了理论保证，明确了在资源受限时应优先保留哪些被驱逐的Token信息。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24831",
+    "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+    "titleZh": "SpillKV：通过可恢复遗忘实现O(1)GPU内存的无界上下文混合LLM架构",
+    "url": "https://arxiv.org/abs/2612.24831",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.24831v1 Announce Type: cross Abstract: Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU memory and per-step cache reads to $O(1)$ across recent tokens (L0), a fixed recurrent summary (L1), and learned verbatim passages (L2), while mirroring the full transcript as host text (L3). Through frozen-prefill reinforcement learning over internal cache-status cues, the model learns to tell what it remembers from what has faded or overflowed--answering directly wh…",
+    "summaryZh": "该预印本提出SpillKV，一种四层混合循环-注意力LLM内存架构。其核心原则是“信息可恢复时遗忘是低成本的”，通过将完整转录镜像到主机内存，实现GPU内存和每步缓存读取在O(1)范围内的有界增长。",
+    "why": "提出通过主机内存镜像实现无限上下文的低内存成本方案，并探索模型如何学习判断信息是保留、遗忘还是溢出。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24932",
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "titleZh": "Looped Delta N-gram：将复述作为前向写入N-gram记忆的读取地址",
+    "url": "https://arxiv.org/abs/2612.24932",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T05:00:00.000Z",
+    "summary": "arXiv:2612.24932v1 Announce Type: cross Abstract: Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive generation as the memory address. In Looped Delta N-gram, a frozen backbone encodes evidence in 128-token blocks and writes bounded vectors into normalized 1-3-gram rows under a frequency-scaled radial cap and a differentiable frequency-priced quadratic program with budget B. At question time, with no evidence in context, a recite-then-answer readout r…",
+    "summaryZh": "该预印本在Delta N-gram基础上提出Looped Delta N-gram方法，解决仅用前向传播写入稀疏N-gram表后的读取难题。该方法利用自回归生成作为记忆地址，在问题时刻通过“先复述后回答”的读出机制获取信息，无需在上下文中提供证据。",
+    "why": "通过引入自回归复述作为读取机制，完善了稀疏记忆写入后的检索闭环，避免了对写入时措辞的依赖。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24958",
+    "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+    "titleZh": "BoRSI：基于脑认知机制的递归自我改进智能体记忆框架",
+    "url": "https://arxiv.org/abs/2612.24958v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T17:38:39.000Z",
+    "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into genera…",
+    "summaryZh": "该论文提出BoRSI框架，受互补学习系统启发，通过组织情景记忆、长期记忆和工作记忆，在快速编码个体证据的同时巩固共享关系，旨在解决任务特定学习导致的过拟合及知识干扰问题。",
+    "why": "该工作借鉴神经科学中的海马体快速编码与皮层巩固机制，为智能体记忆提供了有别于单纯向量检索的认知架构新视角。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24836",
+    "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
+    "titleZh": "Mind the Cache：面向世界行动模型的智能体KV缓存记忆控制",
+    "url": "https://arxiv.org/abs/2612.24836v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T16:38:47.000Z",
+    "summary": "World action models (WAMs) jointly predict future video and actions. Most WAMs act from the current observation or a short history. In memory-dependent manipulation, the information that a later step depends on disappears from view before it is needed. Memory-augmented WAMs keep a memory of past frames inside the WAM and learn from demonstrations to update and reason over this memory. Agentic approaches instead assign this reasoning to an agent, which instructs a policy through language, points or bounding boxes. However, the policy receives the past only through this instruction, from which it does not reliably recover fine visual details, such as the exact pose that an object held earlier…",
+    "summaryZh": "针对世界行动模型在依赖记忆的操作任务中丢失早期视觉细节的问题，该研究提出通过智能体语言指令控制KV缓存来管理记忆，使策略能够更可靠地恢复对象姿态等细微视觉信息。",
+    "why": "该研究将记忆控制从数据层面延伸至模型架构层面，通过智能体主动管理KV缓存来解决长期依赖任务中的视觉细节缺失问题。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "web:https://www.ithome.com/1/042/492.htm",
     "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
     "titleZh": "Gemini Live 免费开放高级智能体功能，支持多任务并行与后台执行",
@@ -24,6 +310,33 @@
     "curated": false,
     "collectedAt": "2026-12-15T18:45:48.210Z",
     "provenance": "news-ithome",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.24625",
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "titleZh": "CertMem：通过确定性回答构建可靠的LLM智能体长期记忆",
+    "url": "https://arxiv.org/abs/2612.24625v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T15:01:51.000Z",
+    "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption that every conflict among remembered facts has a single winner: they let the model pick one version, overwrite older entries with newer ones, or resolve conflicts at read time into one value. We show that this assumption breaks whenever the evidence only partially orders the versions (a fact recorded late, an unverified report, an undated statement) or when a fact depends on another that has since changed; the memory then returns a confident but unsupported answer. To address this issue, we prop…",
+    "summaryZh": "现有智能体长期记忆通常假设冲突事实有唯一胜者，易在证据部分有序时返回错误答案；CertMem通过引入确定性回答机制，处理未验证报告及依赖关系变化的事实，以提升长期记忆的可靠性。",
+    "why": "该工作挑战了传统记忆更新中“新覆盖旧”的默认假设，提出通过处理证据不确定性来避免智能体产生看似自信但缺乏支持的回答。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-broad",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -89,6 +402,33 @@
     "curated": false,
     "collectedAt": "2026-12-15T18:45:48.210Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.23512",
+    "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+    "titleZh": "MemForage：利用强化学习在结构化记忆中进行探索",
+    "url": "https://arxiv.org/abs/2612.23512v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T00:55:26.000Z",
+    "summary": "Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have emerged as the predominant approach to augmenting LLMs, yet they face critical limitations: compression-based memory discards retrieval-critical context, fixed single-turn access policies cannot adapt to question complexity, and sparse terminal rewards provide no per-step feedback to distinguish productive retrieval actions from redundant ones. We observe that the fundamental abstraction for long-horizon memory utilization is not a fixed retrieval workflow driven by LLMs, but an adaptive explorat…",
+    "summaryZh": "针对长时程对话问答中固定检索策略的局限，MemForage将记忆利用视为自适应探索问题，利用强化学习让模型学习在结构化记忆中进行检索，以克服压缩记忆丢弃关键上下文的问题。",
+    "why": "该研究将强化学习应用于记忆检索过程本身，使智能体能够根据问题复杂度动态调整检索行为，而非依赖固定的单轮检索策略。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-16T11:15:26.826Z",
+    "provenance": "arxiv-broad",
     "summaryZhBasis": "原文摘要"
   },
   {
