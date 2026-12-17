@@ -1,5 +1,64 @@
 [
   {
+    "id": "arxiv:2612.25419",
+    "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
+    "titleZh": "J-Space 是否仅为输出接口：基于 LateBind 的因果测试",
+    "url": "https://arxiv.org/abs/2612.25419",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T05:00:00.000Z",
+    "summary": "arXiv:2612.25419v1 Announce Type: cross Abstract: Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared representation that many downstream computations read. Because J-space is defined by its effect on future token logits, it may instead be a vocabulary-specific readout of a deeper shared representation. We test this with a held-out consumer: a shared representation should causally control a reader whose output space played no part in defining it. In LateBind, a transformer stores an entity before it is told whether it must name it or act on it through a separate, non-vocabulary head whose mapping is re-ran…",
+    "summaryZh": "论文提出 J-space 可能是词汇特定的读出而非全局共享表征，利用 LateBind 中独立的非词汇头部作为外部消费者进行因果控制测试。",
+    "why": "通过引入外部消费者（held-out consumer）的因果测试，直接回应了 J-space 是否具备全局共享表征特性的争议，提供了新的实证视角。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2607.13104",
+    "title": "Self-Improvements in Modern Agentic Systems: A Survey",
+    "titleZh": "现代智能体系统的自我改进：综述",
+    "url": "https://arxiv.org/abs/2607.13104",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T05:00:00.000Z",
+    "summary": "arXiv:2607.13104v2 Announce Type: replace-cross Abstract: Self-improving autonomous agents are moving from research prototypes to deployed systems. The primary goal is controllable evolution, or adaptation, from experience with minimal or even no human input. This survey frames modern self-improving agents as adaptive systems that convert experience into accumulated capability gains. We offer a system-level framework that represents a modern agent as a configuration coupling a foundation model with an operational scaffold of prompts, memory, tools, and control logic. Within this framework, self-improvement is formalized as a self-induced update operator that obtains and commits updates to m…",
+    "summaryZh": "该文综述了从经验中实现可控演化的自我改进智能体，提出了将智能体视为基础模型与提示、记忆等脚手架耦合配置的框架，并将自我改进形式化为自诱发更新算子。",
+    "why": "系统梳理了现代自我改进智能体的系统级框架，明确将记忆作为脚手架的核心组件之一，为理解智能体如何通过经验积累能力提供了结构化的理论视角。",
+    "topics": [
+      "survey"
+    ],
+    "tags": [
+      "综述与研究全景"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.27082",
     "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
     "titleZh": "Act2See：面向视觉语言操作的分段记忆框架",
@@ -56,6 +115,92 @@
     "curated": false,
     "collectedAt": "2026-12-17T04:57:43.802Z",
     "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26849",
+    "title": "LORE: Streaming 3D Reconstruction with Local Recurrent Memory",
+    "titleZh": "LORE：具有局部循环记忆的流式 3D 重建",
+    "url": "https://arxiv.org/abs/2612.26849v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T15:55:23.000Z",
+    "summary": "Mobile robots need to estimate their motion and reconstruct nearby geometry from continuous observation streams while keeping computation and memory use bounded in each time step. Recurrent geometry models compress an expanding image observation history into a fixed-size state, but often exhibit drift on long trajectories. While recent methods refine state updates to better preserve historical context, we reconsider what the state should retain. We introduce LORE, which uses local geometric supervision to train its recurrent state as observer-centric working memory. We demonstrate that the state implicitly re-anchors as the camera moves, retaining nearby geometry while gradually forgetting…",
+    "summaryZh": "针对移动机器人长轨迹下的漂移问题，LORE 使用局部几何监督将循环状态训练为观察者为中心的工作记忆，使状态随相机移动隐式重新锚定，保留局部几何并逐渐遗忘。",
+    "why": "将“局部几何监督”引入循环状态训练，明确将模型内部状态视为“工作记忆”进行重新锚定，为流式视觉重建中的记忆管理提供了新的机制解释。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26742",
+    "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+    "titleZh": "Astra 引导 VLA 解决 RoboMME：记忆依赖操作中的自演化框架",
+    "url": "https://arxiv.org/abs/2612.26742v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T15:09:25.000Z",
+    "summary": "Robot manipulation often requires information from past observations to guide current actions. We present a self-evolving harness that combines GPT-6 Astra with the official RoboMME GroundSG vision-language-action model (VLA) for memory-dependent manipulation. Astra reasons over task history to determine subgoals and delegates their execution to the VLA. To balance execution autonomy with supervision, Astra assigns execution budgets that specify the maximum number of control steps before the next review, selects robot-state monitors that can trigger earlier review, and directly intervenes when corrective control is needed. Starting from subtask-duration priors, the harness accumulates and r…",
+    "summaryZh": "该框架结合 GPT-6 Astra 与 RoboMME GroundSG VLA，让 Astra 推理任务历史以确定子目标并分配执行预算，在积累先验基础上实现对 VLA 的自演化监督与介入。",
+    "why": "展示了如何将 LLM 的推理能力（Astra）与 VLA 的执行能力结合，通过管理“任务历史”和“执行预算”来解决记忆依赖的操作任务，提供了具体的自演化监督机制。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26544",
+    "title": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+    "titleZh": "MemFrontier：统一记忆与探索的长期机器人导航框架",
+    "url": "https://arxiv.org/abs/2612.26544v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T13:18:20.000Z",
+    "summary": "To find an object, a robot must either search for it by exploring its environment or retrieve useful hints from its past observations. While both cases are usually investigated in isolation, real-world deployments in semi-static environments require robots to continuously switch between the two behaviors: objects can often be found where last seen, yet can also be misplaced or moved without the robot's knowledge. To enable such seamless switching between search and retrieval, we present MemFrontier, an image-only framework for long-term object-goal navigation in semi-static environments. Unlike approaches that separately use dense 3D maps for exploration and persistent scene graphs for reca…",
+    "summaryZh": "该论文提出MemFrontier，一种仅使用图像数据的长期物体目标导航框架，旨在解决半静态环境中机器人在搜索新地点与检索过去观测之间的切换问题。该工作将记忆机制与探索行为相结合，以应对物体位置可能改变的情况。",
+    "why": "该工作探索了记忆与探索在长期导航中的统一框架，为理解Agent如何在不确定环境中平衡新信息获取与旧信息利用提供了新的研究视角。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-embodied",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -120,6 +265,65 @@
     "curated": false,
     "collectedAt": "2026-12-17T04:57:43.802Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26010",
+    "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+    "titleZh": "LifeArcBench：长时程日常生活委托个人智能体基准",
+    "url": "https://arxiv.org/abs/2612.26010v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T06:54:46.000Z",
+    "summary": "Large language models are becoming personal agents that run everyday errands for one user over months. Such delegation requires inferring the unstated premises of a terse request from bills, messages, and conversations that span months; respecting the permission boundary of each channel; and deciding when to intervene proactively. We present LifeArcBench, a benchmark for personal agents in the Chinese everyday-services ecosystem. Agents act in an environment with transactional service ledgers, seven read-only connectors, and household long-term memory. Ten fictional personas in eight cities yield 600 consecutive episodes over 825 days, while each persona's searchable history grows from 9.2K…",
+    "summaryZh": "该论文提出了LifeArcBench，一个针对中国日常生活服务生态系统的个人智能体基准。该基准包含模拟交易服务账本、只读连接器和家庭长期记忆，通过10个虚构人物在825天内的600个连续剧集，测试智能体在长时程任务中的委托处理能力。",
+    "why": "该基准专门针对长时程、多轮交互的个人智能体委托任务，填补了评估智能体在复杂日常服务场景中长期记忆与决策能力的空白。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25971",
+    "title": "Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding",
+    "titleZh": "StreamingWAS：基于门控机制的主动流式视频理解框架",
+    "url": "https://arxiv.org/abs/2612.25971v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T06:15:48.000Z",
+    "summary": "Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the accumulated visual context is sufficient to answer a standing query. This is challenging because responding too early leads to unsupported predictions, responding too late loses proactivity, and repetitive answering when nothing has changed wastes computation under a bounded streaming context. To ameliorate this, we introduce $\\textbf{StreamingWAS}$, a training-free framework that leverages frozen vision-language models with a hierarchical memory system to accumulate visual context by explicitly selecting what information to retain over time, combined with a lightweight gating…",
+    "summaryZh": "该论文提出StreamingWAS，一个无需训练的流式视频理解框架，利用冻结的视觉语言模型和分层记忆系统，通过门控机制决定何时基于累积的视觉上下文回答持续查询。该框架旨在解决过早、过晚或重复回答导致的预测支持不足、主动性丧失或计算浪费问题。",
+    "why": "该工作通过门控机制和分层记忆解决了流式视频中主动理解时机与效率的问题，为在计算受限的流式环境中实现高效主动视频理解提供了新的方法。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T05:49:25.458Z",
+    "provenance": "arxiv-broad",
     "summaryZhBasis": "原文摘要"
   },
   {
