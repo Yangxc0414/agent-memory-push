@@ -1,5 +1,128 @@
 [
   {
+    "id": "arxiv:2612.27082",
+    "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+    "titleZh": "Act2See：面向视觉语言操作的分段记忆框架",
+    "url": "https://arxiv.org/abs/2612.27082v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T18:03:34.000Z",
+    "summary": "An articulated object's appearance does not fully specify how a robot should interact with it. A short interaction can reveal part of the object's kinematics, but planning subsequent actions requires retaining and updating this kinematic knowledge alongside task progress and interaction outcomes. We present Act2See, a vision-language-model-guided framework that maintains this information as structured memory for a single-arm robot. The memory comprises an explicit URDF representing the object's geometry and joint parameters, together with separately recorded task progress and interaction outcomes. A mission planner combines this memory with the current observation to decide whether to probe…",
+    "summaryZh": "该论文提出Act2See框架，通过维护包含对象几何与关节参数的显式URDF、任务进度及交互结果的结构化记忆，辅助单臂机器人规划操作。作者指出仅凭外观无法完全确定机器人交互方式，短交互揭示的动力学信息需保留更新以支持后续规划。",
+    "why": "针对机器人操作中记忆结构化的具体实现，展示了如何将动力学知识与任务状态分离存储。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27029",
+    "title": "Fast Weight External Memory",
+    "titleZh": "快速权重外部记忆：实现恒定内存推理",
+    "url": "https://arxiv.org/abs/2612.27029v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T17:37:31.000Z",
+    "summary": "Language models memorize vast amounts of world knowledge in their parameters during training. Yet they cannot form new memories or learn continually from experience. We propose a method for augmenting pretrained language models with an external neural memory via fast weight programming. Experiments on long-context benchmarks show that our fast weight memory allows fixed-window language models to recall evicted information across long horizons without test-time gradients, enabling efficient, constant-memory inference. We openly release our code and weights at https://github.com/sdkyuanpanda/FWEM",
+    "summaryZh": "论文提出通过快速权重编程为预训练语言模型增加外部神经记忆，使固定窗口模型能在不依赖测试时梯度的情况下跨长距离召回被驱逐的信息。作者在长上下文基准上验证了其高效性，并开源了代码和权重。",
+    "why": "提供了一种无需测试时梯度即可实现长程记忆召回的方法，保持恒定内存效率。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26458",
+    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+    "titleZh": "DORY：统一记忆定义的SKOS术语表",
+    "url": "https://arxiv.org/abs/2612.26458v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T12:16:42.000Z",
+    "summary": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures. As a result, the term ''memory'' and its derivatives are now used across many domains with different, sometimes incompatible meanings, which produces confusion and misalignment in the claims, methods and results. Recent memory frameworks for AI agents either draw definitions from other fields, or provide their own interpretation of what memory is, making it difficult to compare pro…",
+    "summaryZh": "文章构建了DORY，一个基于SKOS的记忆定义统一术语表，旨在解决心理学、知识管理及AI智能体等不同领域对“记忆”定义不一致导致的混淆。作者指出当前AI智能体记忆框架的定义往往借鉴其他领域或自行解释，难以横向比较。",
+    "why": "试图建立跨领域的记忆术语标准，解决概念混淆以辅助框架对比。",
+    "topics": [
+      "survey"
+    ],
+    "tags": [
+      "综述与研究全景"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.26456",
+    "title": "KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance",
+    "titleZh": "基于知识图谱的工业维护干预记忆",
+    "url": "https://arxiv.org/abs/2612.26456v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T12:15:20.000Z",
+    "summary": "The operational memory of maintenance technicians constitutes a strategic asset that is rarely formalized. In industrial environments, this knowledge, accumulated through years of field experience, is primarily transmitted orally and remains highly vulnerable to staff turnover. This thesis aims to create a structured memory of the heterogeneous data associated with industrial maintenance interventions, e.g., involving causal, temporal, and procedural information. In particular, we want to design and evaluate methods based on LLM agents that manage and access an integrated memory of maintenance interventions in the form of a knowledge graph. To achieve this, we address several research chall…",
+    "summaryZh": "该论文旨在构建结构化的工业维护干预记忆，利用基于LLM智能体的方法管理因果、时间、程序等信息的知识图谱。作者指出维护技师的经验知识通常非正式化且易因人员流动而流失。",
+    "why": "将记忆系统应用于工业维护场景，解决专业知识非正式化导致的传承难题。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.23471",
     "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
     "titleZh": "HWM：基于假设写入记忆的对话式ASR实体存储机制",
@@ -232,6 +355,156 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.25795",
+    "title": "RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents",
+    "titleZh": "RAMP：具身导航中的风险感知记忆引导规划框架",
+    "url": "https://arxiv.org/abs/2612.25795v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T03:00:19.000Z",
+    "summary": "Embodied agents operating under partial observability must decide when to act, acquire information, or stop. Past experience can inform these decisions only when its applicability is established and its evidence is connected to execution constraints. We present RAMP, a risk-aware memory-guided planning framework for embodied navigation. RAMP organizes source records, risk memory cards, and cross-case rules into a traceable hierarchy that preserves applicability conditions, action outcomes, and mitigation measures. Under a fixed context budget, role-conditioned retrieval supplies complementary evidence to an Advocate, a Critic, and a Decision agent. Scene- and memory-based risk assessments a…",
+    "summaryZh": "该论文提出RAMP框架，将源记录、风险记忆卡和跨案例规则组织成可追溯层级，在固定上下文预算下通过角色条件检索为倡导者、批评者和决策代理提供证据，用于具身导航中的行动决策。",
+    "why": "探索如何将记忆证据与执行约束结合，解决具身代理在部分可观测环境下的规划与风险缓解问题。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25687",
+    "title": "Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers",
+    "titleZh": "线性注意力层中选择性记忆：先验问题对信息保留的影响",
+    "url": "https://arxiv.org/abs/2612.25687v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T00:37:50.000Z",
+    "summary": "Linear-attention language models compress their input into a fixed-size state and while processing tokens must decide what information to retain. Such compressed attention models are particularly attractive for long form generation as in agentic workloads. An advance hint or question, as is available in many practical agentic tasks, should facilitate this selection. We test this hypothesis on multi-document question answering by placing the question before or after contexts containing relevant and irrelevant information. Contrary to expectation, both a recurrent model (RWKV-7 7.2B) and a hybrid model (Qwen3.5 0.8B) recall less when the question appears first. Low-rank adaptation on question…",
+    "summaryZh": "针对线性注意力语言模型在长文本生成中保留信息的选择性，研究测试了在多文档问答中先置问题对召回率的影响，发现RWKV-7和Qwen3.5模型在问题先出现时召回率反而降低，并测试了问题引导的低秩适应。",
+    "why": "揭示线性注意力模型在智能体工作负载中，先验提示（如问题）可能意外削弱信息选择能力，为模型架构设计提供反直觉参考。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25673",
+    "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+    "titleZh": "My Mom Is Not Your Mom：衡量代理记忆中上下文依赖指称的虚假合并",
+    "url": "https://arxiv.org/abs/2612.25673v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T00:20:32.000Z",
+    "summary": "Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first or second person, and grouping \"my\" plus a relational noun by the phrase alone puts the same person in only 14.5% of grouped pairs. We then build a preregistered benchmark of 120 paired two-speaker histories in which each speaker's same-relation referent gets two attributes, once in speaker-relative wording (\"my brother\") and o…",
+    "summaryZh": "研究分析电视语料库中50,793个人称提及，发现63.6%为第一或第二人称，仅按短语分组时同一人物匹配率仅14.5%；随后构建包含120个配对双说话者历史的前注册基准，测试记忆系统区分上下文依赖指称的能力。",
+    "why": "量化评估当前记忆系统在区分“我的”等上下文依赖指称时的错误合并率，指出记忆系统在处理说话者相对事实时的普遍缺陷。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25402",
+    "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+    "titleZh": "CLAREX：基于图扩展经验记忆的协作法律代理检索",
+    "url": "https://arxiv.org/abs/2612.25402v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T19:41:50.000Z",
+    "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge. This study proposes Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory (CLAREX), a graph-augmented multi-agent framework for Persian legal article retrieval. CLAREX integrates a Legal Terminology Expansion Agent to align user expressions with legal concepts, a Q…",
+    "summaryZh": "针对波斯语法律条文检索中用户非正式语言与法律术语的差距，提出CLAREX框架，整合法律术语扩展代理和查询重写，基于图扩展经验记忆进行多代理协作检索。",
+    "why": "展示图结构经验记忆与多代理协作在法律领域垂直场景中的应用，解决自然语言查询与正式法律文本间的语义鸿沟。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25352",
+    "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+    "titleZh": "Frames：将提示缓存视为 Agent 上下文的第三类",
+    "url": "https://arxiv.org/abs/2612.25352v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T19:05:13.000Z",
+    "summary": "Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend. A hit-rate dashboard…",
+    "summaryZh": "该论文提出将提示缓存（Prompt Cache）作为 Agent 上下文的第三类，与记忆和技能并列。基于 2026 年生产环境数据的分析显示，89.9% 的提示令牌由缓存提供，而缓存写入虽仅占 9.3% 的令牌量，却贡献了 54-68% 的输入成本。",
+    "why": "揭示了提示缓存对 Agent 长期运行成本的影响结构，提供了从成本角度管理 Agent 上下文的新视角。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.24958",
     "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
     "titleZh": "BoRSI：基于脑认知机制的递归自我改进智能体记忆框架",
@@ -418,6 +691,39 @@
     "curated": false,
     "collectedAt": "2026-12-16T15:27:10.546Z",
     "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.25873",
+    "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+    "titleZh": "MUTE：面向记忆增强 LLM Agent 的双路径遗忘机制",
+    "url": "https://arxiv.org/abs/2612.25873v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-15T11:30:05.000Z",
+    "summary": "Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves parametric recall intact. We formalize the resulting gap between the intervention scope and deployed agent's leakage surface as \\textbf{Dual-Path Unlearning Mismatch}. Our evaluation reveals two failures: controlling either path alone leaves agent-level disclosure through the other, while aggressive parameter suppression reduces di…",
+    "summaryZh": "该论文指出记忆增强 Agent 的信息泄露存在两条耦合路径：模型参数与外部记忆记录。现有干预通常只控制其中一条路径，导致“双路径遗忘不匹配”问题，而 MUTE 旨在解决这一控制范围与泄露面之间的差距。",
+    "why": "明确了记忆增强 Agent 在参数与外部记忆协同场景下的遗忘失效模式，为构建更严谨的隐私保护机制提供了形式化依据。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-17T04:57:43.802Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
