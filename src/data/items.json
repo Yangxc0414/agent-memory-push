@@ -1,5 +1,272 @@
 [
   {
+    "id": "arxiv:2612.29028",
+    "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.29028v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T16:05:59.000Z",
+    "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pip…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「工具与项目发布」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-broad"
+  },
+  {
+    "id": "arxiv:2612.28948",
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.28948v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T15:38:24.000Z",
+    "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating cl…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「评测与基准」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-broad"
+  },
+  {
+    "id": "arxiv:2612.28911",
+    "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.28911v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T15:24:26.000Z",
+    "summary": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one su…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「多模态与感知记忆」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-multimodal"
+  },
+  {
+    "id": "arxiv:2612.28909",
+    "title": "EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.28909v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T15:23:17.000Z",
+    "summary": "Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. GradMem constructs such memories by test-time optimization of a fixed context-reconstruction objective chosen a priori. We introduce EnergyGradMem, which instead learns a query-independent energy function from downstream supervision. Given a new context, it minimizes this energy by updating only the memory state, with model parameters fixed; subsequent predictions use only the memory state and query. On multi-query associative recall, learned-energy writing matches reconstruction's near-perfect token accuracy for up to 32 key--value pairs, but f…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall"
+  },
+  {
+    "id": "arxiv:2612.28614",
+    "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
+    "titleZh": "Proxiima：基于类型化记忆模型的 Agent 连续性研究",
+    "url": "https://arxiv.org/abs/2612.28614v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T13:10:33.000Z",
+    "summary": "What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion to its evidence. Proxiima implements this principle in a typed memory model (FAP+G) that distinguishes recorded Facts, derived Abstractions, attributed Perspectives, and Goals. We test how well agents retrieve Facts, whether Abstractions help locate them, and what agents still disclose after related records are removed. Across 15 pre-specified question-answering runs on LongMemEval-S and LoCoMo, changing the judge alone shifted accuracy by 2.0-8.4 percentage points. On LoCoMo, our primary judge (Codex) scored Haiku 5.5 at…",
+    "summaryZh": "该预印本提出“先基底后综合”设计原则，实现了区分事实、抽象、视角和目标的类型化记忆模型 Proxiima，并在 LongMemEval-S 和 LoCoMo 数据集上测试了检索效果及判决者变更对准确率的影响。",
+    "why": "探索了将记忆分为不同类型（Fact, Abstraction, Perspective, Goal）以提升 Agent 连续性的具体方法，并量化了评估标准（judge）对结果的影响。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.28144",
+    "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+    "titleZh": "Agent 记忆系统中的撤销错误测量与预防研究",
+    "url": "https://arxiv.org/abs/2612.28144v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T08:10:49.000Z",
+    "summary": "Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both errors on three open-source memory systems, Graphiti, Mem0, and Cognee, under ten realistic scenarios. We simulate 40 cases, each with two sources that a memory system consolidates into one store, and revoke either source. Graphiti leaks a revoked claim through shared summaries, Mem0 loses claims that oth…",
+    "summaryZh": "该预印本测量了 Graphiti、Mem0 和 Cognee 三个开源记忆系统在信息撤销场景下的错误，指出现有删除功能可能导致“过度保留”或“过度删除”问题，并模拟了 40 个案例进行分析。",
+    "why": "聚焦于多源信息整合后的“撤销”难题，通过实证分析揭示了现有主流开源记忆系统在数据一致性维护上的具体缺陷。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.28129",
+    "title": "Stop Going Back and Forth: Closed-Loop Global Spatial Memory for Lifelong Object Navigation",
+    "titleZh": "LoopNav：终身物体导航的闭环全局空间记忆框架",
+    "url": "https://arxiv.org/abs/2612.28129v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T08:00:48.000Z",
+    "summary": "Lifelong object navigation requires embodied agents to solve successive tasks in persistent environments while retaining and reusing knowledge acquired from experience. Existing methods build semantic and geometric memories from egocentric observations, then use VLMs to retrieve targets or select unexplored frontiers. Yet these local memories are fragmented and updated without global reconciliation or feedback from prior actions. Consequently, perceptual errors and short-sighted decisions can repeatedly redirect agents to visited regions, causing Decision Oscillation. We propose LoopNav, a closed-loop global spatial memory framework that integrates global spatial context, recent decisions,…",
+    "summaryZh": "该预印本指出现有方法因局部记忆碎片化导致“决策震荡”，提出 LoopNav 框架以整合全局空间上下文和近期决策，旨在让具身智能体在持久环境中解决连续任务并复用经验。",
+    "why": "针对具身智能体导航中常见的“反复回到已访问区域”问题，提出了通过闭环全局记忆来优化决策路径的新思路。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27996",
+    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+    "titleZh": "Claude Code 会话群的生命周期级记忆管理",
+    "url": "https://arxiv.org/abs/2612.27996v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T06:14:29.000Z",
+    "summary": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent lifecycle layer, not primarily by kernel paging: a session's state lives in a transcript, so it can be shut down and resumed in seconds, and what the OS lacks is the signal that its main process is parked until a human message (then it can exit) or the end of its own background task (then only that process can be frozen). In 12 developer environments, independent of policy, the median gap between human messages is 13 minutes and sessions are busy for 4.7% of thei…",
+    "summaryZh": "该预印本报告了一种部署设计，通过管理 Agent 生命周期而非内核分页来优化多个长会话内存，指出在 12 个开发环境中，人类消息间中位间隔为 13 分钟，会话忙碌时间仅占 4.7%。",
+    "why": "从操作系统资源调度的角度切入，提供了针对多会话并行场景下 Agent 内存管理的具体工程实践和数据洞察。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27980",
+    "title": "A Lightweight Model with Structured Actuation Memory for Full-Centerline Prediction of a Tendon-Driven Continuum Robot",
+    "titleZh": "基于结构化致动记忆的绳驱连续体机器人中心线预测模型",
+    "url": "https://arxiv.org/abs/2612.27980v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T06:02:15.000Z",
+    "summary": "Reliable whole-body models are needed for collision-aware planning and shape-aware control of continuum robots. In tendon-driven systems, however, friction, slack, and transmission hysteresis cause the same tendon command to produce different shapes depending on the preceding loading path. This paper presents a compact, command-only model for history-dependent full-centerline prediction. The model factorizes temporal and spatial structure. A ten-dimensional causal state combines current actuation, filtered rate, and multiscale vector-stop memory, while eight learned bend modes and fixed-length kinematics represent the robot centerline. A linear readout augmented with Gaussian radial-basis f…",
+    "summaryZh": "该论文提出了一种紧凑的仅基于指令的模型，用于处理绳驱系统中因摩擦、松弛和迟滞导致的形状依赖性历史效应。模型通过因果状态空间和可学习弯曲模式实现全中心线预测。",
+    "why": "针对绳驱连续体机器人的非线性和历史依赖特性，提出了融合时间与空间结构的轻量化预测方案，为复杂形态控制提供了新的建模思路。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.25419",
     "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
     "titleZh": "J-Space 是否仅为输出接口：基于 LateBind 的因果测试",
@@ -56,6 +323,161 @@
     "curated": false,
     "collectedAt": "2026-12-17T05:49:25.458Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27852",
+    "title": "Beyond Numerical Accuracy: Assessing the Temporal Resolution of LLM Recall in Government Bond Yields",
+    "titleZh": "RCRT：评估LLM在国债收益率中的时间分辨率记忆召回",
+    "url": "https://arxiv.org/abs/2612.27852v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T03:49:25.000Z",
+    "summary": "Large language models (LLMs) used for forecasting and backtesting on historical financial data may already contain the outcomes, creating look-ahead bias. Recall probes assess this risk by querying a model for past values and scoring numerical error. For slowly moving series, however, a small error does not show that the answers track short-term movements, because interpolation between weekly values is already accurate. We propose the Resolution-Calibrated Recall Test (RCRT). From a single set of daily answers, RCRT removes the variation explained by specified annual, monthly, or weekly reconstructions from both the answers and the reference series, then estimates the regression slope of th…",
+    "summaryZh": "研究提出了一种分辨率校准召回测试（RCRT），通过消除年、月或周重构解释的变异，评估LLM对慢变金融序列短期动态的记忆捕捉能力。",
+    "why": "指出了传统数值误差评估在慢变序列中的局限性，提供了更精细的指标来检测LLM记忆中的前瞻偏差和时间分辨率问题。",
+    "topics": [
+      "adjacent"
+    ],
+    "tags": [
+      "相关智能体研究"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27839",
+    "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+    "titleZh": "VERGE-Mem：用于行动条件记忆干预的反事实策略学习",
+    "url": "https://arxiv.org/abs/2612.27839v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T03:41:24.000Z",
+    "summary": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we propose VERGE-Mem, a unified framework that reframes memory reuse as action-conditioned intervention, learning when and how past failure experience should influence an agent's decisions. Failure memory identifies what to check, and a shared controller decides whether to probe and, from the reply, whethe…",
+    "summaryZh": "框架将记忆重用重构为行动条件的干预，通过共享控制器决定何时及如何根据过去的失败经验影响智能体决策，避免不必要的记忆调用成本。",
+    "why": "区别于仅关注记忆检索的方法，强调了记忆应用的行动条件性和反事实价值，旨在解决相关记忆并不总是需要干预的实际问题。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27759",
+    "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+    "titleZh": "EgoDIA：评估长时段第一视角视频智能体的诊断性弃答能力",
+    "url": "https://arxiv.org/abs/2612.27759v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T02:11:29.000Z",
+    "summary": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as asked. We introduce EgoDIA, a diagnostic abstention benchmark over 211 long egocentric recordings…",
+    "summaryZh": "论文引入EgoDIA基准，专注于测试视频智能体在用户提问包含错误前提或模糊性时，解释为何无法回答的能力，而非单纯寻找答案或二元拒绝。",
+    "why": "填补了现有视频QA基准在“解释性弃答”方面的空白，关注真实场景中用户记忆不可靠导致的复杂提问场景。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27552",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "titleZh": "acumen：优化包级 Agent 技能的框架",
+    "url": "https://arxiv.org/abs/2612.27552v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T21:31:25.000Z",
+    "summary": "General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instructions using feedback from agent failures, optionally supported by wiki-style long-term memory. The best-performing version is selected using vali…",
+    "summaryZh": "论文提出 acumen 框架，通过迭代定量评估开发和优化包级 Agent 技能，测量任务成功率、技能加载情况及执行成本，并利用代理失败反馈迭代优化指令，可选支持 wiki 式长期记忆。",
+    "why": "提供了量化评估和优化包级 Agent 技能的方法论，解决了现有技能是否有效及是否被加载的验证问题。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27408",
+    "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+    "titleZh": "EviMem：面向临床诊断 Agent 的证据治理记忆框架",
+    "url": "https://arxiv.org/abs/2612.27408v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-16T19:06:50.000Z",
+    "summary": "Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's cli…",
+    "summaryZh": "论文提出 EviMem 框架，旨在实现临床诊断 Agent 的证据治理记忆，通过将病例级经验形成与跨患者复用资格分离，解决经验不等于证据的问题。",
+    "why": "提出了区分经验积累与证据治理的新机制，为医疗场景下 Agent 记忆的可靠性提供了解决思路。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T04:21:36.908Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
