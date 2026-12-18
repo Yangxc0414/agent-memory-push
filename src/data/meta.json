@@ -1,48 +1,37 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T04:21:36.908Z",
-  "lastSuccessAt": "2026-12-18T04:21:36.908Z",
-  "generatedAt": "2026-12-18T04:21:36.908Z",
+  "checkedAt": "2026-12-18T05:18:27.277Z",
+  "lastSuccessAt": "2026-12-18T05:18:27.277Z",
+  "generatedAt": "2026-12-18T05:18:27.277Z",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-18",
   "seed": false,
-  "added": 14,
-  "updated": 156,
-  "items": 1200,
-  "sourcesOk": 20,
+  "added": 4,
+  "updated": 175,
+  "items": 1204,
+  "sourcesOk": 21,
   "sourcesTotal": 22,
   "llm": {
     "used": true,
-    "error": "Expected ',' or '}' after property value in JSON at position 830 (line 1 column 831)"
+    "error": null
   },
   "addedIds": [
-    "arxiv:2612.29028",
-    "arxiv:2612.28948",
-    "arxiv:2612.28911",
-    "arxiv:2612.28909",
-    "arxiv:2612.28614",
-    "arxiv:2612.28144",
-    "arxiv:2612.28129",
-    "arxiv:2612.27996",
-    "arxiv:2612.27980",
-    "arxiv:2612.27852",
-    "arxiv:2612.27839",
-    "arxiv:2612.27759",
-    "arxiv:2612.27552",
-    "arxiv:2612.27408"
+    "arxiv:2612.29118",
+    "arxiv:2612.29099",
+    "arxiv:2612.29081",
+    "arxiv:2612.27692"
   ],
   "coverage": {
-    "coreComplete": false,
+    "coreComplete": true,
     "recallOk": true,
-    "fallbackOk": true,
+    "fallbackOk": false,
     "usable": true,
     "degraded": true,
-    "criticalFailed": [
-      "arxiv-memory",
-      "arxiv-embodied"
-    ],
+    "criticalFailed": [],
     "supplementalFailed": [],
     "fallbackFailed": [],
-    "optionalFailed": []
+    "optionalFailed": [
+      "news-qbit"
+    ]
   }
 }

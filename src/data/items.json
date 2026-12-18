@@ -1,8 +1,95 @@
 [
   {
+    "id": "arxiv:2612.29118",
+    "title": "Quantifying Modality Contribution in Continuous User Memory",
+    "titleZh": "量化连续用户记忆中不同模态的贡献",
+    "url": "https://arxiv.org/abs/2612.29118v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T16:48:13.000Z",
+    "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how complementary those modalities are, and how repeated observations should be consolidated without losing meaningful updates or recurring behavior. Our work quantifies how different modalities contribute to persistent memory representations and proposes methods for consolidating complementary modality-specific information into a compact and compute-efficient combination of modalities. We evaluate four de…",
+    "summaryZh": "研究分析了不同观测模态在持续用户记忆表示中的贡献，并提出将互补的模态信息整合为紧凑组合的方法。这是来自arXiv的预印本。",
+    "why": "该文为多模态记忆管理提供了量化依据，有助于解决模态信息整合与压缩的效率问题。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T05:18:27.277Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29099",
+    "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+    "titleZh": "HERON-WorldRUA-Preview: 具身机器人基于世界模型而非任务记忆的框架",
+    "url": "https://arxiv.org/abs/2612.29099v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T16:39:39.000Z",
+    "summary": "Agentic robots place a frozen vision-language model in the control loop, promising generality where a new task requires only a new instruction. However, leading agents rely on per-task programs, skill pages, and practice memories, memorizing scene-tuned execution details that fail to transfer across tasks or novel objects. Our analysis of released agents places the bottleneck in execution rather than reasoning, as these per-task priors prove critical not over long horizons but in fine-grained contact and part mating, where most agents fail. This failure stems from encoding policies as code while leaving the physical environment unmodeled. Without tracking scene and grasped objects to valida…",
+    "summaryZh": "该框架通过让机器人在控制循环中理解世界，而非依赖针对特定任务的记忆或程序，以解决现有代理在细粒度物理交互上的瓶颈。这是来自arXiv的预印本。",
+    "why": "提出了具身智能体从“任务记忆”转向“世界模型”的新范式，对提升复杂物理操作泛化性有参考价值。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T05:18:27.277Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29081",
+    "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+    "titleZh": "从相关性到决策价值：基于轨迹的低开销记忆评估与选择",
+    "url": "https://arxiv.org/abs/2612.29081v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T16:29:48.000Z",
+    "summary": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional training and interaction. A practical observation is that many real-world agents operate repeatedly within bounded workflow domains, naturally accumulating execution histories over time. Motivated by this setting, we take a decision-centric view and define memory value by its query-conditioned contribution to downstream task utility. Based on this definition, we propose a practical trajectory-grounded…",
+    "summaryZh": "研究提出了一种以任务效用为导向的记忆价值定义，并设计了基于轨迹的记忆选择机制，以降低LLM代理运行时的额外开销。这是来自arXiv的预印本。",
+    "why": "提供了低开销的记忆筛选方案，有助于在有限工作流中动态提升LLM代理的执行效果。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-18T05:18:27.277Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.29028",
     "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
-    "titleZh": null,
+    "titleZh": "MemDirector: 面向自适应长期记忆管理的实例条件化策略路由",
     "url": "https://arxiv.org/abs/2612.29028v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆泛检索",
@@ -10,8 +97,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-17T16:05:59.000Z",
     "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pip…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「工具与项目发布」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "提出MemDirector框架，将长期记忆管理形式化为共享决策空间上的实例条件化策略特化，以减少因任务变化带来的策略重构成本。这是来自arXiv的预印本。",
+    "why": "提供了一种自适应且无需反复工程化配置的长期记忆管理方法，提升了多场景下的灵活性。",
     "topics": [
       "tools"
     ],
@@ -23,12 +110,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
-    "provenance": "arxiv-broad"
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.28948",
     "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
-    "titleZh": null,
+    "titleZh": "Omni-PsyBench：多轮咨询场景下的语言模型心理治疗能力评测基准",
     "url": "https://arxiv.org/abs/2612.28948v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆泛检索",
@@ -36,8 +124,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-17T15:38:24.000Z",
     "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating cl…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「评测与基准」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "这是一篇预印本论文，提出了Omni-PsyBench基准，用于评估文语音语言模型在多轮认知行为治疗（CBT）模拟中的纵向连贯性与心理治疗能力。",
+    "why": "该基准填补了现有评测在跨会话治疗连续性方面的空白，为评估多模态语言模型在心理健康支持领域的长期记忆与状态演变能力提供了新的测试维度。",
     "topics": [
       "evaluation"
     ],
@@ -54,12 +142,13 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
-    "provenance": "arxiv-broad"
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.28911",
     "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-    "titleZh": null,
+    "titleZh": "ALICE：具备长期记忆与全双工语音能力的模块化AI伴侣技术报告",
     "url": "https://arxiv.org/abs/2612.28911v1",
     "kind": "paper",
     "source": "arXiv · 多模态记忆",
@@ -67,8 +156,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-17T15:24:26.000Z",
     "summary": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates longer jobs to Claude Code or Codex over the Agent Client Protocol (ACP). On Full-Duplex-Bench (FDB v1-v3), ALICE-Live achieves the highest reported scores on interruption response (90.5%), disfluent tool pass@1 (72.0%), and live dialogue (4.212/5, official Gemini-2.5-Flash judge), with 0.589 s p50 first audio on answered turns. With thinking on, it scores 96.4% on Big-Bench Audio. Swapping in the DeepSeek API for one su…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「多模态与感知记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该预印本介绍了ALICE模块化语音运行时，采用推测性语音生成、轮次控制权交接机制以及ACP协议委托长任务，并在FDB与Big-Bench Audio基准上报告了相关评测成绩。",
+    "why": "展示了将全双工语音交互、长时程记忆与外部工具调用（如Claude Code/Codex）整合到单一模块化架构的技术路径，对构建复杂语音智能体具有参考价值。",
     "topics": [
       "multimodal"
     ],
@@ -80,12 +169,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
-    "provenance": "arxiv-multimodal"
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.28909",
     "title": "EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing",
-    "titleZh": null,
+    "titleZh": "EnergyGradMem：基于学习能量函数的测试时记忆写入方法",
     "url": "https://arxiv.org/abs/2612.28909v1",
     "kind": "paper",
     "source": "arXiv · 记忆召回补漏",
@@ -93,8 +183,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-17T15:23:17.000Z",
     "summary": "Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. GradMem constructs such memories by test-time optimization of a fixed context-reconstruction objective chosen a priori. We introduce EnergyGradMem, which instead learns a query-independent energy function from downstream supervision. Given a new context, it minimizes this energy by updating only the memory state, with model parameters fixed; subsequent predictions use only the memory state and query. On multi-query associative recall, learned-energy writing matches reconstruction's near-perfect token accuracy for up to 32 key--value pairs, but f…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该预印本提出EnergyGradMem框架，通过学习查询无关的能量函数来更新记忆状态以压缩上下文，在多查询联想回忆任务上对比了其与固定重建目标方法的效果。",
+    "why": "探索了利用下游监督信号自适应构建记忆状态的新范式，为模型在不保留原始上下文的前提下实现高效信息压缩与召回提供了新方向。",
     "topics": [
       "mechanism"
     ],
@@ -112,7 +202,8 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
-    "provenance": "arxiv-recall"
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.28614",
@@ -414,6 +505,39 @@
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
     "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.27692",
+    "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+    "titleZh": "PRISM-DS：数据科学智能体的任务画像到技能检索闭环框架",
+    "url": "https://arxiv.org/abs/2612.27692v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T00:40:11.000Z",
+    "summary": "Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-specific challenges. Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem. This often results in generic or misaligned designs. To bridge this gap, we propose PRISM-DS, a framework that closes the loop between profiling and skill retrieval. PRISM-DS employs a profiler to extract structured task characteristics, which serve as queries for an LLM retrieval agent. PRISM-DS then searches a taxonomy-…",
+    "summaryZh": "该预印本提出PRISM-DS框架，通过结构化任务画像提取与技能检索闭环，引导数据科学智能体根据数据特征和评估指标对齐建模选择，减少通用化或错位设计。",
+    "why": "提供了将数据科学任务特征与智能体技能库动态匹配的显式诊断机制，有助于提升自动化数据科学管道中模型与数据、评估指标的一致性。",
+    "topics": [
+      "survey"
+    ],
+    "tags": [
+      "综述与研究全景"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-18T05:18:27.277Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
