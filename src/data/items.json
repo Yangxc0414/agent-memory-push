@@ -1,5 +1,64 @@
 [
   {
+    "id": "arxiv:2612.28207",
+    "title": "Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf",
+    "titleZh": "AIWolf 多智能体博弈中的公共叙事一致性记忆干预",
+    "url": "https://arxiv.org/abs/2612.28207",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T05:00:00.000Z",
+    "summary": "arXiv:2612.28207v1 Announce Type: new Abstract: Agents in multi-agent dialogue must maintain a consistent public account of their own actions and observations to avoid being perceived as unreliable or deceptive. In nine-player AIWolf, a natural-language social-deduction game, we study public-account inconsistency, a later public statement or action incompatible with the same speaker's earlier account without correction. Across 24 games played by the official baseline agent, 20 clear inconsistencies were found, audited by a large language model (LLM) and confirmed by author review. In matched 24-game arms, we deploy a static warning, engine-rendered verbatim self-history, and a private model…",
+    "summaryZh": "该研究在九人 AIWolf 社交推理游戏中分析了官方基线代理的公共陈述不一致问题，并测试了静态警告、引擎渲染的逐字自我历史及私有模型等记忆干预手段。文中指出在 24 局游戏中发现了 20 处明确不一致，这些结果由 LLM 审计并经作者确认。",
+    "why": "该工作针对多智能体对话中特定的“公共叙事一致性”痛点，提供了基于 AIWolf 游戏场景的量化评估与多种记忆干预方案的对比分析，为理解 LLM 代理在社交情境下的可靠性提供了实证参考。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-19T04:16:24.721Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.28608",
+    "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+    "titleZh": "混合语言模型中注意力机制与循环状态在上下文记忆中的作用",
+    "url": "https://arxiv.org/abs/2612.28608",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T05:00:00.000Z",
+    "summary": "arXiv:2612.28608v1 Announce Type: new Abstract: Hybrid language models pair a few softmax-attention layers (reading a full KV cache) with many linear-attention layers that keep a fixed-size recurrent state and, in several architectures, a short causal convolution buffer (the conv window). Prior cache-level interventions suggest that attention supports exact retrieval while the recurrent state carries global properties such as output language. We revisit this split by intervening on the KV cache, recurrent state, and conv window separately, in (i) five controlled 1.3B research series with 0-8 of 24 softmax layers and (ii) open-weight 3:1 hybrids from the Qwen3.5/3.6/3.8 and Olmo-Hybrid famil…",
+    "summaryZh": "该研究通过干预 KV 缓存、循环状态及卷积窗口，考察了混合语言模型中软注意力层与线性注意力层的分工。实验涵盖五个 1.3B 研究系列及 Qwen3.5/3.6/3.8 和 Olmo-Hybrid 等开源权重混合模型，旨在重新审视注意力与循环状态在精确检索与全局属性承载上的差异。",
+    "why": "该研究通过控制变量实验细化了混合架构内部组件的功能定位，揭示了注意力层与循环状态在上下文记忆处理中的具体分工，对理解当前流行混合模型（如 Qwen 系列）的内部工作机制具有参考价值。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-19T04:16:24.721Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.29118",
     "title": "Quantifying Modality Contribution in Continuous User Memory",
     "titleZh": "量化连续用户记忆中不同模态的贡献",
