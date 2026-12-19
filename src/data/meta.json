@@ -1,43 +1,29 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T04:16:24.721Z",
-  "lastSuccessAt": "2026-12-19T04:16:24.721Z",
-  "generatedAt": "2026-12-19T04:16:24.721Z",
+  "checkedAt": "2026-12-19T05:08:10.727Z",
+  "lastSuccessAt": "2026-12-19T05:08:10.727Z",
+  "generatedAt": "2026-12-19T05:08:10.727Z",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-19",
   "seed": false,
-  "added": 2,
-  "updated": 12,
+  "added": 0,
+  "updated": 166,
   "items": 1206,
-  "sourcesOk": 13,
+  "sourcesOk": 22,
   "sourcesTotal": 22,
   "llm": {
     "used": true,
     "error": null
   },
-  "addedIds": [
-    "arxiv:2612.28207",
-    "arxiv:2612.28608"
-  ],
+  "addedIds": [],
   "coverage": {
-    "coreComplete": false,
-    "recallOk": false,
-    "fallbackOk": true,
+    "coreComplete": true,
+    "recallOk": true,
+    "fallbackOk": false,
     "usable": true,
-    "degraded": true,
-    "criticalFailed": [
-      "arxiv-memory",
-      "arxiv-embodied",
-      "arxiv-security",
-      "arxiv-models",
-      "arxiv-broad",
-      "arxiv-multimodal",
-      "arxiv-eval",
-      "arxiv-personal"
-    ],
-    "supplementalFailed": [
-      "arxiv-recall"
-    ],
+    "degraded": false,
+    "criticalFailed": [],
+    "supplementalFailed": [],
     "fallbackFailed": [],
     "optionalFailed": []
   }
