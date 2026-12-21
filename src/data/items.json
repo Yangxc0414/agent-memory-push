@@ -27,6 +27,38 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.30884",
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "titleZh": "Remembering What Still Holds: 面向广告支持的版本化记忆部署",
+    "url": "https://arxiv.org/abs/2612.30884v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T14:45:18.000Z",
+    "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that distinguishes additions from replacements at write time. It keeps superseded records searchable and links them to their successors, so a query mentioning an old ID can retrieve the current account and dated excerpts from the conversation. In a two-week A/B test, a service expert reviewed replies for 200 returning accounts per arm. The share of reviewed replies that treated outdated information as current fell from 11.4% to 2.3%, while the share rated satisf…",
+    "summaryZh": "研究提出一种区分“新增”与“替换”的长期记忆系统，将旧记录保留可搜索并链接至新记录，使查询旧 ID 时能召回当前账户与带时间戳的对话摘录。两周 A/B 测试中，服务专家对每臂 200 个回访账户的回复进行复核，回复中将过时信息视为当前信息的比例由 11.4% 降至 2.3%。",
+    "why": "该工作展示了一个真实场景的部署案例，说明记忆系统需处理被替代信息的可检索性，避免将过时内容误用为当前状态，对客服、广告支持类 Agent 具有直接参考意义。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T05:36:46.033Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.30670",
     "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
     "titleZh": "Learning to Resist Poisoned Memories：让代理策略学会抵抗记忆投毒",
@@ -119,6 +151,33 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.30223",
+    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+    "titleZh": "LSM-VLM: 结合长短期记忆与世界模型的 3D 空间推理",
+    "url": "https://arxiv.org/abs/2612.30223v1",
+    "kind": "paper",
+    "source": "arXiv · 多模态记忆",
+    "sourceId": "arxiv-multimodal",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T07:33:49.000Z",
+    "summary": "A video can show every object in a question yet omit the viewpoint needed to answer it. LSM-VLM combines a long-term scene graph with a short-term bird's-eye-view map for 3D spatial reasoning. A vision-language model selects a target node in the graph. If the video covers the target pose, the system retrieves a frame. Otherwise, a world model generates views along a path planned on the map. To limit the effect of hallucinations, we update map cells using geometric confidence and admit objects to the graph only when the map supports them. Reusing observed views reduces world-model calls from 2.4 to 1.7 per question on VSI-Bench. With Qwen3-VL-8B, LSM-VLM scores 69.2% on VSI-Bench and 63.6% o…",
+    "summaryZh": "LSM-VLM 将长期场景图与短期鸟瞰图结合用于 3D 空间推理：先由视觉语言模型选择图中标注节点，若视频已覆盖目标姿态则检索对应帧，否则由世界模型沿路径生成视图；并通过几何置信度更新地图格、仅在地图支持时向场景图添加对象以抑制幻觉。使用 Qwen3-VL-8B 时，LSM-VLM 在 VSI-Bench 上得 69.2%，在 VQA-Bench 上得 63.6%。",
+    "why": "该文将长期结构化场景记忆与短期空间地图结合，并引入世界模型补缺视点，为视频/多模态场景下的 3D 空间推理提供了可落地的记忆-生成协同方案，扩展了 Agent 空间记忆研究的边界。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T05:36:46.033Z",
+    "provenance": "arxiv-multimodal",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.30218",
     "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
     "titleZh": "Etak：基于进化联想记忆与代理框架的通用具身导航",
@@ -143,6 +202,38 @@
     "curated": false,
     "collectedAt": "2026-12-21T04:28:50.570Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30181",
+    "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+    "titleZh": "MemRetain: 通过方差优先保持重放对抗长期记忆构建中的静默遗忘",
+    "url": "https://arxiv.org/abs/2612.30181v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T07:06:42.000Z",
+    "summary": "Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards re-test old facts only once at the end, while dense session-level rewards certify only that newly written content is answerable now. Later memory maintenance can therefore render previously answerable questions unanswerable without these rewards noticing---a failure mode we formalize as silent forgetting and measure with a longitudinal protocol separating never-acquired, stably retained, and silently forgotten outcomes, plus the normalized Memory Retention Le…",
+    "summaryZh": "论文形式化了“静默遗忘”问题：在基于 RL 训练的 LLM 记忆构建器中，终端奖励仅在最终测试旧事实、密集奖励仅校验新写入内容当下可答，使得记忆维护过程可能使先前可答问题不可答而不被奖励察觉。作者提出纵向协议区分从未获取、稳定保持与静默遗忘三类结果，并给出归一化的记忆保留率指标。",
+    "why": "该工作把“保持”本身作为长期记忆构建的训练与评估对象，提供了静默遗忘的形式化度量与缓解机制，对改进基于强化学习训练的 Agent 记忆系统具有方法论价值。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T05:36:46.033Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -175,6 +266,38 @@
     "curated": false,
     "collectedAt": "2026-12-21T04:28:50.570Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30089",
+    "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+    "titleZh": "AffectLedger: 为 LLM Agent 保留情感证据并重构纵向语境",
+    "url": "https://arxiv.org/abs/2612.30089v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T05:41:52.000Z",
+    "summary": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often requires relating observations across interactions. We investigate longitudinal context construction through two complementary dimensions: historical evidence availability and cross-time representation. We introduce AffectLedger, a host-modular memory layer that separates persistent evidence preservation from access-time longitudinal context construction. At write time, it retains source-grounded local affective observatio…",
+    "summaryZh": "AffectLedger 是一个主模块化的记忆层，将持久证据保留与访问时纵向语境构建分离：写入阶段保留源自原始交互的局部情感观察，读取阶段结合证据可用性与跨时间表示两个维度重构下游推理所需的纵向上下文。",
+    "why": "该文针对情感/主观类纵向历史中“存了≠取到了相关证据”的缺口，提出读写分离的模块设计，为 Agent 在情感、心理或长期用户画像场景中的记忆利用提供了具体架构参考。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T05:36:46.033Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -321,6 +444,38 @@
     "curated": false,
     "collectedAt": "2026-12-21T04:28:50.570Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29580",
+    "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+    "titleZh": "混合推理模型中 bf16 状态存储导致精度下降的研究",
+    "url": "https://arxiv.org/abs/2612.29580v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T19:38:38.000Z",
+    "summary": "Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with fp32. At budgets up to 32K tokens, accuracy drops by up to 9.2 points where vLLM defaults to bf16 and 20 points when bf16 is chosen manually or via deployment recipes. The cause is rounding to nearest, which stalls updates smaller than half a unit in the last place (0.5 ULP). The Gated DeltaNet models we study lose state decay in their slowest heads, while Nemotron's Mamba-2 models lose small writes. We reproduce the failure in fp32 by skipping only the sta…",
+    "summaryZh": "研究显示，在 vLLM 等推理引擎中，使用 bf16 存储混合语言模型的循环状态会导致精度下降，部分模型下降幅度最大可达 20 个点。这种精度下降的原因是四舍五入机制阻碍了微小更新的进行，而在预印本中可通过跳过状态更新在 fp32 中复现此问题。",
+    "why": "该研究揭示了在低精度下处理循环状态对混合推理模型精度的影响，对推理引擎的内存优化和模型部署具有重要的参考价值。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T05:36:46.033Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
