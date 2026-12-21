@@ -1,5 +1,183 @@
 [
   {
+    "id": "arxiv:2612.31068",
+    "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+    "titleZh": "From Episodic to Continual Robot-Use Agents：长时程移动操作的连续化改造",
+    "url": "https://arxiv.org/abs/2612.31068v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T16:13:48.000Z",
+    "summary": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction decouples agent reasoning from continuous perception, asynchronous execution, and persistent physical state. When sequential mobile manipulation tasks arrive online without prior knowledge of future goals, this mismatch causes excessive decision overhead, redundant physical travel, and cross-task failures. To move from episodic to continual RUAs without changing the model or robot executor, we identify complementary ro…",
+    "summaryZh": "这篇预印本论文提出将传统的轮次式（episodic）机器人使用智能体（RUA）改造为连续式（continual）智能体，以解决在线顺序移动操作任务中因感知与执行解耦导致的决策开销过大和冗余移动问题。该方法不改变基础模型或机器人执行器，而是通过识别互补的机制来实现从回合制到持续互动的转变。",
+    "why": "该研究探讨了RUA架构中交互模式的根本性转变（从回合制到连续制），对于解决长时程任务中的状态同步和效率问题具有参考价值。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30670",
+    "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+    "titleZh": "Learning to Resist Poisoned Memories：让代理策略学会抵抗记忆投毒",
+    "url": "https://arxiv.org/abs/2612.30670v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T13:01:24.000Z",
+    "summary": "LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning. Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action. While effective, this paradigm treats memory safety primarily as an access-control problem: it determines which memories are exposed to the agent, but does not teach the acting policy how to respond when untrusted information remains in context. Our core idea is that the agent itself should learn how retrieved experience ought to influence its behavior, rather than rely solely on an external component to…",
+    "summaryZh": "针对LLM代理记忆面临的投毒攻击，该预印本论文提出一种新方法，让代理本身学习如何响应上下文中存在的不可信信息，而非仅依赖外部组件进行访问控制或筛选。该方法将记忆安全从单纯的访问控制问题转变为代理行为策略的学习问题。",
+    "why": "现有记忆安全方案多侧重于检索前的过滤，该文提出了从代理内部策略层面增强对中毒记忆鲁棒性的新视角，丰富了记忆安全的研究维度。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30564",
+    "title": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+    "titleZh": "The Teachable Robot：基于触觉过程记忆与成功感知的结构迁移专家",
+    "url": "https://arxiv.org/abs/2612.30564v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T11:46:27.000Z",
+    "summary": "A new instance of a known process therefore needs no retraining. We define success as unit acceptance in production: the complete process, within tolerance, ended by the robot itself without intervention, retry, or reset. Under this definition, one model per process, a fixed process graph with one completion detector per event, succeeded in 92% of 125 trials on 16 specimens of six contact-rich processes. Teaching took 7.4 minutes of robot recordings per basic operation on average. Three fine-tuned frontier vision-language-action models, scored against the same criterion, seated no plug in 60 trials. Engineered interaction capabilities thus become reusable across the tested specimens when th…",
+    "summaryZh": "这篇预印本论文定义了一种新的“可教机器人”实例，通过触觉过程记忆和结构迁移，使已知工艺的实例无需重新训练即可执行。作者在报告中称，该模型在16个样本的16次接触密集型工艺中，125次试验的成功率为92%，平均教学时间仅为7.4分钟。",
+    "why": "该文展示了通过定义特定的“成功”标准（如单位接受度）来实现工艺知识的快速迁移和复用，为降低机器人教学成本和提升工艺一致性提供了实证数据。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30283",
+    "title": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+    "titleZh": "CrossMemVLA：面向视觉-语言-动作模型的锚点-事件记忆耦合框架",
+    "url": "https://arxiv.org/abs/2612.30283v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T08:22:02.000Z",
+    "summary": "In long-horizon manipulation, task-relevant visual cues may disappear from view, while similar observations can correspond to different execution stages, requiring robots to recover historical visual evidence and infer task progress from past events. These two processes are interdependent: task progress determines which historical visual evidence is relevant, while that visual evidence, in turn, helps resolve ambiguities in progress inference. Jointly addressing visual evidence retrieval and task progress estimation under a limited memory budget therefore poses a key challenge. To address this challenge, we introduce CrossMemVLA, a sparse predictive memory framework that augments pretrained…",
+    "summaryZh": "该预印本论文提出了CrossMemVLA框架，一种稀疏预测记忆方法，旨在解决长时程操作任务中视觉线索消失及相似观测对应不同执行阶段的歧义问题。该框架通过在受限内存预算下联合处理视觉证据检索和任务进度估计，增强预训练VLA模型的能力。",
+    "why": "针对VLA模型在长时程任务中历史视觉证据检索与进度推断相互依赖的难点，该文提出了一种具体的记忆耦合机制，有助于提升机器人在动态环境中的状态跟踪能力。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30218",
+    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
+    "titleZh": "Etak：基于进化联想记忆与代理框架的通用具身导航",
+    "url": "https://arxiv.org/abs/2612.30218v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T07:32:18.000Z",
+    "summary": "General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervis…",
+    "summaryZh": "预印本提出Etak系统，结合现成的视觉语言模型（VLM）和视觉导航（VLN）模型，核心是基于进化联想记忆（EAM）的代理导航框架。EAM通过保持原始轨迹、帧和任务结果，将不同轨迹的片段按语义区域进行关联，以推断机器人从未完整走过的路线，并在每个新任务中确认或修正这些关联。",
+    "why": "该论文展示了如何利用进化联想记忆在具身导航中推断未走过的路径，提供了区别于直接学习导航策略的另一种记忆驱动的方法。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.30095",
+    "title": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+    "titleZh": "IMPRINT：重新思考长期对话智能体记忆的检索",
+    "url": "https://arxiv.org/abs/2612.30095v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T05:49:39.000Z",
+    "summary": "Long-term memory systems for conversational agents differ in how they organize memory but share one retrieval primitive: dense embeddings ranked by cosine similarity. We argue that this primitive, not the memory structure, is the bottleneck, because personal recall hinges on rare user-specific identifiers whose exact identity mean pooling averages away. We reframe recall as imprint-following, where each rare token is a trace pointing back to its source session, and instantiate it in IMPRINT, whose single Token Profile Table serves as an IDF-weighted inverted index and drives an online consolidation pool, with no retrieval training, no LLM calls at indexing, and no GPU at query time. We prov…",
+    "summaryZh": "预印本认为长期对话记忆系统的瓶颈在于基于余弦相似度的密集嵌入检索原语，而非记忆结构。该文提出将回忆重构为“印记跟随”，并实现IMPRINT系统，利用单一Token配置文件作为加权反向索引驱动在线整合池，无需检索训练、索引时的LLM调用或查询时的GPU。",
+    "why": "文章针对长期对话智能体记忆检索中由密集嵌入导致的罕见用户特定标识符被平均化的问题，提出了无需训练且计算资源开销低的检索替代方案。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.28207",
     "title": "Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf",
     "titleZh": "AIWolf 多智能体博弈中的公共叙事一致性记忆干预",
@@ -56,6 +234,93 @@
     "curated": false,
     "collectedAt": "2026-12-19T04:16:24.721Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29983",
+    "title": "Ask Once, Answer Many: Rethinking Shared Memory for Multi-User Agents Across Organizational Silos",
+    "titleZh": "Ask Once, Answer Many：跨越组织孤立的智能体共享记忆重构",
+    "url": "https://arxiv.org/abs/2612.29983v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T03:43:49.000Z",
+    "summary": "Workplace agents serving multiple users at once must gather evidence from colleagues' private silos under scarce attention budgets. We argue that shared memory here is decided upstream, at acquisition time. Asking narrowly for one user discards records needed by peers. Asking broadly and forwarding raw replies leaks peer records. We propose Verified Joint Inquiry (VJI), which asks wide and delivers narrow. A joint LLM planner issues one shared query per turn for several users, pooling replies in Shared Receipt Memory (L1). A deterministic, fail-closed relational router derives each user's Task-Scoped Working Memory (L2), attaching an audited certificate of declared-demand equivalence with z…",
+    "summaryZh": "预印本提出“已验证联合查询”（VJI）方法以解决多用户智能体在注意预算稀缺下从同事私有孤岛收集证据的问题。该方法由联合LLM规划器为多个用户发出单一共享查询，并在共享收件箱记忆（L1）中汇集回复，再通过确定性关系路由器为每个用户派生任务范围的工作记忆（L2），附带声明需求等价性的审计证书。",
+    "why": "该研究通过提出联合查询与分层记忆路由机制，探讨了在隐私限制和有限注意预算下，如何有效管理跨组织隔离的多用户智能体共享记忆。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29966",
+    "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+    "titleZh": "SafeDarwin：视觉-语言模型条件化安全记忆的锚定进化",
+    "url": "https://arxiv.org/abs/2612.29966v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T03:27:29.000Z",
+    "summary": "Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance can break answers that are correct without memory. We term this failure maladaptive memory reuse. Paired comparisons associate these failures with cross-context retrieval and with lessons derived from failed responses. To address this, we propose SafeDarwin, a training-free framework that evolves a compact population of context-conditioned safety strategies, each explicitly defining when it applies, when it does not, and how to respond. We introduce a pairwise content…",
+    "summaryZh": "预印本提出免训练框架SafeDarwin，旨在解决自我反思记忆导致视觉-语言模型出现“适应性不良的记忆重用”（即记忆指南破坏无记忆时本正确的回答）的问题。该框架通过进化一个紧凑的上下文条件化安全策略群体来解决此问题，每个策略都明确定义了其适用/不适用条件及响应方式。",
+    "why": "针对安全反思记忆在复杂上下文下可能产生的负面副作用，该工作提出了一种基于策略进化的锚定方法，为条件化安全记忆的鲁棒性提供了新视角。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.29957",
+    "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+    "titleZh": "Canvas-VLN: 面向视觉语言导航的像素轨迹统一框架",
+    "url": "https://arxiv.org/abs/2612.29957v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-18T03:18:37.000Z",
+    "summary": "Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions. Existing trajectory-based approaches typically treat trajectories as disposable action outputs, while representing historical context using sequences of raw observations or textual action chunks. Consequently, future planning and past execution experience reside in different representation spaces. We present Canvas-VLN, a unified canvas-trajectory navigation framework in which pixel trajectories serve three roles: supervision targets, online plans, and navigation memory. The model predicts a future pixel trajectory on the c…",
+    "summaryZh": "提出 Canvas-VLN 框架，将像素轨迹用作监督目标、在线计划和导航记忆的载体，旨在统一未来规划与过去执行经验的不同表示空间。",
+    "why": "解决 VLN 中轨迹通常被视为一次性输出而缺乏记忆机制的问题，提供将规划与记忆结合的新视角。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -295,6 +560,39 @@
     "curated": false,
     "collectedAt": "2026-12-18T04:21:36.908Z",
     "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.31089",
+    "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+    "titleZh": "ProvMem: 持久记忆 LLM 智能体的权限提交监视器",
+    "url": "https://arxiv.org/abs/2612.31089v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-17T13:01:13.000Z",
+    "summary": "Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions. Authentic records alone cannot establish current authority for an exact operation, target, payload, and execution context. Current authority alone cannot justify a material change to the proposal. ProvMem is an application-layer monitor that verifies current evidence or reconstructs provenance through a trusted resolver, checks exact issuer-key grants, and authorizes the complete action. It automatically executes only exact or canonically equivalent proposals. Material changes require fresh, version-bound confirmation. An isolated executor rechecks the typed authority certificate, snapshot, co…",
+    "summaryZh": "ProvMem 是一个应用层监视器，通过验证当前证据或溯源、检查颁发者密钥授权来验证持久记忆智能体的操作权限，仅自动执行精确或等价提案，实质性修改需新的版本绑定确认。",
+    "why": "针对持久记忆智能体重用历史信息时的权限安全与溯源问题，提出了一种严格的验证与执行机制。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "defense",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-21T04:28:50.570Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
