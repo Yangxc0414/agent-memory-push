@@ -34,6 +34,288 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.34253",
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.34253v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T08:10:05.000Z",
+    "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory"
+  },
+  {
+    "id": "arxiv:2612.34244",
+    "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.34244v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T08:01:15.000Z",
+    "summary": "Generalist embodied navigation requires agents to adapt their behavior as task objectives, spatial contexts, and environmental conditions evolve. While recent agentic navigation methods leverage pretrained vision-language models (VLMs) for flexible reasoning, they remain largely task-specific and lack mechanisms for reusing experience across tasks and environments. We introduce RING-Nav, a recursive self-improving (RSI) harness for training-free generalist navigation. RING-Nav maintains a contextualized navigation state (CNS) that unifies task progress, spatial evidence, episodic memory, and tool feedback, enabling a frozen VLM to dynamically orchestrate shared navigation tools. To support…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-broad"
+  },
+  {
+    "id": "arxiv:2612.34169",
+    "title": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.34169v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T07:02:18.000Z",
+    "summary": "Long-term memory for LLM agents requires imposing structure on an ever-growing history, but several recent memory architectures pay for that structure with per-message LLM calls: A-Mem generates a structured note and re-evaluates neighboring memories on every insertion, MemTree re-aggregates content across multiple ancestor nodes per insertion, and Zep extracts entities and relations and deduplicates edges via multiple LLM calls per episode. This construction cost scales with memory volume, tying throughput directly to model inference capacity. SOLM's structure-building (bottom-up placement, quantization-error-driven splitting, cross-branch weak links) needs zero LLM calls, computed from em…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「评测与基准」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory"
+  },
+  {
+    "id": "arxiv:2612.34096",
+    "title": "WeaveMem: Scalable Streaming Memory with Interval Dynamics",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.34096v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T06:11:18.000Z",
+    "summary": "Memory is essential for long-horizon manipulation, where past observations help vision-language-action (VLA) models distinguish visually similar situations that require different actions. Existing designs face a trade-off between preserving temporal detail and keeping visual history efficient to access. Sparse keyframes can miss intervening events, while dense video histories accumulate redundant frames and become costly to process. We introduce WeaveMem, a streaming visual memory that organizes demonstration and execution histories into blocks, pairing visual anchors with compact tokens for subsequent changes. Given an anchor frame and its interval frames, DynEx produces these tokens and i…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-embodied"
+  },
+  {
+    "id": "arxiv:2612.34056",
+    "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
+    "titleZh": "Super-Mem：面向长期LLM智能体的结构保持记忆框架",
+    "url": "https://arxiv.org/abs/2612.34056v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T05:26:14.000Z",
+    "summary": "Long-term LLM agents should recover and combine evidence distributed across extended interaction histories. Existing memory systems reduce storage and retrieval costs by grouping and compressing interaction histories. However, these operations can weaken cross topic associations and fail to preserve temporal or entity connections, leaving multi-step queries with incomplete evidence chains. We propose Super-Mem, a structure-preserving framework for memory parsing, organization, and retrieval. Super-Mem first fuses overlapping text regions into coherent memory units. Then, it applies uncertainty-aware overlapping assignment to retain ambiguous memories in a limited number of related clusters,…",
+    "summaryZh": "该预印本提出名为Super-Mem的结构保持框架，通过融合重叠文本区域形成连贯记忆单元，并应用不确定性感知的重叠分配策略以在有限的关联簇中保留模糊记忆。",
+    "why": "针对现有记忆系统在压缩历史时可能削弱跨主题关联和时间实体连接的问题，提出结构保留方法，有助于改善多步查询的证据链完整性。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.34037",
+    "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+    "titleZh": "T-MEM：面向长期LLM智能体记忆的版本感知证据检索",
+    "url": "https://arxiv.org/abs/2612.34037v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T05:08:48.000Z",
+    "summary": "Long-term LLM agents must reconstruct a user's current state from interaction histories containing information that evolves over time. Although recent memory systems improve memory organization and temporal maintenance, their retrieval mechanisms often continue to prioritize semantic relevance. Consequently, retrieved records may be topically relevant yet have been superseded by later updates. To address these limitations, we propose T-MEM, a version-aware framework that preserves both factual evidence and its evolution. T-MEM formulates long-term memory retrieval as constructing a reliable evidence context for inferring the user's current state. During memory construction, it canonicalizes…",
+    "summaryZh": "该预印本提出名为T-MEM的版本感知框架，旨在解决现有检索机制仅优先语义相关性导致检索到已被后续更新取代的信息的问题，将长期记忆检索形式化为构建可靠证据上下文。",
+    "why": "聚焦于随时间演化的信息版本管理，弥补仅依靠语义检索的不足，对处理信息更新和状态推断具有参考价值。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.33999",
+    "title": "Which Memories Are Worth Consolidating? Selective Memory Consolidation for Language Model Agents",
+    "titleZh": "选择性记忆固化：语言模型智能体中值得固化的记忆",
+    "url": "https://arxiv.org/abs/2612.33999v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T04:34:53.000Z",
+    "summary": "External memories enable large language model agents to reuse prior experience, improve exploration, and solve complex interactive tasks more effectively. However, relying on external memory makes agent performance dependent on retrieving appropriate memories, while noisy or conflicting guidance may lead to incorrect actions. Memory consolidation offers an alternative by selectively transferring experience that contributes to further policy improvement into model parameters, turning accumulated memories into reusable capabilities and reducing reliance on retrieval. The key challenge is to identify which memories remain useful for learning as training progresses, since a memory's usefulness…",
+    "summaryZh": "该预印本探讨通过选择性记忆固化（Memory Consolidation）将有助于策略提升的经验转移到模型参数中，并指出关键挑战在于识别随着训练推进哪些记忆依然对学习有用。",
+    "why": "提出将累积记忆转化为模型内部能力的技术路径，旨在降低对检索系统的依赖并避免噪声和冲突指导带来的错误行动，提供了不同于直接检索的记忆管理思路。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.33969",
+    "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+    "titleZh": "Let Tokens Compete Across Frames：面向VLN的事件结构化视觉记忆压缩",
+    "url": "https://arxiv.org/abs/2612.33969v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T04:07:34.000Z",
+    "summary": "In vision-language navigation (VLN) with vision-language-action (VLA) models, agents must continually make timely decisions under a limited context budget. Existing efficient VLN systems often compress time through sparse frame selection, while visual-token pruning methods reduce within-frame content according to relevance or redundancy. This frame-then-token treatment can allocate capacity to repeated views, exclude transient evidence before token selection, and overlook the asymmetric roles of current perception and historical memory. To address these limitations, we propose \\textbf{Event-Structured Visual Memory Compression}, a training-free framework with two components: \\textbf{Novelty…",
+    "summaryZh": "该预印本提出名为事件结构化视觉记忆压缩（Event-Structured Visual Memory Compression）的免训练框架，包含新颖性等两个组件，用于解决基于先帧后token处理方法分配容量不当的问题。",
+    "why": "针对视觉语言导航（VLN）任务中上下文预算有限的限制，提出不同于稀疏帧选择和视觉token裁剪的新方法，有助于在有限资源下做出及时决策。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.33911",
+    "title": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+    "titleZh": "KiroLean：Agent 运行环境中上下文、记忆与工具使用的 Lean 契约检查",
+    "url": "https://arxiv.org/abs/2612.33911v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T03:16:27.000Z",
+    "summary": "Agentic harnesses can be modeled as interacting extended state machines that assemble context, maintain persistent memory, and coordinate tools and concurrent tasks. Coupled through events and shared state, these components determine what a model observes and which actions take effect. Checking their correctness contracts requires reasoning about subtle edge cases that can elude unit tests. We present KiroLean, a workflow in which coding agents construct executable Lean models, attempt proofs, and connect model results to implementations through differential testing and counterexample replay. Applied to open-source KiroCrew, the workflow exposes correctness failures in context management, c…",
+    "summaryZh": "本文提出 KiroLean 工作流，用于在代码 Agent 构建中通过可执行 Lean 模型和微分测试来验证上下文、记忆及工具协调的正确性。作者将该方法应用于开源 KiroCrew，揭示了上下文管理等模块中的正确性缺陷。",
+    "why": "针对 Agent 运行环境组件间复杂耦合导致的错误，提供了基于形式化验证和微分测试的系统性契约检查方案，弥补了单元测试在验证边缘案例方面的不足。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.33896",
+    "title": "How Inference Changes LLMs from Black Box to White Box: Unified-Memory Prototyping, Zero-Patch vLLM and SGLang Plug-ins, and Cross-Engine Equivalence",
+    "titleZh": "统一内存原型与跨引擎等价性：开放权重 LLM 的白盒推理方法",
+    "url": "https://arxiv.org/abs/2612.33896v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-21T03:04:36.000Z",
+    "summary": "Why do open-weight language models that are transparent in offline notebooks become sealed black boxes on production inference servers? Four walls enforce this divide: separate research processes duplicate weights and force multi-second restarts; per-request steering pollutes shared prefix key--value (KV) caches; static CUDA graphs strip dynamic Python hooks from replay; and layer looping naively clones entire engine KV pools while taxing plain requests. We resolve these walls by decoupling white-box serving into two tiers around a two-exit residual-branch tap and content-addressed Salted-KV isolation: unified-memory prototyping and idle-slot micro-adaptation in mlxcel (Rust/MLX), paired wi…",
+    "summaryZh": "本文探讨开放权重语言模型在生产推理服务器中变黑盒的问题，提出通过双层级架构和基于内容寻址的 Salted-KV 隔离来实现统一内存原型和空闲槽位微调。作者展示了在 mlxcel 环境下的相关实现以解决推理墙问题。",
+    "why": "提出了解决开放权重模型在部署为生产推理服务时失去透明度的方法，通过特定的架构设计实现白盒服务层的解耦。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-22T06:42:05.707Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.33607",
     "title": "Separating Recall from Precision in Static Application Security Testing: Recall-First Rules and the Limits of LLM-Based Verification",
     "titleZh": "基于召回优先规则与 LLM 验证的静态应用安全测试研究",
@@ -376,7 +658,7 @@
   {
     "id": "arxiv:2612.32448",
     "title": "Reasoning under a cover text: the \"last-loop\" memory of a looped transformer can make its chain of thought silent about its computation",
-    "titleZh": null,
+    "titleZh": "“循环转换器”中的隐式推理：Last-loop 记忆与沉默思维链",
     "url": "https://arxiv.org/abs/2612.32448v1",
     "kind": "paper",
     "source": "arXiv · 记忆安全与评测",
@@ -384,8 +666,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-19T17:49:26.000Z",
     "summary": "Monitoring a language model's chain of thought (CoT) assumes that the written text carries the computation. For an ordinary transformer this has a mechanical basis: the depth per token is bounded, so a long sequential computation must pass through written tokens. A looped transformer whose K/V cache keeps only the last loop of each token (last_loop) escapes this bound: every generated token adds the full depth of the recurrent block to a hidden chain of computation, whatever the text says. On Dory 4B, distilled to inject its input only at the first loop, we trained a model that solves unseen sequential arithmetic programs of 10 to 40 steps while writing a thought such as \"The the the...\" th…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「安全与治理」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "本文研究循环转换器中 last_loop 机制如何使计算过程与输出文本脱节。作者在 Dory 4B 上训练了一个能解决未见过的 10 到 40 步序列算术问题的模型，但其生成的思维链文本表现为“the the the...”等沉默形式。",
+    "why": "揭示了循环转换器中特定记忆机制（last_loop）如何使模型执行复杂的隐式计算而无需在表面文本中体现，挑战了对思维链监控的常规假设。",
     "topics": [
       "security"
     ],
@@ -397,12 +679,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-22T05:51:24.674Z",
-    "provenance": "arxiv-security"
+    "provenance": "arxiv-security",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.32428",
     "title": "Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents",
-    "titleZh": null,
+    "titleZh": "Cognoscenti：评估共享 AI 记忆的访问控制、时效性、召回与隐私基准",
     "url": "https://arxiv.org/abs/2612.32428v1",
     "kind": "paper",
     "source": "arXiv · 记忆召回补漏",
@@ -410,8 +693,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-19T17:26:34.000Z",
     "summary": "A shared AI memory can protect private records from unauthorized access yet fail to retrieve them for their owners. Aggregate retrieval accuracy can conceal this distinction. We introduce Cognoscenti, an open benchmark that evaluates shared AI memory directly from retrieved source events, without a language-model judge. Its four components measure whether the system respects access boundaries (Access), retrieves current facts (Currency), finds relevant evidence (Recall), and returns private notes to their owners (Private Memory). We evaluated Achiral's ACT-R-inspired memory system through its public API. Across 370 distinct access questions, the system returned no unauthorized events. It re…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「评测与基准」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "本文提出了 Cognoscenti 开放基准，直接从检索的源事件评估共享 AI 记忆，避免使用 LLM 作为裁判。该基准衡量系统对访问边界的尊重、事实的时效性、相关证据的检索以及私人记忆的返回。作者使用其公开 API 对 Achiral 记忆系统进行了评估。",
+    "why": "提供了一个无需 LLM 裁判、直接评估源事件检索结果的 AI 记忆基准，特别关注访问控制、数据时效性和隐私保护维度，弥补了现有评测方法的不足。",
     "topics": [
       "evaluation"
     ],
@@ -430,12 +713,13 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-22T05:51:24.674Z",
-    "provenance": "arxiv-recall"
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.32088",
     "title": "Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents",
-    "titleZh": null,
+    "titleZh": "EGM：基于证据门控的多模态智能体自改进记忆方法",
     "url": "https://arxiv.org/abs/2612.32088v1",
     "kind": "paper",
     "source": "arXiv · 具身与多模态记忆",
@@ -443,8 +727,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-19T11:36:52.000Z",
     "summary": "Self-improving agents usually rely on validation scores to decide which changes to keep. The same agent, however, can score very differently across repeated runs. In three runs of one ReAct agent on the same 100 questions, accuracy spans 7.7 percentage points, which makes it difficult to tell real improvements from favorable random variation. We study how this uncertainty affects learning from experience in multimodal agents. We decompose learning from experience into execution, attribution, summarization, and selection, and examine how each stage contributes to improvement. Based on this framework, we introduce evidence-gated memory (EGM), a simple method that uses labelled execution trace…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「具身与空间记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "针对多模态智能体自改进中因重复运行导致的验证分数波动（如ReAct智能体在相同100题上准确率跨度达7.7个百分点）问题，研究将经验学习分解为执行、归因、总结与选择四个阶段，提出证据门控记忆（EGM）方法，利用标注执行轨迹来筛选改进项。",
+    "why": "提供了一套将经验学习解构为四个阶段并引入证据门控机制的框架，有助于在验证分数不稳定时区分真实改进与随机波动。",
     "topics": [
       "embodied"
     ],
@@ -461,12 +745,13 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-22T05:51:24.674Z",
-    "provenance": "arxiv-embodied"
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.32044",
     "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-    "titleZh": null,
+    "titleZh": "LoRA持续多模态学习中的梯度集中与灾难性遗忘分析",
     "url": "https://arxiv.org/abs/2612.32044v1",
     "kind": "paper",
     "source": "arXiv · 记忆召回补漏",
@@ -474,8 +759,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-19T07:55:12.000Z",
     "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「多模态与感知记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "在基于LoRA的多模态连续指令微调中，研究通过LoRA参数的对角Fisher信息发现，灾难性遗忘的加剧不仅源于任务间共享的高敏感度参数，更源于更新在这些共享参数上的集中分布，部分任务将大部分更新集中作用于狭窄参数子集，从而对先前任务依赖的参数产生不成比例的干扰。",
+    "why": "从参数级更新分布的角度解释了多模态持续学习中的遗忘机制，提出了关注主导方向投影以缓解更新集中导致的干扰。",
     "topics": [
       "multimodal"
     ],
@@ -487,7 +772,8 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-22T05:51:24.674Z",
-    "provenance": "arxiv-recall"
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.31810",
