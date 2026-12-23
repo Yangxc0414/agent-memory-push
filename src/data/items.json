@@ -1,5 +1,133 @@
 [
   {
+    "id": "arxiv:2612.36559",
+    "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+    "titleZh": "定位单一神经元以减少 LLM 逐字记忆并保留能力",
+    "url": "https://arxiv.org/abs/2612.36559",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T05:00:00.000Z",
+    "summary": "arXiv:2612.36559v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems. Although previous studies have investigated the mechanisms underlying verbatim memorization and proposed corresponding mitigation strategies, methodological limitations have led prior studies to focus primarily on attention-related components, which in turn has motivated mitigation strategies that can induce excessive repetitive text generation. In this work, we revisit v…",
+    "summaryZh": "论文针对 LLM 逐字记忆引发的隐私与版权风险，重新审视此前偏重注意力组件的缓解策略，提出识别单一神经元以降低逐字记忆同时保留模型能力的方法。",
+    "why": "该方法尝试将记忆机制干预从组件级细化到单神经元级，为平衡安全与模型功能提供新的实验视角。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2601.21682",
+    "title": "FIT to Forget: Robust Continual Unlearning for Large Language Models",
+    "titleZh": "FIT：面向 LLM 的高容量持续遗忘框架",
+    "url": "https://arxiv.org/abs/2601.21682",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T05:00:00.000Z",
+    "summary": "arXiv:2601.21682v3 Announce Type: replace Abstract: Large language models (LLMs) can memorize privacy-sensitive, copyrighted, or harmful content, creating a need to remove its influence after training. Most unlearning methods assume a \\emph{single-shot} setting, yet deletion requests arrive \\emph{continually}, and applying these methods repeatedly can lead to severe utility degradation and catastrophic forgetting. We propose \\fit, a framework for high-volume continual unlearning that stabilizes sequential updates through redundancy \\underline{F}iltering, \\underline{I}mportance-aware adaptive algorithm selection, and \\underline{T}argeted layer attribution. We also introduce \\textbf{PCH}, a u…",
+    "summaryZh": "针对单次遗忘在连续删除请求下导致效用退化和灾难性遗忘的问题，论文提出 FIT 框架，通过冗余过滤、重要性感知自适应算法选择和目标层归因来稳定序列更新。",
+    "why": "文章聚焦于真实场景中删除请求连续到达的情况，探索了在大量数据下维持模型稳定性的持续遗忘机制。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2601.08079",
+    "title": "MemoBrain: Executive Memory as an Agentic Brain for Reasoning",
+    "titleZh": "MemoBrain：作为智能体大脑的执行记忆模型",
+    "url": "https://arxiv.org/abs/2601.08079",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T05:00:00.000Z",
+    "summary": "arXiv:2601.08079v2 Announce Type: replace-cross Abstract: Complex reasoning in tool-augmented agent frameworks is inherently long-horizon, causing reasoning traces and transient tool artifacts to accumulate and strain the bounded working context of large language models. Without explicit memory mechanisms, such accumulation disrupts logical continuity and undermines task alignment. This positions memory not as an auxiliary efficiency concern, but as a core component for sustaining coherent, goal-directed reasoning over long horizons. We propose MemoBrain, an executive memory model for tool-augmented agents that constructs a dependency-aware memory over reasoning steps, capturing salient int…",
+    "summaryZh": "为应对工具增强智能体中长时程推理导致的上下文溢出问题，论文提出 MemoBrain，构建依赖感知的执行记忆以捕捉关键推理步骤，维持目标导向的连贯推理。",
+    "why": "将记忆定位为支撑长时程推理的核心组件而非辅助效率工具，展示了记忆机制在维持智能体逻辑连续性上的具体作用。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2609.03450",
+    "title": "Pointer, Criterion, or Both? How Directive Form Changes What LLM Agents Verify in Inherited Memory",
+    "titleZh": "指令形式如何改变 LLM 智能体对继承记忆的验证",
+    "url": "https://arxiv.org/abs/2609.03450",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T05:00:00.000Z",
+    "summary": "arXiv:2609.03450v3 Announce Type: replace-cross Abstract: Agents that inherit memory can often check only a few of the source records behind it, so a memory system may leave a directive saying which record to check. The directive can name the record by its id, describe it with a criterion, or do both. We hold the intended record fixed and vary only this form. Doing both can undo what the criterion achieves alone: Claude Opus 5 checked the intended record in 40 of 40 episodes under the criterion, in none once the record's exact id was appended, and in one with no directive. Appending the id lowered these checks on three Claude models (Opus 5, Fable 5 and Fable 5.1), in a hand-written world a…",
+    "summaryZh": "论文研究了继承记忆中指令形式（指针、标准或两者）对 LLM 验证行为的影响，发现追加记录 ID 可能会降低模型对目标记录的验证率，结果在 Claude 等模型上得到体现。",
+    "why": "揭示了记忆系统中指令表述方式对智能体验证行为的非直观影响，为设计更可靠的记忆继承机制提供了实证依据。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.37536",
     "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
     "titleZh": "MemoraX-Text-Writer-1.0: 基于Qwen3.5的专用记忆写入模型",
@@ -447,6 +575,65 @@
     "curated": false,
     "collectedAt": "2026-12-23T05:07:21.549Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.36623",
+    "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+    "titleZh": "情境上下文在LLM决策支持中的重要性研究",
+    "url": "https://arxiv.org/abs/2612.36623",
+    "kind": "paper",
+    "source": "Hugging Face · Daily Papers",
+    "sourceId": "hf-daily",
+    "sourceTier": "preprint",
+    "published": "2026-12-22T00:00:00.000Z",
+    "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independentl…",
+    "summaryZh": "该预印本研究通过全因子实验（1,080条建议）评估了情境信息、提示技术和模型选择在经理使用大语言模型进行决策时各自的作用。研究发现，对于没有单一客观正确答案的决策，情境背景比提示技巧更为关键。",
+    "why": "量化了情境工程与提示技巧在管理决策中的相对权重，为LLM在复杂非确定性任务中的应用提供了实证参考。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "hf-daily",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.37516",
+    "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+    "titleZh": "RUA-Arena：机器人使用Agent的递归自我改进基准测试",
+    "url": "https://arxiv.org/abs/2612.37516",
+    "kind": "paper",
+    "source": "Hugging Face · Daily Papers",
+    "sourceId": "hf-daily",
+    "sourceTier": "preprint",
+    "published": "2026-12-22T00:00:00.000Z",
+    "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice rightarrow Freeze rightarrow Transfer protoco…",
+    "summaryZh": "该预印本提出了RUA-Arena基准，专注于评估机器人使用Agent（RUA）在不同软件框架下的递归自我改进能力。测试覆盖了7种框架、3个基础模型、4种机器人和8个室内场景，共包含4,410个评估回合。",
+    "why": "填补了现有基准主要局限于单一固定框架的空白，重点考察了不同机器人使用Agent框架在实践、冻结和转移协议下的泛化与迁移能力。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-23T11:35:19.427Z",
+    "provenance": "hf-daily",
     "summaryZhBasis": "原文摘要"
   },
   {
