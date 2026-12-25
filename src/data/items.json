@@ -1,5 +1,348 @@
 [
   {
+    "id": "arxiv:2612.41406",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "titleZh": "Last-Place Memory: 为编码 Agent 设计带预算的最后记忆调用机制",
+    "url": "https://arxiv.org/abs/2612.41406v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T18:43:14.000Z",
+    "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and…",
+    "summaryZh": "这项预印本提出了一种“最后位置记忆”规则，LLM 先不依赖记忆工作，仅在完全失败时调用一条记忆记录作为最后尝试。该机制在离线评估中使用了 Qwen3.5-4B 的输出，旨在通过预付损失账户控制记忆调用带来的潜在负面影响。",
+    "why": "该研究针对 Agent 记忆可能带来负面效应的痛点，提出了带预算约束的最后尝试策略，为记忆系统的可靠性提供新视角。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.41075",
+    "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+    "titleZh": "Agent Memory 中删除请求的残差分解",
+    "url": "https://arxiv.org/abs/2612.41075v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T14:47:52.000Z",
+    "summary": "Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions. When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains. Recent audits show that it often can, both from items derived from the deleted entry and from retained entries that support the same fact. Whether this residue calls for more complete dependency tracking or for a broader deletion scope is a decision every memory system has to make. Yet existing audits measure recovery on stores in which the support for the deleted…",
+    "summaryZh": "这项预印本指出，用户请求删除记忆条目时，若该事实仍可从记忆系统的其他衍生或支持项中恢复，则删除请求未被完全满足。文章探讨了现有审计方法在此问题上的局限性，并指出需要更广泛的删除范围或依赖追踪。",
+    "why": "揭示了记忆删除的实际效果与用户预期之间的潜在差距，对于记忆系统的安全与合规性设计具有重要参考价值。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40741",
+    "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+    "titleZh": "R3M-WAM: 面向历史依赖型机器人操作的重思端到端记忆监督",
+    "url": "https://arxiv.org/abs/2612.40741v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T10:44:41.000Z",
+    "summary": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history. Many existing vision-language-action (VLA) and world-action model (WAM) policies learn action generation primarily through action-denoising objectives (e.g., diffusion or flow matching), and memory-augmented extensions often inherit these objectives when fine-tuned end-to-end. However, policies trained with these objectives may fit the aggregate action distribution associated with similar observations without adequately resolving history-dependent action choices. This suggests a potential supervision mismatch: action denoising alone may provide an ins…",
+    "summaryZh": "这项预印本指出，仅依靠动作去噪目标（如扩散或流匹配）训练的 VLA 和 WAM 策略，可能无法充分解决历史依赖的动作选择问题。作者提出了 R3M-WAM 框架，旨在重新思考端到端记忆监督，以更好地处理这种监督失配。",
+    "why": "针对机器人操作中的监督信号局限性，提出改进的记忆监督方法，对具身智能领域的应用有直接价值。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40671",
+    "title": "Lambda Meta Genesis: A Self-Programming Agent Framework with Scoped Procedural Memory",
+    "titleZh": "Lambda Meta Genesis (LMG): 带作用域程序记忆的自我编程 Agent 框架",
+    "url": "https://arxiv.org/abs/2612.40671v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T09:37:41.000Z",
+    "summary": "As large language model (LLM) agents increasingly undertake long-horizon tasks, their ability to accumulate and reuse executable experience across sessions becomes crucial for sustained task performance. Existing memory mechanisms often retain experience as textual records, leaving agents to reconstruct executable procedures for subsequent tasks. Although executable skill libraries enable direct reuse, previously acquired skills may depend on contextual information that is unavailable in new sessions. Moreover, successful execution in one context does not guarantee that a skill should be retained or shared across others. To address these challenges, we propose Lambda Meta Genesis (LMG), a s…",
+    "summaryZh": "这项预印本提出了 LMG 框架，旨在解决现有记忆机制将经验保留为文本记录、难以直接复用可执行技能的挑战。LMG 通过作用域程序记忆，使 Agent 能够更有效地跨会话积累和复用可执行经验。",
+    "why": "将记忆形式从文本扩展到可执行程序，为长周期任务中 Agent 的持续性能提升提供了新的工程化路径。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40629",
+    "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+    "titleZh": "Memory Is Not Permission：守护由智能体长期记忆驱动的工具调用",
+    "url": "https://arxiv.org/abs/2612.40629v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T09:04:35.000Z",
+    "summary": "Long-term memory enables large language model (LLM) agents to reuse information across sessions, but also lets poisoned, tampered, or stale memories influence actions with external effects. Malicious memories can steer an agent to populate sensitive tool arguments with unauthorized values. The fundamental problem is that systems conflate the informational use of memory with authority over tool arguments. Memory derivations such as summarization, merging, updating, and replay can further detach information from its original purpose, validity, and provenance constraints, allowing derived memories to exercise authority unsupported by their sources. We call this failure \"authorization amplifica…",
+    "summaryZh": "预印本指出长期记忆可能因授权放大效应，让被污染或过时的记忆获取本不具备的工具参数权限，并提出了相应的防护机制。",
+    "why": "该研究从权限与信息用途分离的角度，揭示了现有智能体记忆中常见的安全逻辑漏洞，对记忆安全设计具有警示意义。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40465",
+    "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+    "titleZh": "Auth2State：用于评估LLM智能体记忆中个性化隐私的基准",
+    "url": "https://arxiv.org/abs/2612.40465v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T07:16:44.000Z",
+    "summary": "Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. This authorization is personal and changes over time: users stop categories, delete facts and narrow consent, and time-limited memories expire. We introduce Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events), which derives for every fact and day the memory state each user's evolving authorization permits, and audits the model's decisions, the memory store and later answers against it. To locate where authorization is lost, we hold the model fixed and vary the write path: explicit decisions, the same decisions replayed through a memory system'…",
+    "summaryZh": "预印本提出了一个包含60个合成人物和491条事实的基准，用于审计模型在记忆写入和回答过程中，是否遵循了用户随时间变化的授权状态。",
+    "why": "该工作将隐私授权视为动态过程，提供了定位记忆系统中授权丢失环节的具体评估框架，弥补了现有基准仅关注记忆内容的不足。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40402",
+    "title": "TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report",
+    "titleZh": "TriageGuard：基于证据引用的内存取证与加密恶意软件分诊",
+    "url": "https://arxiv.org/abs/2612.40402v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆安全与评测",
+    "sourceId": "arxiv-security",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T06:21:22.000Z",
+    "summary": "Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the incident report are both prone to unsupported claims and exposed to prompt injection through the evidence itself. We present TriageGuard, a pipeline that takes a Windows or Linux memory image, extracts processes and injected code with Volatility 3, identifies ciphers with a Dempster-Shafer confidence, tests every RSA key against NIST SP 800-57, recovers live AES, ChaCha20 and RSA private keys, decodes tokens, and fuses the evidence into…",
+    "summaryZh": "预印本提出了一种处理Windows或Linux内存镜像的流水线，通过提取注入代码、识别加密密钥并生成抗注入的报告，辅助分析勒索软件等恶意程序。",
+    "why": "该工具针对现有单一工具无法覆盖全面取证的问题，结合了内存取证与LLM报告生成，并重点解决LLM在证据分析中易受提示注入的影响。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-security",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40302",
+    "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+    "titleZh": "SQCAD：面向长期智能体中范围限定持久记忆的权限感知生命周期授权",
+    "url": "https://arxiv.org/abs/2612.40302v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T04:38:48.000Z",
+    "summary": "Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it conflates states whose optimal keep/archive decisions differ. We derive an exact fixed-continuation decomposition separating representation loss from execution error. Guided by these results, we propose SQCAD (Scope-Qualified Competitive Access Decay), a lifecycle controller whose qualification, authorization, competitive access, and bounded recov…",
+    "summaryZh": "预印本将持久授权形式化为序贯决策问题，提出了SQCAD生命周期控制器，旨在解决记录在后续决策中是否应保持活跃或归档的决策难题。",
+    "why": "该研究从理论层面分析了基于标量评分的二元规则在授权决策中的后悔问题，为长期智能体记忆的持久性管理提供了具有理论保证的控制器方案。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40094",
+    "title": "What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval",
+    "titleZh": "What Matters Under a Token Budget? 对话记忆检索的实证研究",
+    "url": "https://arxiv.org/abs/2612.40094v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T00:03:46.000Z",
+    "summary": "Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost. We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo. In internally prespecified evaluations at 512 tokens, cross-encoder reranking of a hybrid top-50 candidate pool improves answer accuracy over selection from the full hybrid ranking by 22.6 percentage points (pp) on LongMemEval ($n=84$) and 11.0 pp on LoCoMo ($n=200$), without establishing an additional advantage from supervised fine-tuning over zero-shot reranking. On LoCoMo at 2048 tokens, the top-50 pool unde…",
+    "summaryZh": "该研究在 LongMemEval 和 LoCoMo 数据集上，评估了不同 token 预算下候选可用性、重排序及记忆表示对对话助手检索效果的影响。结果显示在 512 tokens 预算下，对混合 top-50 候选池进行交叉编码器重排序可提升答案准确率，但未发现监督微调相较于零样本重排序具有额外优势。",
+    "why": "量化评估了不同长度记忆预算下的检索策略有效性，为在有限推理成本下优化对话记忆检索提供了实证数据参考。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40020",
+    "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
+    "titleZh": "MEM-GEPA：基于变异记忆的经验驱动 LLM 智能体进化",
+    "url": "https://arxiv.org/abs/2612.40020v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T21:52:53.000Z",
+    "summary": "Agents increasingly need to improve their behavior on complex tasks through repeated execution, evaluation, and adaptation. However, improvement attempts are often treated as individual steps, leaving limited persistent knowledge of which modifications were tried, why they were proposed, and what consequences they produced. We propose MEM-GEPA, an experience-driven extension of GEPA that introduces a persistent Mutation Experience Memory (MEM) to record structured parent-child mutation experiences. Each experience captures the parent instruction, the reflection motivating the mutation, the resulting textual change, its outcome, and the observed objective changes. Relevant experiences are re…",
+    "summaryZh": "该研究提出 MEM-GEPA，作为 GEPA 的经验驱动扩展，引入持久化的变异经验记忆（MEM）来记录结构化变异过程。该记忆捕获了父级指令、反思动机、文本变更、结果及目标观测变化，以便在智能体自进化过程中复用相关经验。",
+    "why": "提出通过持久化记忆记录智能体行为改进的具体变异路径和后果，为提升 LLM 智能体在复杂任务中的持续适应能力提供了新的方法论框架。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.39825",
+    "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+    "titleZh": "HandyMem：面向边缘设备的实时对话记忆系统",
+    "url": "https://arxiv.org/abs/2612.39825v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆安全与评测",
+    "sourceId": "arxiv-security",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T19:05:42.000Z",
+    "summary": "AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers with one call of a 1.7B reader. It runs end to end on an Android phone, an iPhone and a Raspberry Pi 5. It is far cheaper than memory written by a local LLM and, at a small reader with full evidence, not shown to b…",
+    "summaryZh": "HandyMem 是一种端侧对话记忆系统，其写入路径不调用 LLM，而是通过规则解析相对日期并存储原始轮次，使用 1.7B 模型进行检索和回答。该系统已在 Android 手机、iPhone 和树莓派 5 上验证，相比本地 LLM 写入记忆成本更低，且在小读者模型提供完整证据时未显示出显著性能劣势。",
+    "why": "展示了在无 LLM 写入路径约束下端侧实现低成本对话记忆的技术方案，对于隐私敏感和离线场景下的设备级记忆系统设计具有工程参考价值。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
+    "provenance": "arxiv-security",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.39723",
     "title": "Marlin: Recurrent KV Memory for Looped Language Models",
     "titleZh": "Marlin：面向循环语言模型的循环KV记忆机制",
@@ -657,6 +1000,38 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-24T05:14:09.809Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40568",
+    "title": "An Agentic Framework with Band-Targeted Conditional Diffusion Augmentation for Predicting Episodic Peak Aquifer Recharge Events Critical for Groundwater Sustainability",
+    "titleZh": "基于频段定向条件扩散增强的水文预测智能体框架",
+    "url": "https://arxiv.org/abs/2612.40568v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-23T02:28:53.000Z",
+    "summary": "Episodic high-recharge events are critical for replenishing karst aquifers in semi-arid regions, but data-driven models often perform poorly for these events because they are rare and underrepresented in training data. We present the first application of conditional Denoising Diffusion Probabilistic Models (DDPM) for tabular hydrologic data augmentation, generating synthetic recharge samples within upper-tail quantile bands (70-100th percentile). The DDPM framework couples an artificial intelligence (AI) predictor, Extremely Randomized Trees, with physically constrained post-generation filtering. An agentic optimization protocol automates 50 hyperparameter experiments, 15-seed reproducibili…",
+    "summaryZh": "该研究将条件去噪扩散概率模型（DDPM）应用于水文数据增强，生成位于高量化区间（70-100 百分位）的合成补给样本。框架结合了 AI 预测器与物理约束的后生成过滤，并采用智能体优化协议自动化了 50 组超参数实验及 15 种子复现过程。",
+    "why": "展示了将扩散模型用于稀缺水文事件数据增强的应用，并引入了智能体自动化优化流程，为处理长尾数据分布的水文预测问题提供了技术路径。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T04:58:03.700Z",
     "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
