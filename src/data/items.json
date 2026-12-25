@@ -1,5 +1,32 @@
 [
   {
+    "id": "arxiv:2604.05549",
+    "title": "Stop Fixating on Prompts: Reasoning Hijacking and Constraint Tightening for Red-Teaming LLM Agents",
+    "titleZh": "JailAgent：通过推理劫持与约束收紧对LLM智能体进行红队测试",
+    "url": "https://arxiv.org/abs/2604.05549",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-25T05:00:00.000Z",
+    "summary": "arXiv:2604.05549v3 Announce Type: replace Abstract: With the widespread application of LLM-based agents across various domains, their complexity has introduced new security threats. Existing red-team methods mostly rely on modifying user prompts, which lack adaptability to new data and may impact the agent's performance. To address the challenge, this paper proposes the JailAgent framework, which completely avoids modifying the user prompt. Specifically, it implicitly manipulates the agent's reasoning trajectory and memory retrieval with three key stages: Trigger Extraction, Reasoning Hijacking, and Constraint Tightening. Through precise trigger identification, real-time adaptive mechanisms…",
+    "summaryZh": "该论文提出JailAgent框架，旨在解决现有基于提示词修改的红队测试方法适应性差的问题。该方法通过提取触发器、劫持推理轨迹和收紧约束三个阶段，在不修改用户提示的情况下操纵智能体的记忆检索和推理路径。",
+    "why": "提供了一种不依赖修改用户提示词的LLM智能体安全测试新方法，侧重于内部推理轨迹与记忆的操纵。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-25T05:57:03.948Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.41406",
     "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
     "titleZh": "Last-Place Memory: 为编码 Agent 设计带预算的最后记忆调用机制",
@@ -32,6 +59,38 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "titleZh": "RSI-Galaxy：面向通用智能体的进化、扩展与内化框架",
+    "url": "https://arxiv.org/abs/2612.41368v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T18:21:59.000Z",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the v…",
+    "summaryZh": "RSI-Galaxy是一个递归自改进框架，旨在解决复杂工具使用环境中长程LLM智能体执行的可靠性问题。该框架统一了进化、扩展和内化三个阶段，通过优化提示、计划、工具、记忆和压缩等模块，并聚合1000多个MCP服务来增强智能体脚手架。",
+    "why": "探讨了智能体脚手架（Harness）的自动化优化与扩展，结合MCP服务聚合，为构建可扩展的通用智能体提供工程参考。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T05:57:03.948Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.41075",
     "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
     "titleZh": "Agent Memory 中删除请求的残差分解",
@@ -61,6 +120,65 @@
     "curated": false,
     "collectedAt": "2026-12-25T04:58:03.700Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.41020",
+    "title": "Surface, Pairwise, or Joint: When to Escalate Context Selection under Reducible Uncertainty",
+    "titleZh": "Certified Escalation：在可缩减不确定性下的上下文选择策略",
+    "url": "https://arxiv.org/abs/2612.41020v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T14:07:27.000Z",
+    "summary": "When a language agent's history exceeds its context budget, selecting what to retain is challenging because message-level scores can favor repeated information, while pairwise values can miss redundancy that emerges only across larger sets. Existing methods retrieve memories using recency, importance, and relevance, page information between active context and external memory, and link memory notes. However, they remain limited in certifying whether a fixed-size selection preserves task information carried jointly across messages. We introduce Certified Escalation (CE), which uses a certificate to establish when a fixed-size selection maximizes retained task information. We first characteriz…",
+    "summaryZh": "针对LLM智能体历史超过上下文预算时的信息保留难题，该研究提出Certified Escalation (CE)方法。CE利用证书机制判断固定大小的选择是否最大化保留的任务信息，克服了仅基于消息级评分或成对价值评估的局限性。",
+    "why": "提出了一种基于证书机制的上下文压缩与保留方法，能够更严谨地保证关键任务信息的完整性，优于传统的基于重要性或新近性的检索。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-25T05:57:03.948Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.40958",
+    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+    "titleZh": "CoLES：用于LLM后训练遗忘与可塑性评估的持续学习套件",
+    "url": "https://arxiv.org/abs/2612.40958v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-24T13:17:20.000Z",
+    "summary": "Large language models (LLMs) must continually acquire new capabilities during post-training without eroding prior ones. However, current continual learning benchmarks often rely on limited training data and narrow task formulations, leaving the post-training dynamics of complex capabilities poorly understood. To bridge this gap, we introduce \\textbf{CoLES}, a continual learning evaluation suite spanning six heterogeneous tasks with 520K curated training examples. Building on CoLES, we investigate forgetting and plasticity across four LLMs, evaluating both classical continual learning methods and modern post-training paradigms. Our experiments yield four main findings: (i) shared LoRA learns…",
+    "summaryZh": "CoLES是一个包含六类异构任务和52万训练样本的持续学习评估套件，用于研究LLM在后训练过程中的能力获取与遗忘动态。该研究基于CoLES评估了四种LLM在经典持续学习方法和现代后训练范式下的表现，并得出了关于共享LoRA等技术的四项主要发现。",
+    "why": "提供了针对LLM后训练阶段遗忘与可塑性问题的标准化评估基准，填补了现有基准在复杂能力动态分析上的不足。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-25T05:57:03.948Z",
+    "provenance": "arxiv-recall",
     "summaryZhBasis": "原文摘要"
   },
   {
