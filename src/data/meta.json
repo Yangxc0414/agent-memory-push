@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-27T04:44:39.635Z",
-  "lastSuccessAt": "2026-12-27T04:44:39.635Z",
-  "generatedAt": "2026-12-27T04:44:39.635Z",
+  "checkedAt": "2026-12-27T05:41:33.466Z",
+  "lastSuccessAt": "2026-12-27T05:41:33.466Z",
+  "generatedAt": "2026-12-27T05:41:33.466Z",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-27",
   "seed": false,
   "added": 0,
-  "updated": 5,
+  "updated": 179,
   "items": 1316,
-  "sourcesOk": 13,
+  "sourcesOk": 21,
   "sourcesTotal": 22,
   "llm": {
     "used": true,
@@ -17,25 +17,16 @@
   },
   "addedIds": [],
   "coverage": {
-    "coreComplete": false,
-    "recallOk": false,
+    "coreComplete": true,
+    "recallOk": true,
     "fallbackOk": false,
-    "usable": false,
+    "usable": true,
     "degraded": true,
-    "criticalFailed": [
-      "arxiv-memory",
-      "arxiv-embodied",
-      "arxiv-security",
-      "arxiv-models",
-      "arxiv-broad",
-      "arxiv-multimodal",
-      "arxiv-eval",
-      "arxiv-personal"
-    ],
-    "supplementalFailed": [
-      "arxiv-recall"
-    ],
+    "criticalFailed": [],
+    "supplementalFailed": [],
     "fallbackFailed": [],
-    "optionalFailed": []
+    "optionalFailed": [
+      "news-qbit"
+    ]
   }
 }
