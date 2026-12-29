@@ -1,5 +1,124 @@
 [
   {
+    "id": "arxiv:2612.44300",
+    "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+    "titleZh": "NormGenesis-Evo：测试多智能体社交模拟对对话适应性的教学作用",
+    "url": "https://arxiv.org/abs/2612.44300v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T05:57:31.000Z",
+    "summary": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engine with a 126-world multilingual GPU experiment (English, Chinese, Korean; Qwen3.5-4B and OLMo 3 7B) across five paired controls (full, memory-only, static, shuffled other-agent history, and no inter…",
+    "summaryZh": "该研究提出NormGenesis-Evo框架，旨在验证多智能体模拟中的数值状态收敛是否足以代理人际适应，以及公开转录本是否能超越单纯的情景记忆改善下游学习者表现。实验涵盖英语、中文和韩语场景，使用了Qwen3.5-4B和OLMo 3 7B模型，并设置了五种对照组。",
+    "why": "探讨多智能体模拟中“记忆”向“适应能力”转化的有效性，对理解代理记忆在社交对话中的边界有参考价值。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T07:02:58.450Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.44208",
+    "title": "MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training",
+    "titleZh": "MemDist：用于递归智能体后训练的记忆引导自蒸馏",
+    "url": "https://arxiv.org/abs/2612.44208v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T04:11:18.000Z",
+    "summary": "Training-free recursive self-improvement methods reuse external memory to improve performance, but remain bounded by the capabilities of the frozen model. Instead, agentic post-training updates model weights, typically through rejection-sampling fine-tuning or online reinforcement learning, yet its exploration remains unguided, and online updates are costly and often unstable. At the intersection of these two paradigms, recursive agentic post-training combines experience-guided exploration with iterative weight updates, but existing methods often rely on external experts, distill trajectories indiscriminately, and incur heavy training costs. To address these limitations, we propose MemDist,…",
+    "summaryZh": "论文提出MemDist方法，结合经验引导的探索与迭代权重更新，解决现有递归智能体后训练中依赖外部专家、盲目蒸馏轨迹及训练成本高的问题。该方法将记忆利用与模型权重更新相结合，区别于无训练的递归自我改进或昂贵的在线强化学习。",
+    "why": "提供了平衡探索与稳定性在智能体后训练中的新视角，展示了记忆机制在模型权重更新阶段的应用潜力。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T07:02:58.450Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.44183",
+    "title": "InfiniSense: Delivering the Visual Evidence a Question Names in Long-Term Multimodal Memory",
+    "titleZh": "InfiniSense：在长期多模态记忆中提供指定视觉证据",
+    "url": "https://arxiv.org/abs/2612.44183v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T03:29:42.000Z",
+    "summary": "LLM agents increasingly work with screenshots, photos and documents, so long-term memory must carry visual evidence: images seen once, weeks earlier, that a later question depends on. Delivering the right evidence is the bottleneck. A fixed evidence budget can fill with near-duplicate frames of the right session before the image a question names is reached, and a delivered image may be too small for the asked detail to be read. We present InfiniSense, a long-term multimodal memory that treats stored images as addressable evidence. Its delivery is calibrated: retrieval keys index images without being delivered, each image is charged 1,024 tokens, and two of the twelve image slots are reserve…",
+    "summaryZh": "InfiniSense将存储的图像视为可寻址证据，解决长期多模态记忆中固定预算易被重复帧占据、导致无法获取问题所需图像的问题。其传递机制经过校准，检索键不占用交付预算，每张图像消耗1,024个令牌，且十二个图像槽位中有两个作为保留槽位。",
+    "why": "针对长时多模态场景下的视觉证据检索瓶颈，提出了具体的令牌分配与槽位管理策略，对多模态记忆系统设计有直接参考意义。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T07:02:58.450Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.44164",
+    "title": "STaR-VL: Capability-Aligned Reinforcement Learning for Visual-Temporal Memory",
+    "titleZh": "STaR-VL：面向视觉-时间记忆的 capability-aligned 强化学习",
+    "url": "https://arxiv.org/abs/2612.44164v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T03:09:23.000Z",
+    "summary": "Vision-language models can recognize objects in individual images yet struggle to tell which objects have appeared or disappeared since an earlier observation. We introduce STaR-VL, a three-stage approach to visual-temporal memory that keeps the vision-language backbone frozen. Using low-rank adaptation (LoRA), we train separate adapters for single-frame perception, recurrent memory updates from symbolic observations, and reasoning over image sequences. Each stage combines supervised fine-tuning with reinforcement learning using a reward tailored to that stage. On SpaMEM, a benchmark of changing indoor scenes, STaR-VL outperforms joint rank-48 LoRA on all 13 backbones tested (2B-32B) when b…",
+    "summaryZh": "STaR-VL采用三阶段方法保持视觉语言主干冻结，通过LoRA训练分别用于单帧感知、递归记忆更新及序列推理的适配器。在SpaMEM基准测试中，该方法在2B至32B的13个骨干模型上，性能优于联合rank-48 LoRA。",
+    "why": "展示了在不更新主干权重的前提下，通过模块化LoRA适配器结合强化学习提升视觉时序记忆能力的具体路径。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T07:02:58.450Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.44151",
     "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
     "titleZh": "SPECTRA：用于长期Agent记忆的结构化指针证据编译框架",
