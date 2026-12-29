@@ -1,5 +1,292 @@
 [
   {
+    "id": "arxiv:2604.21748",
+    "title": "StructMem: Structured Memory for Long-Horizon Behavior in LLMs",
+    "titleZh": "StructMem：用于长周期LLM行为的结构化记忆框架",
+    "url": "https://arxiv.org/abs/2604.21748",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T05:00:00.000Z",
+    "summary": "arXiv:2604.21748v2 Announce Type: replace Abstract: Long-term conversational agents need memory systems that capture relationships between events, not merely isolated facts, to support temporal reasoning and multi-hop question answering. Current approaches face a fundamental trade-off: flat memory is efficient but fails to model relational structure, while graph-based memory enables structured reasoning at the cost of expensive and fragile construction. To address these issues, we propose StructMem, a structure-enriched hierarchical memory framework that preserves event-level bindings and induces cross-event connections. By temporally anchoring dual perspectives and performing periodic sema…",
+    "summaryZh": "作者提出 StructMem 框架，旨在通过保留事件级绑定并诱导跨事件连接，解决平铺记忆效率与图记忆构建成本之间的权衡。该设计支持时间推理和多跳问答。",
+    "why": "提供了一种介于平铺存储与昂贵图构建之间的结构化记忆新范式，有助于理解长周期Agent记忆管理的架构选择。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2606.06586",
+    "title": "PolyFact: Comparing Consistency-Driven Post-training Methods for Cross-Lingual Factual Recall",
+    "titleZh": "PolyFact：跨语言事实召回中一致性驱动后训练方法的对比",
+    "url": "https://arxiv.org/abs/2606.06586",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T05:00:00.000Z",
+    "summary": "arXiv:2606.06586v3 Announce Type: replace Abstract: Large language models (LLMs) trained predominantly on English data encode substantial world knowledge, yet often fail to express it reliably in other languages, known as cross-lingual factual inconsistency. To study this, we introduce PolyFact, a fully parallel multilingual factual QA dataset of 60K Wikidata-grounded facts across 12 typologically diverse languages, and propose consistency-driven GRPO with cross-lingual reward pooling. We compare our method against supervised fine-tuning (SFT) and the consistency-enhancement baselines DCO and CM-Align on OLMo-2-1124-7B and Qwen-2.5-7B, and analyze whether light continual pretraining (CPT) o…",
+    "summaryZh": "研究引入包含12种语言6万条事实的 PolyFact 数据集，并提出一致性驱动的GRPO方法。作者在 OLMo-2 和 Qwen-2.5 模型上，将该方法与SFT及DCO等基线进行了对比分析。",
+    "why": "针对多语言事实不一致性问题提供了专用的评测基准和训练方法对比，对解决LLM在非英语场景下的知识调用可靠性具有参考价值。",
+    "topics": [
+      "adjacent"
+    ],
+    "tags": [
+      "相关智能体研究"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2608.26152",
+    "title": "AI Models Can Predict and Collaboratively Modulate Human Memory Search",
+    "titleZh": "AI模型可预测并协作调节人类记忆搜索",
+    "url": "https://arxiv.org/abs/2608.26152",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T05:00:00.000Z",
+    "summary": "arXiv:2608.26152v3 Announce Type: replace Abstract: Large language models (LLMs) exhibit unprecedented natural language generation and many text-based problem-solving capabilities. Indeed, in many language-based tasks, for example routine coding, these artificial intelligence models have reduced, or even eliminated, the need for human input. But rather than replacing human cognitive effort, LLMs may instead serve as cognitive tools to extend human abilities, particularly when they are engaged in a task requiring open-ended conceptual exploration and creative ideation. However, we are yet to understand how these models may enhance such generative human cognitive abilities in human--AI intera…",
+    "summaryZh": "研究探讨了LLM作为认知工具如何扩展人类能力，特别是在开放式概念探索和创造性构思任务中。作者分析了模型在人与AI交互过程中对生成性认知能力的增强机制。",
+    "why": "从人机协作角度切入，探索AI如何辅助而非替代人类的创造性认知过程，为Agent在创意类任务中的人类协同模式提供理论依据。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2609.23916",
+    "title": "Time-Incremental Continued Pretraining of LLMs: Knowledge Updates Without Catastrophic Forgetting",
+    "titleZh": "LLM时间增量持续预训练：无灾难性遗忘的知识更新",
+    "url": "https://arxiv.org/abs/2609.23916",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T05:00:00.000Z",
+    "summary": "arXiv:2609.23916v2 Announce Type: replace Abstract: Large language models become outdated as the world changes beyond their pretraining cutoff. Continued pretraining (CPT) on newly crawled web data offers a natural remedy, but practitioners updating released models have little guidance on which data to use, how strongly to train, and whether updates persist. We study temporal CPT across five released models from three families using post-cutoff FineWeb-Edu dumps, informing the practice and future research. Our findings are as follows: First, standard CPT improves question-answering performance on post-cutoff news events while preserving pre-cutoff performance and average downstream accuracy…",
+    "summaryZh": "作者利用截止后的FineWeb-Edu数据，对来自三个家族的五个已发布模型进行了时间增量持续预训练（CPT）研究。研究发现标准CPT在保留预截止性能的同时，能提升对截止后新闻事件的问答表现。",
+    "why": "提供了利用持续预训练更新LLM世界知识的实证指南，重点关注如何在避免灾难性遗忘的同时保持下游任务准确性，对模型运维和知识更新实践具有指导意义。",
+    "topics": [
+      "tools"
+    ],
+    "tags": [
+      "工具与项目发布"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.39155",
+    "title": "In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.39155",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T05:00:00.000Z",
+    "summary": "arXiv:2612.39155v2 Announce Type: replace Abstract: Recent open hybrid language models mix linear-attention and softmax-attention layers at ratios up to 7:1, yet the remaining softmax-attention caches still grow linearly with context length. One role of softmax attention is to recall earlier text verbatim. In 16k-token software-agent trajectories, copying the continuation of the longest earlier match predicts 78.8% of next tokens. We introduce In-Context N-gram Memory (In-gram), a memory layer in which each occurrence of an N-gram writes a learned note into a session slot addressed by its hash, and later occurrences read that slot at constant cost per token. Trained end to end on 1.31B toke…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-rss-cl"
+  },
+  {
+    "id": "arxiv:2612.45300",
+    "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.45300v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T18:20:44.000Z",
+    "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks upstream compatibility. We present FastRSI, a removable closed-loop optimization system for unmodified production inference engines behind a five-method adapter without forks. First, its runtime replaces an engine generation (scheduler, memory pools, and captured graphs) rather than the worker process: native constructors over resident wor…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-recall"
+  },
+  {
+    "id": "arxiv:2612.45291",
+    "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.45291v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T18:14:40.000Z",
+    "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilization, where the model uses the retrieved memories to respond, has received far less attention. We show that having the right memory in context does not mean the model uses it appropriately. In this paper, we propose an umbrella for appropriate memory utilization defined along four axes: under-personalization, over-personalization, safety, and core quality. Under this umbrella, we introduce MemOrch…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「对话与个性化记忆」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-recall"
+  },
+  {
+    "id": "arxiv:2612.45072",
+    "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+    "titleZh": null,
+    "url": "https://arxiv.org/abs/2612.45072v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T16:03:28.000Z",
+    "summary": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategies: (i) using implicit relationship reasoning chains to propagate false information; (ii) rewriting key supporting graph nodes to weaken the support for correct information; and (iii) using text support triple units (TTSUs) to reinforce injected content. Ordinary user injection is sufficient to car…",
+    "summaryZh": null,
+    "why": "新预印本，主题命中「安全与治理」；摘要已按原文整理，等待人工复核。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-memory"
+  },
+  {
+    "id": "arxiv:2612.45040",
+    "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+    "titleZh": "AlphaBrain 2.0：结合超长期记忆与安全控制的脑启发具身基础模型",
+    "url": "https://arxiv.org/abs/2612.45040v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T15:47:54.000Z",
+    "summary": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns he…",
+    "summaryZh": "该论文提出AlphaBrain 2.0具身基础模型，旨在解决多源轨迹噪声大、接口封闭及历史机制在长时程任务中失效的问题。模型通过两阶段预训练，结合视觉-语言主干与几何感知流匹配动作专家，以提升预训练上限。",
+    "why": "展示了如何通过优化数据管道与架构设计，解决具身智能在长时程任务中的记忆与对齐瓶颈。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.44536",
+    "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+    "titleZh": "QCover：用于知识自我改进的覆盖率保证查询合成方法",
+    "url": "https://arxiv.org/abs/2612.44536v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T09:27:25.000Z",
+    "summary": "Knowledge bases (KBs), such as knowledge graphs, ground large language models (LLMs) in knowledge beyond their parameters for retrieval-augmented generation and agent memory. Yet LLM-constructed KBs contain defects such as missing and incorrect facts, which persist and degrade downstream performance. Source-checking refiners do little for downstream use, while those that target downstream use depend on external queries, which are scarce, cover only part of the KB, and are seldom written to expose its defects. We study knowledge self-improvement, where a deployed KB improves using only itself and its corpus, and present QCover, which refines a KB with synthesized queries. QCover has three co…",
+    "summaryZh": "针对LLM构建的知识库中存在缺陷且现有改进方法依赖稀缺外部查询的问题，论文提出QCover框架。该框架仅利用知识库自身及其语料合成查询，以暴露缺陷并实现知识的自我改进。",
+    "why": "提供了一种不依赖外部资源、通过合成查询自我验证与修正知识库的方法，对Agent记忆系统的自我进化具有参考价值。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-29T12:42:46.559Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.44300",
     "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
     "titleZh": "NormGenesis-Evo：测试多智能体社交模拟对对话适应性的教学作用",
