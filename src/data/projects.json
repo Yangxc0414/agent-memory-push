@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-28T06:24:32.797Z",
-  "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+  "checkedAt": "2026-12-29T06:16:32.085Z",
+  "starsCheckedAt": "2026-12-29T06:16:32.085Z",
   "note": "Stars 是 GitHub 快照，不是热度结论；只收录与 Agent 记忆直接相关或构成其检索基础设施的项目。",
   "projects": [
     {
@@ -9,11 +9,11 @@
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "descriptionZh": "Master programming by recreating your favorite technologies from scratch.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 571605,
+      "stars": 571871,
       "language": "Markdown",
       "license": "",
-      "updatedAt": "2026-12-28T06:23:48Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:35Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -22,11 +22,11 @@
       "url": "https://github.com/morluto/rea",
       "descriptionZh": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 513042,
+      "stars": 514508,
       "language": "TypeScript",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:24:43Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:21Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -35,11 +35,11 @@
       "url": "https://github.com/public-apis/public-apis",
       "descriptionZh": "A collective list of free APIs",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 506723,
+      "stars": 506935,
       "language": "Python",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:23:21Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:16Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -48,11 +48,11 @@
       "url": "https://github.com/openclaw/openclaw",
       "descriptionZh": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 396945,
+      "stars": 397007,
       "language": "TypeScript",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:23:49Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:21:38Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -61,11 +61,11 @@
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "descriptionZh": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 350637,
+      "stars": 351038,
       "language": "",
       "license": "NOASSERTION",
-      "updatedAt": "2026-12-28T06:23:44Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:35Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -74,11 +74,11 @@
       "url": "https://github.com/vinta/awesome-python",
       "descriptionZh": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 342959,
+      "stars": 343232,
       "language": "Python",
       "license": "NOASSERTION",
-      "updatedAt": "2026-12-28T06:13:01Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:17:50Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -87,11 +87,11 @@
       "url": "https://github.com/affaan-m/ECC",
       "descriptionZh": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 330571,
+      "stars": 331229,
       "language": "JavaScript",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:23:57Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:55Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -100,11 +100,11 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "descriptionZh": "The agent that grows with you",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 276746,
+      "stars": 277055,
       "language": "Python",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:24:36Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:36Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -113,11 +113,11 @@
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
       "descriptionZh": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 269492,
+      "stars": 269802,
       "language": "",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:23:28Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:18:45Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -126,11 +126,11 @@
       "url": "https://github.com/stablyai/orca",
       "descriptionZh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 218043,
+      "stars": 220972,
       "language": "TypeScript",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:24:56Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:43Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -139,11 +139,11 @@
       "url": "https://github.com/avelino/awesome-go",
       "descriptionZh": "A curated list of awesome Go frameworks, libraries and software",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 202322,
+      "stars": 202574,
       "language": "Go",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:23:21Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:28Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -152,11 +152,11 @@
       "url": "https://github.com/ultraworkers/claw-code",
       "descriptionZh": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 194011,
+      "stars": 194006,
       "language": "Rust",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:17:22Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:13:46Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -165,11 +165,11 @@
       "url": "https://github.com/ollama/ollama",
       "descriptionZh": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 191658,
+      "stars": 191776,
       "language": "Go",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:22:07Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:28Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -178,11 +178,11 @@
       "url": "https://github.com/msitarzewski/agency-agents",
       "descriptionZh": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 178477,
+      "stars": 178764,
       "language": "Shell",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:22:18Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:21:16Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -191,11 +191,11 @@
       "url": "https://github.com/huggingface/transformers",
       "descriptionZh": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 170435,
+      "stars": 170480,
       "language": "Python",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:22:45Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:11:51Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -204,11 +204,11 @@
       "url": "https://github.com/Graphify-Labs/graphify",
       "descriptionZh": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 165674,
+      "stars": 166099,
       "language": "Python",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:21:17Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:33Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -217,11 +217,11 @@
       "url": "https://github.com/farion1231/cc-switch",
       "descriptionZh": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 164532,
+      "stars": 164802,
       "language": "Rust",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:21:56Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:19:41Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -230,11 +230,11 @@
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "descriptionZh": "Master the command line, in one page",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 163011,
+      "stars": 163023,
       "language": "",
       "license": "",
-      "updatedAt": "2026-12-28T04:40:54Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T04:12:30Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -256,11 +256,11 @@
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "descriptionZh": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 149691,
+      "stars": 149843,
       "language": "Python",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:24:14Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:14Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -269,11 +269,11 @@
       "url": "https://github.com/ripienaar/free-for-dev",
       "descriptionZh": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 146629,
+      "stars": 146667,
       "language": "HTML",
       "license": "",
-      "updatedAt": "2026-12-28T05:22:07Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:18:42Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -295,11 +295,11 @@
       "url": "https://github.com/debpalash/VoiceStudio",
       "descriptionZh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 136698,
+      "stars": 137372,
       "language": "Python",
       "license": "AGPL-3.0",
-      "updatedAt": "2026-12-28T06:24:47Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:18:26Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -308,11 +308,11 @@
       "url": "https://github.com/JuliusBrussee/caveman",
       "descriptionZh": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 129084,
+      "stars": 129291,
       "language": "Go",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:24:44Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:31Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -321,11 +321,11 @@
       "url": "https://github.com/paperclipai/paperclip",
       "descriptionZh": "The open-source app everyone uses to manage agents at work",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 124857,
+      "stars": 125077,
       "language": "TypeScript",
       "license": "MIT",
-      "updatedAt": "2026-12-28T06:24:15Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:19:23Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -334,11 +334,11 @@
       "url": "https://github.com/thedotmack/claude-mem",
       "descriptionZh": "自动捕获编程 Agent 的会话活动，压缩后在未来任务中注入相关上下文，支持多种编程工具。",
       "why": "把“会话结束后的记忆”做成编程 Agent 的默认能力，是 coding memory 的代表项目。",
-      "stars": 124358,
+      "stars": 124469,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:22:21Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:20:27Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "编程记忆"
     },
     {
@@ -360,11 +360,11 @@
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "descriptionZh": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 121925,
+      "stars": 122001,
       "language": "Swift",
       "license": "CC0-1.0",
-      "updatedAt": "2026-12-28T05:31:12Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:35Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -373,11 +373,11 @@
       "url": "https://github.com/nexu-io/open-design",
       "descriptionZh": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 113762,
+      "stars": 113908,
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T06:10:49Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:21:47Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     },
     {
@@ -386,11 +386,11 @@
       "url": "https://github.com/D4Vinci/Scrapling",
       "descriptionZh": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "why": "GitHub Search 自动收录；等待人工确认其是否为完整记忆系统。",
-      "stars": 110793,
+      "stars": 110925,
       "language": "Python",
       "license": "BSD-3-Clause",
-      "updatedAt": "2026-12-28T06:19:20Z",
-      "starsCheckedAt": "2026-12-28T06:24:32.797Z",
+      "updatedAt": "2026-12-29T06:22:33Z",
+      "starsCheckedAt": "2026-12-29T06:16:32.085Z",
       "category": "社区项目"
     }
   ]
