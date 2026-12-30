@@ -1,5 +1,343 @@
 [
   {
+    "id": "arxiv:2612.46765",
+    "title": "Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning",
+    "titleZh": "面向个性化联邦学习的LLM记忆化量化框架",
+    "url": "https://arxiv.org/abs/2612.46765",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T05:00:00.000Z",
+    "summary": "arXiv:2612.46765v1 Announce Type: new Abstract: Large language models (LLMs) are known to memorize portions of their training data, raising confidentiality and copyright concerns. While memorization in federated learning (FL) has recently gained attention, it remains unexplored in personalized federated learning (pFL), where each client learns a model tailored to its local data. Existing FL definitions and measurement techniques do not directly apply to pFL due to the presence of multiple personalized models. To fill in this gap, we propose a framework to quantify memorization in pFL, covering important components in pFL: training data and personalized models. Using this framework, we condu…",
+    "summaryZh": "针对个性化联邦学习（pFL）中因存在多个个性化模型导致现有联邦学习记忆化定义和测量技术不直接适用的问题，该预印本提出了一种量化pFL中训练数据和个性化模型记忆化的框架。",
+    "why": "填补了现有研究在个性化联邦学习场景下缺乏系统性记忆化量化方法的空白，为隐私和版权评估提供了新工具。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2605.18421",
+    "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+    "titleZh": "EvoMemBench：基于自进化视角的智能体记忆基准",
+    "url": "https://arxiv.org/abs/2605.18421",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T05:00:00.000Z",
+    "summary": "arXiv:2605.18421v4 Announce Type: replace Abstract: Recent benchmarks for Large Language Model (LLM) agents mainly evaluate reasoning, planning, and execution. However, memory is also essential for agents, as it enables them to store, update, and retrieve information over time. This ability remains under-evaluated, largely because existing benchmarks do not provide a systematic way to assess memory mechanisms. In this paper, we study agent memory from a self-evolving perspective and introduce EvoMemBench, a unified benchmark organized along two axes: memory scope (in-episode vs. cross-episode) and memory content (knowledge-oriented vs. execution-oriented). We compare 15 representative memor…",
+    "summaryZh": "该预印本提出了EvoMemBench基准，从自进化视角评估智能体记忆，涵盖记忆范围（单回合内 vs 跨回合）和记忆内容（知识导向 vs 执行导向）两个维度，并对比了15种代表性记忆机制。",
+    "why": "提供了一套系统评估LLM智能体长期记忆存储、更新与检索能力的统一基准，弥补了现有基准在记忆机制评估上的不足。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2608.03411",
+    "title": "DUD: Decoupled Update Dynamics for Reliable Uncertainty Quantification in Large Language Models",
+    "titleZh": "DUD：解耦更新动态以实现LLM可靠不确定性量化",
+    "url": "https://arxiv.org/abs/2608.03411",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T05:00:00.000Z",
+    "summary": "arXiv:2608.03411v2 Announce Type: replace Abstract: Accurate Uncertainty Quantification (UQ) is critical for reliable deployment of Large Language Models (LLMs), yet traditional probability-based metrics often fail to capture the model's true epistemic state. While recent mechanistic approaches leverage hidden state dynamics, they typically aggregate residual stream updates, conflating the distinct roles of parametric memory (Feed-Forward Networks) and contextual processing (Attention). We argue that this aggregation obscures fine-grained mechanistic conflicts, such as memory-context misalignment, that are fundamental indicators of uncertainty. To address this, we introduce \\textbf{D}ecoupl…",
+    "summaryZh": "该预印本提出DUD方法，通过解耦前馈网络（参数记忆）和注意力机制（上下文处理）的更新动态，捕捉传统聚合方法中遮蔽的记忆-上下文错位等细粒度冲突，以改善LLM的不确定性量化。",
+    "why": "揭示了传统基于概率或隐藏状态聚合方法在捕捉模型真实认知状态时的局限性，提供了一种更精细的机制主义不确定性量化路径。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47164",
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "titleZh": "WoRV-0：基于模拟演示的机器人记忆与控制VLM",
+    "url": "https://arxiv.org/abs/2612.47164v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T18:51:40.000Z",
+    "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert obser…",
+    "summaryZh": "该预印本介绍了9B参数量的WoRV-0 VLM，通过模拟数据引擎训练，使其具备记忆不可见证据、从动作结果推断规则以及通过Adaptive Keypose文本动作表示控制机器人的能力；预印本声称其在RoboMME上的零样本成功率远超评估的三款开放权重模型。",
+    "why": "展示了小型VLM在处理需要记忆和推理的机器人控制任务上的潜力，并提出了基于文本的动作表示方法来支持复杂的机器人操作。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47016",
+    "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+    "titleZh": "流式VLM视觉Token记忆的有界性与读出稀释机制研究",
+    "url": "https://arxiv.org/abs/2612.47016v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T17:41:30.000Z",
+    "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory under a hard dual-budget contract ( 280,000 evaluations on Qwen2.5-VL-3B-Instruct spanning four-regime stress panels, EgoSchema-500, and StreamingBench-1375, three empirical laws emerge. First, eliminating sequential index truncation and hidden tanh saturation (93.75% -> 0.00%) lifts zero-parameter SEU…",
+    "summaryZh": "该研究在Qwen2.5-VL-3B上验证了流式视觉语言模型中视觉Token记忆受限于持久字节与活跃Token双重约束，并提出了结合结构先验与粒度控制的写入规则，实验发现消除顺序截断与饱和可提升零参数SEU性能。",
+    "why": "揭示了流式VLM中视觉记忆管理的物理边界与读出稀释效应，为设计严格Token预算下的在线视觉记忆系统提供了实证依据。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46914",
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "titleZh": "MnemBound：多租户Agent记忆中的事件级幻觉问题",
+    "url": "https://arxiv.org/abs/2612.46914v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T16:43:44.000Z",
+    "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a co…",
+    "summaryZh": "论文指出多租户Agent记忆系统中存在“片段忠实但事件虚假”的安全缺陷，即检索片段均有效但组合出的事件可能跨越保密边界虚构事实；作者提出了MnemBound框架以处理这种组合性正确性问题。",
+    "why": "区分了片段级授权与事件级正确性，指出了现有访问控制机制在防止跨租户事件幻觉方面的盲区，对多租户Agent记忆安全具有警示意义。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "privacy",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46553",
+    "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+    "titleZh": "LLM Agent记忆系统中不完整Schema对写入协调的影响",
+    "url": "https://arxiv.org/abs/2612.46553v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T13:14:13.000Z",
+    "summary": "Memory systems for LLM agents increasingly let code, rather than the model, decide what a new statement replaces, maintaining one current value per key. This rule is only as good as its keys. We study what a declared schema must provide to make it safe, using Vayl, an open-source memory layer whose rule and schema can be varied independently. With a scripted extractor, the rule removes all stale values left by unlinked updates (200/200 tracks), but fails when names drift and deletes valid items from undeclared lists (600/800). With three real extractors (Claude Haiku 5.5, Claude Sonnet 5.6, Qwen3.5-9B; 22,266 calls; protocol fixed before runs), declaring slots by name alone is worse than de…",
+    "summaryZh": "研究基于开源记忆层Vayl，对比了脚本化提取器与三个真实LLM提取器（Claude Haiku 5.5, Sonnet 5.6, Qwen3.5-9B）在写入协调中的表现，发现仅按名称声明槽位的效果可能低于其他策略，且Schema不完整会导致删除有效项。",
+    "why": "量化了Schema定义质量对LLM Agent记忆写入正确性的具体影响，为记忆系统的设计提供了基于真实LLM提取器的实证数据。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46491",
+    "title": "Deterministic Addresses Constrain Reads, Not Ordinary Writes: Deletion Boundaries in Conditional-Memory Language Models",
+    "titleZh": "确定性地址在条件记忆LLM中的读取约束与删除边界",
+    "url": "https://arxiv.org/abs/2612.46491v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆安全与评测",
+    "sourceId": "arxiv-security",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T12:19:08.000Z",
+    "summary": "Conditional-memory language models retrieve from deterministic n-gram addresses. We ask whether erasing those rows removes a learned mapping while preserving another. We fit rare-string, single-token continuations in pretrained Pythia (410M, 1.4B) and Qwen2.5 (0.5B, 1.5B) with retrofitted memory, then test storage with component swaps and controlled row interventions. In Pythia, the adapted backbone retains the mapping when paired with clean memory. The reverse swap transfers zero success in all ten runs. The swap result also holds in four eligible runs on one native 388M checkpoint whose memory bypass raises clean perplexity by 21.49%. At high table learning rates, whole-table dependence c…",
+    "summaryZh": "论文在Pythia和Qwen2.5模型中测试了确定性n-gram地址记忆，发现删除记忆行对读取的约束强于普通写入，且骨干网络与记忆的组件互换会导致映射成功率的显著变化，揭示了存储依赖的复杂性。",
+    "why": "探究了条件记忆模型中“确定性地址”在模型内部的功能定位，为理解记忆机制与骨干网络在知识存储与读取中的耦合关系提供了微观证据。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-security",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46228",
+    "title": "Forecast: Today's Query Is Tomorrow's Key",
+    "titleZh": "Forecast：基于递推滤波启发的循环记忆架构",
+    "url": "https://arxiv.org/abs/2612.46228v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆召回补漏",
+    "sourceId": "arxiv-recall",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T08:53:27.000Z",
+    "summary": "Delta-rule recurrent language models update a fixed-size memory matrix using the residual between a target and the value retrieved at a write key. Because the arriving token participates in constructing that key, the update residual can vanish even when the preceding query failed to predict the incoming observation, decoupling memory updates from actual prediction errors. Inspired by innovations in classical recursive filtering, we introduce Forecast, a recurrent architecture built on a simple rule: today's query is tomorrow's key. At each step, every head adds a memory readout to a local prediction of the next latent observation, and one step later reuses that same query as its write key.…",
+    "summaryZh": "该预印本提出 Forecast 循环架构，针对 Delta-rule 循环语言模型中记忆更新与预测错误脱钩的问题，利用“今日查询即明日键值”的规则，让每个头在每步将记忆读取结果加入局部预测，并在下一步复用该查询作为写键，以解耦记忆更新与预测错误。",
+    "why": "提供循环模型中基于预测误差驱动记忆更新的机制，对 Agent 长上下文记忆更新策略有参考价值。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46088",
+    "title": "StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent",
+    "titleZh": "StreamEvolve：自进化记忆访问框架",
+    "url": "https://arxiv.org/abs/2612.46088v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T07:12:14.000Z",
+    "summary": "Streaming video agents answer questions about the past from memories accumulated as the stream unfolds. However, an agent can fail to retrieve or use the memory even when the relevant evidence has been retained. Such failures are hard to repair: a wrong answer does not reveal whether the evidence is missing from memory or merely out of reach, and streaming single-pass agents cannot replay historical raw video to investigate. We introduce \\textbf{StreamEvolve} to automatically evolve the agent's memory-access harness, including retrieval tools, interface descriptions, and usage skills. Model parameters, memory construction, and primitive interfaces remain fixed. During offline development, a…",
+    "summaryZh": "该预印本提出 StreamEvolve 方法，自动进化流式视频智能体的记忆访问框架（包括检索工具、接口描述和使用技能），在模型参数、记忆构建和基础接口保持固定的前提下，解决相关证据已保留但无法检索或使用的问题。",
+    "why": "关注 Agent 记忆系统的“检索与使用”失败而非“存储”失败，提供离线进化记忆访问工具的可行思路。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.45998",
+    "title": "After the Lookup: Temporal Query Rebasing for Long-Horizon Memory",
+    "titleZh": "检索后的时序查询重定基",
+    "url": "https://arxiv.org/abs/2612.45998v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T06:03:39.000Z",
+    "summary": "In long-horizon memory tasks, retrieving relevant evidence can itself accomplish part of the reasoning required to answer a user's question. However, presenting the original question alongside the retrieved evidence leaves the language model to determine which operations have already been performed and which remain to be completed. We investigate retrieval as a form of partial query execution and study how the question presented to the language model should evolve as the memory system fulfills parts of the original request. Our starting observation is that extending a history can change the relative temporal offset required to locate a past state while leaving the underlying reading task un…",
+    "summaryZh": "该预印本将检索视为查询的部分执行过程，研究在记忆系统完成原始请求部分操作后，语言模型呈现的查询应如何随时间推移演化；核心观察是扩展历史会改变定位过去状态所需的相对时序偏移，但底层读取任务本身不变。",
+    "why": "为 Agent 长时程记忆中的检索后推理提供查询重写视角，有助于避免模型混淆已完成操作与待完成操作。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2604.21748",
     "title": "StructMem: Structured Memory for Long-Horizon Behavior in LLMs",
     "titleZh": "StructMem：用于长周期LLM行为的结构化记忆框架",
@@ -110,7 +448,7 @@
   {
     "id": "arxiv:2612.39155",
     "title": "In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers",
-    "titleZh": null,
+    "titleZh": "In-gram：基于上下文的 N-gram 记忆",
     "url": "https://arxiv.org/abs/2612.39155",
     "kind": "paper",
     "source": "arXiv · cs.CL RSS（API 兜底）",
@@ -118,8 +456,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-29T05:00:00.000Z",
     "summary": "arXiv:2612.39155v2 Announce Type: replace Abstract: Recent open hybrid language models mix linear-attention and softmax-attention layers at ratios up to 7:1, yet the remaining softmax-attention caches still grow linearly with context length. One role of softmax attention is to recall earlier text verbatim. In 16k-token software-agent trajectories, copying the continuation of the longest earlier match predicts 78.8% of next tokens. We introduce In-Context N-gram Memory (In-gram), a memory layer in which each occurrence of an N-gram writes a learned note into a session slot addressed by its hash, and later occurrences read that slot at constant cost per token. Trained end to end on 1.31B toke…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "该预印本介绍 In-Context N-gram Memory（In-gram），通过让每次 N-gram 出现写入一个由哈希寻址的会话槽位、后续出现以恒定成本读取该槽位，为混合线性注意力语言模型提供常成本 verbatim 召回；在 1.31B token 训练数据上端到端训练。",
+    "why": "提出以哈希寻址 N-gram 常成本替代部分软注意力缓存的内存架构，适合资源受限的长轨迹 Agent 记忆场景。",
     "topics": [
       "mechanism"
     ],
@@ -131,12 +469,40 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-29T12:42:46.559Z",
-    "provenance": "arxiv-rss-cl"
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.45943",
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "titleZh": "MemGist：面向LLM的自主混合记忆架构",
+    "url": "https://arxiv.org/abs/2612.45943v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T04:55:20.000Z",
+    "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical in…",
+    "summaryZh": "针对现有原生记忆架构存在信息丢失和适应性不足的问题，提出MemGist架构，采用混合记忆表示和自主记忆管理，将记忆操作整合进LLM自身计算中。",
+    "why": "提供了结合混合记忆表示与自主管理策略的新架构，探索了缓解潜层压缩信息丢失的技术路径。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-30T05:22:47.437Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.45300",
     "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
-    "titleZh": null,
+    "titleZh": "FastRSI：生产推理引擎的非侵入式递归自改进系统",
     "url": "https://arxiv.org/abs/2612.45300v1",
     "kind": "paper",
     "source": "arXiv · 记忆召回补漏",
@@ -144,8 +510,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-28T18:20:44.000Z",
     "summary": "Testing a local edit to a scheduler, memory pool, or GPU kernel on a serving engine costs minutes of cold restarts as workers reload unchanged weights and recapture CUDA graphs. Without a queueing model, coding agents waste GPU trials, while serial host work leaves GPUs underutilized; live patching risks stale graph replay, and replacing the engine breaks upstream compatibility. We present FastRSI, a removable closed-loop optimization system for unmodified production inference engines behind a five-method adapter without forks. First, its runtime replaces an engine generation (scheduler, memory pools, and captured graphs) rather than the worker process: native constructors over resident wor…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「记忆机制与系统」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "提出FastRSI系统，通过五方法适配器在无需分叉的情况下优化未修改的生产推理引擎，通过替换引擎生成而非工作进程来实现快速迭代，避免冷重启开销。",
+    "why": "展示了在不修改上游兼容性的前提下，对生产环境推理引擎进行快速闭环优化的具体技术方案。",
     "topics": [
       "mechanism"
     ],
@@ -162,12 +528,13 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-29T12:42:46.559Z",
-    "provenance": "arxiv-recall"
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.45291",
     "title": "Memory Is Not Enough: Multi-Axis Utilization of Long-Term Memory in LLMs",
-    "titleZh": null,
+    "titleZh": "MemOrch：LLM长期记忆的多维度利用框架",
     "url": "https://arxiv.org/abs/2612.45291v1",
     "kind": "paper",
     "source": "arXiv · 记忆召回补漏",
@@ -175,8 +542,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-28T18:14:40.000Z",
     "summary": "Conversational assistants built on large language models (LLMs) store memories from past interactions to personalize their responses. Managing this memory involves four stages: addition, update, retrieval, and utilization. Most prior work focuses on the first three stages. The fourth stage, utilization, where the model uses the retrieved memories to respond, has received far less attention. We show that having the right memory in context does not mean the model uses it appropriately. In this paper, we propose an umbrella for appropriate memory utilization defined along four axes: under-personalization, over-personalization, safety, and core quality. Under this umbrella, we introduce MemOrch…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「对话与个性化记忆」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "指出仅将记忆放入上下文并不意味着模型能恰当使用，提出MemOrch框架，从去个性化、过度个性化、安全性和核心质量四个维度定义恰当的记忆利用标准。",
+    "why": "聚焦于长期被忽视的“记忆利用”阶段，提供了评估模型是否恰当使用检索记忆的四个具体维度。",
     "topics": [
       "personal"
     ],
@@ -188,12 +555,13 @@
     "score": 82,
     "curated": false,
     "collectedAt": "2026-12-29T12:42:46.559Z",
-    "provenance": "arxiv-recall"
+    "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.45072",
     "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
-    "titleZh": null,
+    "titleZh": "TimingAttack：动态图基智能体记忆的靶向投毒攻击",
     "url": "https://arxiv.org/abs/2612.45072v1",
     "kind": "paper",
     "source": "arXiv · 智能体记忆与自进化",
@@ -201,8 +569,8 @@
     "sourceTier": "preprint",
     "published": "2026-12-28T16:03:28.000Z",
     "summary": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack that can remain effective after memory updates and defenses. TimingAttack combines three key strategies: (i) using implicit relationship reasoning chains to propagate false information; (ii) rewriting key supporting graph nodes to weaken the support for correct information; and (iii) using text support triple units (TTSUs) to reinforce injected content. Ordinary user injection is sufficient to car…",
-    "summaryZh": null,
-    "why": "新预印本，主题命中「安全与治理」；摘要已按原文整理，等待人工复核。",
+    "summaryZh": "提出TimingAttack攻击方法，结合隐含关系推理链、重写关键节点和文本支持三元组单元，使攻击在记忆更新和防御后仍有效，指出动态图记忆更新处理不完善带来的新攻击面。",
+    "why": "揭示了动态图记忆中因信息更新处理不当导致的安全漏洞，并提出了能抵抗常规修复策略的投毒攻击方式。",
     "topics": [
       "security"
     ],
@@ -220,7 +588,8 @@
     "score": 86,
     "curated": false,
     "collectedAt": "2026-12-29T12:42:46.559Z",
-    "provenance": "arxiv-memory"
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
   },
   {
     "id": "arxiv:2612.45040",
