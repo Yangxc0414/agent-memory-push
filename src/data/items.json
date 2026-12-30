@@ -150,6 +150,39 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.47006",
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "titleZh": "MemResidue：衡量演化 Agent 记忆中的风险传播",
+    "url": "https://arxiv.org/abs/2612.47006v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆评测",
+    "sourceId": "arxiv-eval",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T17:33:15.000Z",
+    "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer…",
+    "summaryZh": "预印本提出“记忆残留”概念，指出当前安全结果可能伴随保留源相关风险的记忆状态；作者设计 MemResidue 测试以跟踪 Answer 与 Execution 双轨任务，并对比保留或移除生成记忆载体时的表现差异。",
+    "why": "将风险评估显式嵌入记忆更新后的留存状态，提供了一种检验“安全当前输出 + 残留风险记忆”这一新问题的测试框架，对 Agent 记忆的安全审计具有直接价值。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T06:19:27.561Z",
+    "provenance": "arxiv-eval",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.46914",
     "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
     "titleZh": "MnemBound：多租户Agent记忆中的事件级幻觉问题",
@@ -244,6 +277,39 @@
     "curated": false,
     "collectedAt": "2026-12-30T05:22:47.437Z",
     "provenance": "arxiv-security",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.46477",
+    "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+    "titleZh": "门控失效：视觉-语言-动作模型中边界化记忆注入",
+    "url": "https://arxiv.org/abs/2612.46477v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T12:11:47.000Z",
+    "summary": "Memory-dependent manipulation requires robots to act on visual cues that are no longer observable. Existing memory-augmented vision-language-action (VLA) models retrieve history from an external memory bank and add it to the current representation as a gated residual. The gate is expected to control how strongly memory is injected. However, we show that this expectation often fails. Across common designs, the gate degenerates. It either saturates or collapses toward zero, losing its variation across inputs. Control over injection strength then shifts to the memory projection, which undermines the fusion of memory. We trace this to scale coupling between the gate and the projection. Because…",
+    "summaryZh": "预印本指出，在现有基于门控残差的记忆增强 VLA 架构中，门控常因与投影层的尺度耦合而退化（饱和或趋近于零），导致实际注入强度由记忆投影层控制，削弱了记忆融合。",
+    "why": "定位了“门控”在多模态具身记忆中常见的结构性失效机制，并指向尺度耦合这一可排查原因，为改进记忆注入的设计提供了诊断视角。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-30T06:19:27.561Z",
+    "provenance": "arxiv-embodied",
     "summaryZhBasis": "原文摘要"
   },
   {
