@@ -1,5 +1,302 @@
 [
   {
+    "id": "arxiv:2612.47959",
+    "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
+    "titleZh": "SparseMem：面向长期对话代理记忆的无LLM稀疏检索",
+    "url": "https://arxiv.org/abs/2612.47959",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.47959v1 Announce Type: new Abstract: Long-term memory for conversational agents can be formulated as retrieval under a budget, which selects evidence for a question from an extensive history. However, evidence is not always semantically similar to the question, so retrieval requires both semantic and structural information, including long-range relations between topically related turns and local relations between neighboring turns. Existing methods generally extract high-quality structural information with large language models (LLMs) at high cost, whereas efficient alternatives based on dense similarity or keywords miss much indirect evidence. To address this problem, we propose…",
+    "summaryZh": "论文提出SparseMem，利用结构和语义信息在预算约束下从长对话历史中检索证据，旨在解决现有依赖LLM提取结构信息成本高且基于稠密相似度或关键词的方法易遗漏间接证据的问题。",
+    "why": "提供了一种不依赖LLM的高效率长期对话记忆检索方案，有助于降低构建高质量结构信息的计算成本。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.48018",
+    "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "titleZh": "RII：LLM中对抗主动干扰的检索诱导抑制",
+    "url": "https://arxiv.org/abs/2612.48018",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.48018v1 Announce Type: new Abstract: When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers l…",
+    "summaryZh": "研究提出检索诱导抑制（RII），利用类似人类记忆的机制修改已训练模型的注意力以解决旧事实对新事实的主动干扰，无需额外训练或标签。",
+    "why": "提出了一种无需重新训练的注意力机制修正方案，针对模型在事实更新时的记忆干扰问题提供了新的解决思路。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.48131",
+    "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+    "titleZh": "LGMem：面向长期对话代理的轻量级图记忆",
+    "url": "https://arxiv.org/abs/2612.48131",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.48131v1 Announce Type: new Abstract: Agents engaged in sustained interactions need to accurately recover dispersed and evolving facts from growing dialogue histories. Existing structured memory systems face two challenges: (1) how to construct memory cost-effectively while preserving fine-grained evidence; and (2) how to reliably obtain sufficient evidence from memory. To address these challenges, we introduce Lightweight Graph Memory (LGMem), a memory framework that combines efficient memory construction with reflection-guided iterative retrieval. During construction, LGMem uses lightweight entity and keyword extraction to incrementally connect original sentences through shared…",
+    "summaryZh": "论文引入轻量级图记忆框架LGMem，结合高效的记忆构建与反思引导的迭代检索，利用轻量级实体和关键词提取增量连接原始句子。",
+    "why": "提供了在保持细粒度证据的同时兼顾构建成本和检索可靠性的结构化记忆框架，解决了现有系统在成本和证据获取上的平衡难题。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.48449",
+    "title": "Language Models Remember What They Are Trained to Hide",
+    "titleZh": "语言模型记得它们被训练去隐藏的内容",
+    "url": "https://arxiv.org/abs/2612.48449",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.48449v1 Announce Type: new Abstract: Can two language models give identical answers across multiple query forms after an edit yet still retain different information about their earlier training? We train paired models from identical weights on opposite randomized assignments of synthetic facts, then impose an externally trained refusal or replacement policy. After a local replacement, both models return to their respective prior answers on 41.5% (239/576) of paired direct evaluations for Meta-Llama-3.1-8B and 21.0% (121/576) for Qwen3-4B (59.9% and 54.2% after refusal, versus 0.0% in control practice). Even before subsequent training, a blind decoder using two generated attribute…",
+    "summaryZh": "研究发现，经过局部替换策略训练的语言模型在表面上给出相同答案的同时，仍保留着关于早期训练的不同信息，盲解码器可从中检测到相关属性。",
+    "why": "揭示了模型在对齐或拒答策略训练后内部记忆保留的问题，为理解模型在编辑或拒答状态下的潜在信息泄露提供了实证依据。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47477",
+    "title": "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
+    "titleZh": "Don't Forget Where to Unmask: 基于纠错选择器模仿的扩散语言模型持续学习",
+    "url": "https://arxiv.org/abs/2612.47477",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.47477v1 Announce Type: cross Abstract: Continual learning aims to enable models to acquire new capabilities while retaining previously learned ones. Although continual learning has been extensively studied for autoregressive language models, it remains relatively underexplored for masked diffusion language models. Unlike autoregressive decoding, masked diffusion decoding involves both token prediction and position selection, yet the widely used masked denoising objective does not explicitly supervise the latter. We show theoretically that standard experience replay based on this objective cannot guarantee preservation of decoding behavior, as changes in position selection alone c…",
+    "summaryZh": "该预印本指出，掩码扩散语言模型解码涉及位置选择，但标准去噪目标未对此进行显式监督，导致基于经验回放的标准方法无法保证解码行为保留。作者提出通过模仿学习来显式监督位置选择过程。",
+    "why": "揭示了扩散语言模型在持续学习中被忽视的“位置选择”监督缺失问题，为改进掩码扩散模型的记忆保持机制提供了理论依据和新方法。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.48768",
+    "title": "Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory",
+    "titleZh": "Simeron Recall: 结合双平面检索与加密单比特记忆的语言模型记忆系统",
+    "url": "https://arxiv.org/abs/2612.48768",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.48768v1 Announce Type: cross Abstract: Language models keep their weights fixed after pretraining and cannot absorb new documents on their own. Continued fine-tuning and weight editing risk overwriting earlier skills and leave traces after deletion, and standard retrieval systems store readable text beside large dense indexes and external rerankers. Here we separate query routing and native reranking from payload storage to test how much performance comes from neural weights and how much comes from the surrounding index. Simeron Recall pairs Haar-rotated spherical codes, keyed lexical Bloom filters and frozen-model reranking with two interchangeable stores, an authenticated compr…",
+    "summaryZh": "该预印本提出 Simeron Recall 架构，将查询路由、原生重排序与载荷存储分离，结合 Haar 旋转球面码、带密钥的 Bloom 过滤器和冻结模型重排序。旨在测试神经权重与周围索引对性能的贡献比例，并支持加密存储。",
+    "why": "探索了将检索系统与模型权重解耦的新范式，通过引入加密和单比特记忆组件，为平衡模型可更新性、隐私性与检索效率提供了新的架构思路。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": {
+      "angles": [
+        "defense",
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.48887",
+    "title": "What Must an Agent Remember to Undo Its Work?",
+    "titleZh": "Agent 需要记住什么才能撤销其操作？",
+    "url": "https://arxiv.org/abs/2612.48887",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.48887v1 Announce Type: cross Abstract: An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook. On 32 held-out histories generated by a large language model, this rule produced 19 exact repairs, compared with 5 when each later edit required a unique operation. Both rules used the same confirmed edits and simulated user re…",
+    "summaryZh": "该预印本指出，Agent 执行编辑正确不代表拥有撤销所需信息。作者提出记录匹配观测变化的操作及额外示例，并在后续请求重放时仅当所有重放产生相同工作簿时才返回修复。在 LLM 生成的 32 个留出历史上，该规则产生 19 个精确修复，而要求唯一操作的规则仅产生 5 个。",
+    "why": "聚焦于 Agent 的可逆性能力，通过量化对比不同记录策略下的精确修复率，为提升 Agent 在复杂多步操作中的撤销可靠性提供了实证证据。",
+    "topics": [
+      "adjacent"
+    ],
+    "tags": [
+      "相关智能体研究"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49111",
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "titleZh": "Shared Weights, Uneven Forgetting: 循环语言模型中的遗忘不均现象",
+    "url": "https://arxiv.org/abs/2612.49111",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.49111v1 Announce Type: cross Abstract: Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across loops with four different unlearning objectives and in four of the five model families we study. This phenomenon also extends to knowledge acquired du…",
+    "summaryZh": "该预印本研究了权重共享的循环语言模型，发现模型在循环次数不同时可能回忆起看似已遗忘的事实。实验显示，即使在特定循环中注入并遗忘事实，其他循环中仍可能保留，且不同遗忘目标下均观察到这种不均现象。",
+    "why": "揭示了循环语言模型中“共享权重”与“遗忘能力”之间的反直觉关系，指出单一循环的遗忘操作无法保证全局遗忘，对基于循环架构的模型安全性与可解释性研究具有参考价值。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2603.16496",
+    "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents",
+    "titleZh": "AdaMem：面向长程对话代理的自适应以用户为中心的记忆框架",
+    "url": "https://arxiv.org/abs/2603.16496",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2603.16496v3 Announce Type: replace Abstract: Large language model (LLM) agents increasingly rely on external memory to support long-horizon interaction, personalized assistance, and multi-step reasoning. However, existing memory systems still face three core challenges: they often rely too heavily on semantic similarity, which can miss evidence crucial for user-centric understanding; they frequently store related experiences as isolated fragments, weakening temporal and causal coherence; and they typically use static memory granularities that do not adapt well to the requirements of different questions. We propose AdaMem, an adaptive user-centric memory framework for long-horizon dia…",
+    "summaryZh": "该预印本提出了AdaMem框架，旨在解决现有记忆系统过度依赖语义相似度、存储碎片化导致时空因果连贯性弱以及静态记忆粒度难以适配不同问题需求这三个核心挑战。",
+    "why": "该研究针对LLM长期交互中记忆系统的关键瓶颈提出了具体的自适应架构，为理解用户中心记忆管理提供了新的技术路径。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.04366",
+    "title": "Derived or Recalled? Identifying How LLM Agents Play Familiar Games, with Implications for Mechanism Design",
+    "titleZh": "推导或回忆？识别LLM代理在熟悉游戏中的决策机制及其对机制设计的启示",
+    "url": "https://arxiv.org/abs/2612.04366",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T05:00:00.000Z",
+    "summary": "arXiv:2612.04366v2 Announce Type: replace-cross Abstract: Large language models (LLMs) increasingly act in strategic settings, and designing rules for them requires knowing how they reach their choices. A model can play a textbook equilibrium by deriving it from the rules or by recognising a famous game and recalling its answer. We model each answer as retrieved with probability $\\rho$ and derived otherwise. Isomorphic twins keep a game's numbers, rules and information but remove its familiar wording, so any difference in play rejects pure derivation. Traps change one rule so that the textbook answer is wrong; the textbook share then bounds $\\rho$ from above and, with a twin, from below. In…",
+    "summaryZh": "该预印本研究通过构建同构双生游戏和陷阱规则，区分LLM代理是通过推导规则还是回忆已知答案来做出策略选择，并据此对回忆概率进行上下界估算。",
+    "why": "该工作为机制设计提供了重要的可解释性视角，通过识别LLM决策的内在机制（推导vs回忆），有助于理解并优化针对大模型的策略规则设计。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T05:24:56.467Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.46765",
     "title": "Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning",
     "titleZh": "面向个性化联邦学习的LLM记忆化量化框架",
