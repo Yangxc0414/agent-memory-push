@@ -297,6 +297,65 @@
     "summaryZhBasis": "原文摘要"
   },
   {
+    "id": "arxiv:2612.48363",
+    "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+    "titleZh": "MICAR-bench: 多场景智能座舱Agent推理基准测试",
+    "url": "https://arxiv.org/abs/2612.48363v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T12:33:22.000Z",
+    "summary": "In-car agents use large language models (LLMs) to interpret user requests and call services such as vehicle control and navigation. They must choose among tools with similar functions, respect safety constraints as vehicle conditions change, and use dialogue and long-term memory to fill in missing details. We introduce MICAR-bench (Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark), a benchmark of 1,000 Chinese-language tasks grounded in five fictional user profiles, life-event timelines, and 300 simulated trips. Its simulator provides a searchable catalog of 500 logical vehicle tools, dynamic vehicle states, persistent memory, and connected services. A unified protocol supports…",
+    "summaryZh": "该论文提出MICAR-bench，一个包含1000项中文任务基准，基于五个虚拟用户画像和300次模拟行程。其模拟器提供500个逻辑车辆工具目录、动态车辆状态、持久记忆及连接服务，支持工具选择、安全约束及对话记忆应用。",
+    "why": "为评估车载LLM Agent在动态环境下的工具调用、安全约束遵循及长期记忆能力提供了具体的中文基准与模拟器。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47907",
+    "title": "SoulStage: Interactive AI Companions in a Simulated Society",
+    "titleZh": "SoulStage: 模拟社会中的交互式AI伴侣框架",
+    "url": "https://arxiv.org/abs/2612.47907v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆泛检索",
+    "sourceId": "arxiv-broad",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T07:20:11.000Z",
+    "summary": "Advances in large language models have made it possible to build AI companions that sustain conversations with users and act autonomously in virtual environments. To simulate human social interaction more closely, we examine how participants influence one another at different time scales. We present SoulStage, a framework for multi-agent social simulation that supports ongoing human participation alongside autonomous AI companions. Its dual message loops allow agents to provide nonverbal feedback before formulating a complete response and to adjust their actions during deliberation as users provide new input and the shared environment changes. A persistent memory hierarchy retrieves relevan…",
+    "summaryZh": "SoulStage是一个多代理社会模拟框架，支持人类参与和自主AI伴侣共存。其双消息循环允许代理在形成完整回复前提供非语言反馈，并能在用户输入或环境变化时调整行动，利用持久记忆层级检索相关信息。",
+    "why": "提出了支持人机混合社会模拟的双消息循环机制及记忆层级，为AI伴侣在虚拟社会中的交互行为提供了新框架。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-broad",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.46765",
     "title": "Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning",
     "titleZh": "面向个性化联邦学习的LLM记忆化量化框架",
@@ -380,6 +439,129 @@
     "curated": false,
     "collectedAt": "2026-12-30T05:22:47.437Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47704",
+    "title": "TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation",
+    "titleZh": "TideWAM: 具备动态记忆路由的轻量级机器人操作世界-动作模型",
+    "url": "https://arxiv.org/abs/2612.47704v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T04:00:29.000Z",
+    "summary": "During manipulation, a robot's visual history grows steadily, but how much of it matters depends on the next action. Verifying a button press may require comparing recent commands with the button's response, whereas a single early view may suffice to return an object to its original location. With joint attention, however, a longer history can receive more weight simply because it contains more tokens. We introduce TideWAM, a lightweight world-action model that reuses past representations while adapting how it reads them at each decision. A shared predictor appends compressed visual features to memory and updates its forecast without re-encoding past observations. Three attention experts se…",
+    "summaryZh": "TideWAM是一个轻量级世界-动作模型，通过复用过去表征并动态调整读取方式，解决长视觉历史中联合注意力导致的权重偏差问题。其共享预测器将压缩视觉特征追加至记忆，通过三个注意力专家更新预测。",
+    "why": "引入动态记忆路由机制，使机器人模型能根据当前操作需求自适应调整对历史视觉信息的依赖权重，提升操作决策的精确性。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "provenance"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47674",
+    "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+    "titleZh": "Elastic Unified-Memory Co-Packing: 本地AI Agent集群的双向KV-Sandbox slab交换与生命周期感知准入",
+    "url": "https://arxiv.org/abs/2612.47674v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T03:34:54.000Z",
+    "summary": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our prior work (CoPack-Agents v0.0.1, arXiv:2612.35695), this fixed boundary caused KV hit rates to drop from 70.1% to 28.7% at N=96 while sandbox RAM sat idle. We present CoPack (v0.0.2), an elastic memory and admission-control layer for single-node Linux unified-memory hosts (TP=1) requiring no kernel patches or vLLM forks. CoPack combines four mechanisms: (1) OS mmap/munmap elast…",
+    "summaryZh": "CoPack v0.0.2针对单节点Linux统一内存主机，提供弹性内存和准入控制层，无需内核补丁或vLLM分支。结合OS mmap/munmap等四种机制，旨在解决固定KV缓存边界导致的命中率下降和空闲RAM浪费问题。",
+    "why": "针对本地AI Agent集群，提出了无需修改内核或基础推理引擎的弹性内存交换与准入控制方案，解决统一内存架构下的资源调度与KV缓存效率问题。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47401",
+    "title": "A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents",
+    "titleZh": "面向具身智能体长上下文流式视听记忆表示的系统性研究",
+    "url": "https://arxiv.org/abs/2612.47401v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T21:57:38.000Z",
+    "summary": "Long-term embodied agents operation requires a persistent memory they can update in real time and query for reasoning. Scaling this memory to a deployed system however, remains challenging due to finite storage, increasing multimodal context, and latency constraints. Thus we ask, what makes a useful memory representation for embodied agents? Recent work has proposed many ways to represent memory, yet their evaluations are primarily focused on one or two metrics, and often in a full-context non-streaming manner, making it difficult to compare. Instead, we implement a systematic evaluation protocol across existing representation paradigms by defining a set of necessary key performance indicat…",
+    "summaryZh": "该研究探讨了具身智能体在长期运行中实时可更新、可查询的持久记忆需求，并构建了一套系统性评估协议，用于对比现有多种记忆表示范式在受限存储、多模态上下文及延迟约束下的表现。",
+    "why": "针对现有记忆表示评估多局限于单一指标或非流式场景的问题，提供了跨范式的标准化评估框架，有助于更公平地比较不同记忆架构的实际效用。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47304",
+    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+    "titleZh": "多智能体系统中多跳记忆传播攻击（MemProp）",
+    "url": "https://arxiv.org/abs/2612.47304v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T20:05:27.000Z",
+    "summary": "Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating…",
+    "summaryZh": "该研究揭示了多智能体系统中持久记忆机制带来的新安全漏洞，并提出了MemProp攻击方法，展示了单次注入包含恶意指令的提示词如何在合作的多个LLM智能体之间传播并导致不安全结果。",
+    "why": "首次明确展示了记忆机制在协作智能体网络中可能成为攻击向量，指出了单一优化提示词即可实现多跳传播的新威胁模型，对多智能体安全设计具有警示作用。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -510,6 +692,39 @@
     "curated": false,
     "collectedAt": "2026-12-30T05:22:47.437Z",
     "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.47206",
+    "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+    "titleZh": "CAM-Shield：基于内容可寻址存储器的大型语言模型隐蔽位翻转攻击防护方案",
+    "url": "https://arxiv.org/abs/2612.47206v1",
+    "kind": "paper",
+    "source": "arXiv · 记忆安全与评测",
+    "sourceId": "arxiv-security",
+    "sourceTier": "preprint",
+    "published": "2026-12-29T15:11:21.000Z",
+    "summary": "Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the model or to control its answers. Protecting the full model memory with Error Correction Codes is expensive, while the set of bits that an attacker can actually use is very small. This paper proposes CAM-Shield, a hardware primitive that stores the addresses and correct values of the critical weights in a small Content Addressable Memory (CAM) and restores them in parallel with the memory read, so that flipped weights are neutralized before they reach the computi…",
+    "summaryZh": "针对利用RowHammer等硬件漏洞实施的位翻转攻击（BFA），该方案提出一种硬件原语CAM-Shield，通过内容可寻址存储器存储关键权重地址与正确值，并在内存读取时并行恢复，从而在计算前中和被翻转的权重。",
+    "why": "相较于全量模型内存保护的高昂成本，该方案聚焦于攻击者可实际控制的极小比特集合，提供了一种低开销的针对性硬件防护思路，为LLM部署中的物理层安全提供了新思路。",
+    "topics": [
+      "security"
+    ],
+    "tags": [
+      "安全与治理"
+    ],
+    "security": {
+      "angles": [
+        "attack",
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2026-12-31T06:16:01.438Z",
+    "provenance": "arxiv-security",
     "summaryZhBasis": "原文摘要"
   },
   {
