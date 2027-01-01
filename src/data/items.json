@@ -1,5 +1,383 @@
 [
   {
+    "id": "arxiv:2612.50226",
+    "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+    "titleZh": "TCAL：通过任务条件适用性学习解决对话记忆误导问题",
+    "url": "https://arxiv.org/abs/2612.50226",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2612.50226v1 Announce Type: new Abstract: Long-term dialogue assistants retrieve past turns across sessions, but semantic relevance does not determine whether or how a memory applies when ownership, participation, or revisions shift. Overlap-based pruners pass inapplicable turns, whereas LLM filters over-prune history or add high latency. Probing ten models across four architectures uncovers Late-Layer Applicability Collapse: although late reranker layers specialize for relevance ranking, final layers lose role separability relative to intermediate layers. We propose Task-Conditioned Applicability Learning (TCAL), which trains an intermediate-layer branch on decontaminated synthetic c…",
+    "summaryZh": "该论文指出重叠剪枝器易通过不可应用的轮次，而LLM过滤器存在过度剪枝或高延迟问题。作者提出TCAL方法，在去污染合成数据上训练中间层分支，以缓解后期层适用性崩塌现象。",
+    "why": "揭示了检索记忆中语义相关性与适用性分离的新问题，并提出了针对中间层的改进方案，有助于优化对话助手的记忆可靠性。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.50633",
+    "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+    "titleZh": "EasyMem：简化小型语言模型的长期对话记忆架构",
+    "url": "https://arxiv.org/abs/2612.50633",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2612.50633v1 Announce Type: new Abstract: Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten settings spanning three open-weight families, five published memory systems underperform raw-turn retrieval in 39 of 50 comparisons, including 13 of 15 at compact 1.7B-4B scales. We introduce EasyMem, which keeps bounded semantic interpretation in the local model while shifting verbatim storage, retrieval control, and formal verification to deterministic modules. EasyMe…",
+    "summaryZh": "现有对话记忆架构依赖强LLM，导致小模型在处理记忆构建和问答时表现不佳。EasyMem将逐字存储、检索控制和形式验证移至确定性模块，仅保留有界语义解释在本地模型中，以适配1.7B-4B规模模型。",
+    "why": "针对小模型在记忆任务上的性能瓶颈，提供了一种降低对强LLM依赖的架构设计思路，对本地化部署具有参考价值。",
+    "topics": [
+      "personal"
+    ],
+    "tags": [
+      "对话与个性化记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49257",
+    "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+    "titleZh": "Akili：有限语言模型记忆下的先前曝光识别",
+    "url": "https://arxiv.org/abs/2612.49257",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2612.49257v1 Announce Type: cross Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-37…",
+    "summaryZh": "该文形式化了先验曝光作为上下文地址的归属，将其与精确回忆区分。在合成事实的初步实验中，线性探针在精确回忆失败后仍能区分已提供与缺失的事实，并量化了注意力限制对探针性能的影响。",
+    "why": "探索了模型在记忆限制下识别‘是否见过’而非‘确切是什么’的能力，为记忆系统的可靠性评估提供了新的理论视角。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2605.10268",
+    "title": "MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading",
+    "titleZh": "MemReread：通过记忆引导的重读增强代理长上下文推理",
+    "url": "https://arxiv.org/abs/2605.10268",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2605.10268v3 Announce Type: replace Abstract: Long-context reasoning tasks have motivated agent-memory approaches that process document chunks sequentially while maintaining a dynamically updated memory, avoiding the quadratic complexity of standard attention. Existing methods often rely on retrieval to recover information discarded during memory overwriting, but remain vulnerable to evidence loss during memory formation and interference from invalid queries. To overcome these limitations, we propose MemReread. Built upon streaming reading, it circumvents intermediate retrieval, triggering question decomposition and targeted rereading when the final memory is insufficient. By recoveri…",
+    "summaryZh": "现有方法依赖检索来恢复被覆盖的记忆信息，但易受证据丢失和无效查询干扰。MemReread基于流式阅读，在最终记忆不足时触发问题分解和目标重读，以规避中间检索并恢复遗漏信息。",
+    "why": "提出了一种不依赖标准检索模块、通过重读机制解决记忆干扰的方案，为长上下文推理代理提供了新的记忆管理策略。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2406.02592",
+    "title": "LOLAMEME: Logic, Language, Memory, Mechanistic Framework",
+    "titleZh": "LOLAMEME：融合逻辑、语言与记忆的机械解释框架",
+    "url": "https://arxiv.org/abs/2406.02592",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2406.02592v2 Announce Type: replace-cross Abstract: The performance of Large Language Models has achieved superhuman breadth with unprecedented depth. At the same time, the language models are mostly black box models and the underlying mechanisms for performance have been evaluated using synthetic or mechanistic schemes. We extend current mechanistic schemes to incorporate Logic, memory, and nuances of Language such as latent structure. The proposed framework is called LOLAMEME and we provide two instantiations of LOLAMEME: LoLa and MeMe languages. We then consider two generative language model architectures: transformer-based GPT-2 and convolution-based Hyena. We propose the hybrid a…",
+    "summaryZh": "该研究提出LOLAMEME框架，旨在将逻辑、记忆及语言的潜在结构纳入当前的机械解释方案中。论文提供了LoLa和MeMe两种语言实例，并基于GPT-2和Hyena架构提出了混合方案。",
+    "why": "探索LLM内部机制解释的新框架，强调逻辑与记忆在可解释性中的作用。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2608.01456",
+    "title": "Toward Long-Horizon Embodied Decision-Making with Multimodal Memory Management",
+    "titleZh": "DunphyBench：面向长时程具身决策的多模态记忆管理基准",
+    "url": "https://arxiv.org/abs/2608.01456",
+    "kind": "paper",
+    "source": "arXiv · cs.CL RSS（API 兜底）",
+    "sourceId": "arxiv-rss-cl",
+    "sourceTier": "preprint",
+    "published": "2027-01-01T05:00:00.000Z",
+    "summary": "arXiv:2608.01456v2 Announce Type: replace-cross Abstract: Agents are increasingly expected to make decisions on behalf of their users, not only to execute tasks. In the physical world, this requires exploring several environments, accumulating multimodal evidence over a long horizon, interpreting implicit preferences, and comparing candidates that differ in a few details. Existing benchmarks do not measure this ability: embodied benchmarks evaluate goal completion or question answering within a single environment, and preference-centric benchmarks lack embodied exploration. In this work, we introduce DunphyBench, a benchmark grounded in a realistic decision-making task where an embodied age…",
+    "summaryZh": "引入DunphyBench，一个基于现实决策任务的基准，要求具身代理在长时程中积累多模态证据并比较细微差异以解释隐式偏好。该基准旨在弥补现有具身或偏好基准在长时程探索与决策评估上的不足。",
+    "why": "针对具身代理在长时程、多模态环境下的复杂决策与记忆管理提供专门的评估基准。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.51000",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "titleZh": "SuperMem：LLM代理的全模态超图记忆机制",
+    "url": "https://arxiv.org/abs/2612.51000v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T17:52:14.000Z",
+    "summary": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra L…",
+    "summaryZh": "提出SuperMem，一种全模态超级超图记忆结构，将文本与原生媒体绑定在同一层级超边中，并嵌套为第二层情景超边。该结构旨在解决现有超图记忆仅索引文本以及全模态记忆结构扁平或成对的问题。",
+    "why": "提出新的全模态记忆架构，解决存储、回忆和更新中的模态相关挑战。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.50651",
+    "title": "RoboMME-Tempo: Benchmarking and Mitigating Temporal Shortcuts in Robotic Memory",
+    "titleZh": "RoboMME-Tempo：机器人记忆中的时间捷径基准与缓解",
+    "url": "https://arxiv.org/abs/2612.50651v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T15:04:46.000Z",
+    "summary": "Memory-augmented robotic policies perform well on standard manipulation benchmarks, yet their ability to maintain task memory under varying execution tempos remains limited. To quantify this behavior, we introduce RoboMME-Tempo, a simulated benchmark spanning 16 RoboMME tasks across 17 controlled timing conditions that varies execution cadence while preserving task event order and scripted progression, enabling direct tests of event memory against temporal shortcuts. Evaluating eight manipulation systems reveals severe degradation in leading time-indexed policies under tempo shifts, whereas filtering or retiming perturbed memory inputs recovers most of the lost accuracy and an oracle refere…",
+    "summaryZh": "引入RoboMME-Tempo，一个包含16个RoboMME任务和17种控制时序条件的模拟基准。评估发现现有领先的时间索引策略在时序偏移下性能严重退化，但通过过滤或重新定时受干扰的记忆输入可恢复大部分精度。",
+    "why": "量化并缓解机器人在执行时序变化下的记忆维持挑战，揭示时间捷径问题。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "defense",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.50504",
+    "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+    "titleZh": "MM-MemAudit：基于干预框架评估多模态智能体记忆",
+    "url": "https://arxiv.org/abs/2612.50504v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T13:48:58.000Z",
+    "summary": "A single end-to-end accuracy mean has become the de facto gold standard for multimodal agent memory. Yet one summary score conflates mismatched setups, cancels opposing answer changes under aligned conditions, and hides errors across storage, retrieval, and reasoning. Direct inspection of stored textual claims neither generalizes across graphs, layered summaries, and visual pointers nor captures how retrieved images and text interact under bounded budgets. We introduce MM-MemAudit, an intervention-based framework that locates failures by testing how answers change under matched cutoffs and budgets, controlled image loads, and direct ground-truth history. Evaluating 11 systems and three open…",
+    "summaryZh": "作者提出MM-MemAudit框架，指出单一系列准确率掩盖了存储、检索和推理等不同阶段的错误，并通过匹配截断、预算和控制图像负载等干预手段定位故障。该研究对11个系统和三种开放架构进行了评估。",
+    "why": "针对多模态智能体记忆中单一准确率指标无法细粒度定位故障的问题，提供了可验证的干预评估框架。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.50396",
+    "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+    "titleZh": "CytoMemOmics：用于细胞因子扰动响应预测的记忆增强虚拟细胞智能体",
+    "url": "https://arxiv.org/abs/2612.50396v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T12:44:16.000Z",
+    "summary": "Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent advances in predicting transcriptional responses, modeling how cytokine signals propagate and induce changes across modalities remains challenging. Here, we introduce CytoMemOmics, a memory-augmented virtual cell agent for multi-omics cytokine perturbation response prediction. Mechanism Memory captures shared signaling mechanisms from biological priors and adapts signal propagation to the cellular context.…",
+    "summaryZh": "作者提出CytoMemOmics，一种记忆增强的虚拟细胞智能体，旨在预测多组学细胞因子扰动响应。其机制记忆（Mechanism Memory）捕获共享信号机制，并根据细胞背景调整信号传播。",
+    "why": "将记忆机制引入虚拟细胞模型，专门针对跨模态的细胞因子扰动响应预测这一特定生物应用场景。",
+    "topics": [
+      "mechanism"
+    ],
+    "tags": [
+      "记忆机制与系统"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.50101",
+    "title": "LaMR: Latent Memory for Long-Horizon Recommendation Agents",
+    "titleZh": "LaMR：面向长期推荐智能体的潜在记忆",
+    "url": "https://arxiv.org/abs/2612.50101v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T09:08:58.000Z",
+    "summary": "Recommendation agents (RecAgents) built on large language models (LLMs) increasingly serve users over long horizons, where re-reading full histories becomes increasingly expensive. Prevailing text-memory RecAgents rewrite textual memories via extra LLM calls, incurring costly generation, blocking gradients, and losing collaborative signals. Continuous latent memories avoid decoding, yet RecAgents pose three obstacles: multimodal cold-start writing, fixed-capacity readout dilution, and long-horizon credit assignment without text targets. We propose LaMR, maintaining user memory as a fixed-size LLM-side hidden state written, updated, and read without text decoding. A semantic-collaborative co…",
+    "summaryZh": "针对LLM推荐智能体在长周期服务中重读历史的高昂成本，作者提出LaMR，将用户记忆维护为固定大小的LLM侧隐藏状态。该记忆无需文本解码即可写入、更新和读取，避免了额外LLM调用和协作信号丢失。",
+    "why": "提出了一种连续潜在记忆方案，解决了现有文本记忆RecAgents中生成成本高、阻断梯度及冷启动写入等挑战。",
+    "topics": [
+      "multimodal"
+    ],
+    "tags": [
+      "多模态与感知记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49995",
+    "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+    "titleZh": "MemoWrist：基于单腕部摄像头的实时机器人操作空间记忆",
+    "url": "https://arxiv.org/abs/2612.49995v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T07:42:43.000Z",
+    "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports act…",
+    "summaryZh": "针对单腕部摄像头视野窄且易遮挡的问题，作者提出MemoWrist框架。该框架在执行前通过短时间的腕部扫描构建3D空间记忆，以补充实时腕部观察，支持机器人操作规划。",
+    "why": "利用空间记忆解决了依赖外部相机的固定设置限制，使机器人能在非结构化环境中利用有限视野进行更长距离的规划。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49986",
+    "title": "Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation",
+    "titleZh": "OnCue：面向长时程机器人操作的按需记忆框架",
+    "url": "https://arxiv.org/abs/2612.49986v1",
+    "kind": "paper",
+    "source": "arXiv · 具身与多模态记忆",
+    "sourceId": "arxiv-embodied",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T07:38:26.000Z",
+    "summary": "Memory is essential for long-horizon robotic manipulation: robots must remember task progress and retrieve historical visual details. The key lies in accurately associating the current task with relevant memory. We propose OnCue, a hierarchical memory framework that supports task-guided recall. Language descriptions record task progress, while subtask indices address the corresponding historical visual memories; scene-level and object-level memory preserve scene layout, object appearance, and location. The high-level planner generates the current subtask, selects relevant completed stages for visual-memory retrieval, and predicts bounding boxes around task-relevant objects in the current ob…",
+    "summaryZh": "提出一种分层记忆框架 OnCue，支持任务引导的回忆，利用语言描述记录任务进度，并通过子任务索引检索历史视觉记忆，结合场景级和物体级记忆保留布局、外观及位置信息。",
+    "why": "该工作将分层记忆机制具体应用于长时程机器人操作任务，展示了如何通过任务引导实现特定视觉细节的按需检索。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": null,
+    "evidence": "预印本 · 原文可核验",
+    "score": 82,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-embodied",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
     "id": "arxiv:2612.47959",
     "title": "SparseMem: LLM-Free Sparse Retrieval for Long-Term Conversational Agent Memory",
     "titleZh": "SparseMem：面向长期对话代理记忆的无LLM稀疏检索",
@@ -294,6 +672,103 @@
     "curated": false,
     "collectedAt": "2026-12-31T05:24:56.467Z",
     "provenance": "arxiv-rss-cl",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49782",
+    "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+    "titleZh": "固化智能体记忆中的决策不稳定性研究",
+    "url": "https://arxiv.org/abs/2612.49782v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T04:41:56.000Z",
+    "summary": "Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory. Using a controlled intervention that holds target queries and outcome labels fixed while storing the same experiences in either original or consolidated form, we trace the effects of consolidation through the representation to retrieval to decision pathway. Aggregate retrieval success (Hit@3 of 87.06% in both conditions) and downstream accuracy remain nearly unchanged. Despite this aggregate stability,…",
+    "summaryZh": "通过受控干预实验表明，记忆固化虽能保持检索成功率（Hit@3 在两种条件下均为 87.06%）且下游准确率基本不变，但检索保留并不意味着记忆支持的决策得以保留，揭示了聚合指标下的决策不稳定性。",
+    "why": "挑战了仅以检索指标评价记忆有效性的常见做法，揭示了记忆固化过程中决策层面可能存在的细微偏差与不稳定性。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "provenance",
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49604",
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "titleZh": "ICME：信息受限的记忆演化以支持自改进语言智能体",
+    "url": "https://arxiv.org/abs/2612.49604v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-31T02:25:22.000Z",
+    "summary": "External memory helps language agents improve through experience without retraining their acting models, but seemingly useful lessons can harm decisions and repeated feedback can encourage overfitting. We aim to learn memory edits that improve task performance while controlling how much information the editor receives from reused feedback tasks. We propose Information-Constrained Memory Evolution (ICME), which evaluates each edit through its effect on the entire memory bank, keeping the acting model and retriever fixed. A limited-bit feedback channel trains the editor from evaluations of the same tasks before and after each edit, preserving the expected learning signal; after training, the…",
+    "summaryZh": "提出信息受限记忆演化（ICME）方法，通过限制反馈通道比特数来训练记忆编辑器，在评估编辑对整体记忆库影响的同时控制信息量，旨在避免有害经验损害决策并防止过拟合。",
+    "why": "引入信息受限的反馈机制来优化智能体记忆编辑，为平衡经验学习与决策稳定性提供了新的方法学视角。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.49238",
+    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+    "titleZh": "OS-JEPA：基于紧凑 JEPA 的零样本分层控制",
+    "url": "https://arxiv.org/abs/2612.49238v1",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-30T19:20:01.000Z",
+    "summary": "Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjace…",
+    "summaryZh": "研究 OS-JEPA 模块化智能体，该模型仅在 MiniGrid 空房间中训练且无演示或测试时权重更新，其参考控制器在控制时不需要预测器，结合无奖励世界模型和冻结的预期分类系统实现零样本分层控制。",
+    "why": "探索了将紧凑潜在预测、运动反射和情景规划解耦的可行性，并在零样本场景下展示了模块化控制架构的有效性。",
+    "topics": [
+      "embodied"
+    ],
+    "tags": [
+      "具身与空间记忆"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
@@ -1264,6 +1739,38 @@
     "curated": false,
     "collectedAt": "2026-12-29T07:02:58.450Z",
     "provenance": "arxiv-recall",
+    "summaryZhBasis": "原文摘要"
+  },
+  {
+    "id": "arxiv:2612.44281",
+    "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios with Memory-Augmented LLM Agents",
+    "titleZh": "Auto-Chroma：基于记忆增强型 LLM Agent 的时序模型组合自动化设计框架",
+    "url": "https://arxiv.org/abs/2612.44281v2",
+    "kind": "paper",
+    "source": "arXiv · 智能体记忆与自进化",
+    "sourceId": "arxiv-memory",
+    "sourceTier": "preprint",
+    "published": "2026-12-28T05:37:58.000Z",
+    "summary": "Time series foundation models (TSFMs) deliver strong zero-shot forecasts, but their size makes inference costly at scale. Chroma instead builds a portfolio of small specialists post-trained on data subsets, matching models orders of magnitude larger with only a few active at inference. However, the portfolio is designed heuristically by partitioning the data once by sampling frequency or domain. We present Auto-Chroma, an agentic framework that casts portfolio design as search over specialist configurations, with memory-augmented large language model (LLM) agents diagnosing evaluated portfolios and proposing new ones from search history. Under the same budget, Auto-Chroma outperforms both h…",
+    "summaryZh": "该论文提出了 Auto-Chroma 框架，利用记忆增强型 LLM Agent 将时序基础模型（TSFM）的组合设计转化为搜索问题，并通过诊断评估后的组合及提出新配置来自动优化专家模型。论文指出，在相同计算预算下，Auto-Chroma 相比启发式设计的组合具有优势，但其结论基于预印本中提出的方法在特定评估任务上的表现，属于学术研究的理论验证。",
+    "why": "该研究提供了一个自动化时序模型组合设计的智能体框架，展示了利用记忆增强 LLM 优化模型推理效率的新思路，对于关注时序基础模型在特定任务上推理成本和效率优化的读者具有参考价值。",
+    "topics": [
+      "evaluation"
+    ],
+    "tags": [
+      "评测与基准"
+    ],
+    "security": {
+      "angles": [
+        "evaluation"
+      ],
+      "note": "规则命中关键词，等待人工复核。"
+    },
+    "evidence": "预印本 · 原文可核验",
+    "score": 86,
+    "curated": false,
+    "collectedAt": "2027-01-01T05:45:56.271Z",
+    "provenance": "arxiv-memory",
     "summaryZhBasis": "原文摘要"
   },
   {
